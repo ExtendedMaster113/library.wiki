@@ -1,6 +1,5 @@
-# Buildings/Floor Plans
-## Triton Center
-### Zone 1
+# Triton Center
+## Zone 1
 - **S:** Service Basement
 - **P5-P1:** Parking
 - **LL2:** Lower Level 2
@@ -10,11 +9,11 @@
 - **1-5:** Conference Levels
 - **6-37:** Zone 1 Offices
 - **38-39:** Zone 1 Mechanical
-### Zone 2
+## Zone 2
 - **40:** Office Skylobby
 - **41-78:** Zone 2 Offices
 - **79:** Zone 2 Mechanical
-### Zone 3A
+## Zone 3A
 - **80:** Hotel Skylobby
 - **81:** Hotel Maintenance
 - **82-98:** Hotel Rooms
@@ -23,7 +22,7 @@
 - **101:** Residential Lower Maintenance
 - **102-118:** Residential
 - **119:** Zone 3A Mechanical
-### Zone 3B
+## Zone 3B
 - **120-129:** Residential
 - **130:** Residential Upper Maintenance
 - **131:** Pool Maintenance
@@ -37,7 +36,7 @@
 - **141-142:** Zone 3B Mechanical
 - **R:** Roof
 - **PR:** Penthouse Roof
-## Nugra Tower
+# Nugra Tower
 - **B12-B6:** Basement Parking
 - **B5:** Motor Lobby
 - **B4-B3:** Supermarket
@@ -65,7 +64,7 @@
 - **123-137:** Residences
 - **138:** Mechanical
 - **RF:** Rooftop
-## Wilis Tower
+# Wilis Tower
 - **LL3-LL1:** Lower Lobby, Skydeck Entrance, Shops and Restaurants
 - **1:** Lobby, Shops and Restaurants
 - **2:** Restaurant and Upper Lobby
@@ -88,7 +87,7 @@
 - **106-108:** Mechanical
 - **109:** Roof with Mechanical Penthouse
 - **110:** Penthouse Roof
-## Merdeka 118
+# Merdeka 118
 - **B7:** Mechanical
 - **B6-B1:** Basement Parking
 - **C:** Lounge / Gallery / Loading Dock
