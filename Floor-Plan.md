@@ -36,13 +36,13 @@
 - **141-142:** Zone 3B Mechanical
 - **R:** Roof
 - **PR:** Penthouse Roof
-# Nugra Tower
+# Nanchatte Tower
 - **B12-B6:** Basement Parking
 - **B5:** Motor Lobby
 - **B4-B3:** Supermarket
-- **B2-B1:** Youkimachi Mall
-- **1:** Main Lobby, Youkimachi Mall
-- **2-4:** Youkimachi Mall
+- **B2-B1:** Mall
+- **1:** Main Lobby, Mall
+- **2-4:** Mall
 - **5-6:** Mechanical
 - **7–18:** Lower Offices
 - **19–20:** Mechanical
@@ -51,7 +51,7 @@
 - **38–57:** Upper Offices
 - **58:** Middle Service
 - **59-60:** Hotel Skylobby
-- **61:** Bunga Mas Reyvan
+- **61:** Hotel Guestrooms
 - **62-63:** Mechanical
 - **64:** Hotel Guestrooms
 - **65:** Hotel Service
