@@ -1,0 +1,4 @@
+== Floors ==
+* '''1''' - Lobby
+* '''2-10''' - Offices
+* '''R''' - Roof
