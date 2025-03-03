@@ -1,11 +1,11 @@
-# Girls² Characters
-## Playable
-* Toa
-* Youka
-* Misaki
-* Kurea
-## Default in Multiplayer, Unlockable in Singleplayer
-* Kira
-* Yuzuha
-* Momoka
-* Minami
+# Girls²
+## Remix Gaming
+* Toa (???)
+* Youka (???)
+* Misaki (???)
+* Kurea (Skyscrapersim)
+* Kira (???)
+* Yuzuha (???)
+* Ran (???)
+* Momoka (???)
+* Minami (Stumble Guys)
