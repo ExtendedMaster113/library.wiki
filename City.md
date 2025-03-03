@@ -32,7 +32,10 @@
 * Rita SuperMall (Purwokerto)
 * Lippo Mall Nusantara (Jakarta)
 * Aldo Hotel (Cilacap)
-* Kajitsu Hotel
-* Alila Hotel (Surakarta/Solo)
 * Ryurey House (Jeruklegi)
 * ANGERME's House
+* [Central Tower II](https://skyscrapersim.fandom.com/wiki/Central_Tower_II)
+* [Norman Center III](https://skyscrapersim.fandom.com/wiki/Norman_Center_III)
+* [Norman Center 4](https://skyscrapersim.fandom.com/wiki/Norman_Center_4)
+* [Triton Center 4](https://skyscrapersim.fandom.com/wiki/Triton_Centre_4)
+* [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
