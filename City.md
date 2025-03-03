@@ -1,6 +1,6 @@
 ## Included Buildings
 * [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
-* [EM113 Tower 5](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/EM113-Tower-5)
+* [Ayaka Tower 5](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Ayaka-Tower-5)
 * [Observation Tower](https://wiki.skyscrapersim.net/index.php?title=Observation_Tower)
 * [Glass Tower](https://wiki.skyscrapersim.net/index.php?title=Glass_Tower)
 * [Wilis Tower](https://wiki.skyscrapersim.net/index.php?title=Sears_Tower)
