@@ -1,4 +1,4 @@
-# Triton Center
+# Triton Center (EM113 Edition)
 ## Zone 1
 - **S** - Service Basement
 - **P5-P1** - Parking
@@ -19,11 +19,12 @@
 - **82-98** - Hotel Rooms
 - **99** - Hotel Penthouse
 - **100** - Residential Skylobby
-- **101** - Residential Lower Maintenance
+- **101** - Residential Facilities
 - **102-118** - Residential
-- **119** - Zone 3A Mechanical
+- **119-120** - Zone 3A Mechanical
 ## Zone 3B
-- **120-129** - Residential
+- **121** - Residential Lower Maintenance
+- **122-129** - Residential
 - **130** - Residential Upper Maintenance
 - **131** - Pool Maintenance
 - **132** - Pool
