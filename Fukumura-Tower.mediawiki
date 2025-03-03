@@ -4,7 +4,6 @@
 * McDowellopolis Skyline Tower (EGR1312)
 * Dogeville Triton Tower (Haru)
 * Fukumura Tower (EM113)
-= Fukumura Tower =
 == Floors ==
 === Zone 1 ===
 * '''P4-P1''' - Parking
