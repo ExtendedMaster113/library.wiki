@@ -1,4 +1,5 @@
 ## Included Buildings
+* [Kobushi Complex](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Kobushi-Complex)
 * [Ayaka Tower 5](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Ayaka-Tower-5)
 * [Observation Tower](https://wiki.skyscrapersim.net/index.php?title=Observation_Tower)
 * [Glass Tower](https://wiki.skyscrapersim.net/index.php?title=Glass_Tower)
