@@ -1,0 +1,23 @@
+'''EM113 Tower 5''' (formerly Simple - EM113 Testing 2) is a 70-floors simple building that was edited by ElevatorMaster113 (plus Ayaka Wada)
+== Floors ==
+* '''P5-P1''' - Parking
+* '''LG''' - Lower Ground Floor, Mall
+* '''G''' - Ground Floor, Mall
+* '''UG''' - Upper Ground Floor, Mall Mezzanine
+* '''LL''' - Lift Lobby, Mall
+* '''2-9''' - Mall
+* '''10''' - Lower Observation Deck
+* '''11''' - Empty
+* '''M1''' - Mechanical
+* '''12-28''' - Offices
+* '''M2-M3''' - Mechanical
+* '''33-47''' - Offices
+* '''M4''' - Mechanical
+* '''49-60''' - Offices
+* '''61''' - Restaurant Kitchen
+* '''62''' - Restaurant
+* '''M5''' - Mechanical
+* '''66-67''' - Upper Observation Deck
+* '''68-70''' - Communications
+* '''71-72''' - Mechanical
+* '''R''' - Roof
