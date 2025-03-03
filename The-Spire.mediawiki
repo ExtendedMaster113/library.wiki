@@ -1,10 +1,10 @@
-== Versions ==
-* The Spire V1 by EG881
-* The Spire V2 by SS Showcase
-* The Spire V3 (now McDowellopolis Skyline Tower) by EGR1312
-* The Spire V4 (now Dogeville Triton Tower) by RandomUser
-* The Spire V5 (now Fukumura Tower) by EM113
-== Floors (V5) ==
+= Versions ==
+* The Spire (by EG881 and SS Showcase)
+* McDowellopolis Skyline Tower (by EGR1312)
+* Dogeville Triton Tower (by RandomUser (now Haru))
+* Fukumura Tower (by EM113)
+= Fukumura Tower =
+== Floors ==
 === Zone 1 ===
 * '''P4-P1''' - Parking
 * '''C''' - Concourse
