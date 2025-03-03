@@ -1,0 +1,60 @@
+== Floors ==
+=== Main Tower ===
+==== Zone B ====
+* '''SB2-SB''' - Zone B Mechanical
+* '''B9-B1''' - Underground Storage
+* '''P9-P1''' - Parking
+
+==== Zone 1 ====
+* '''LL3''' - Service Level
+* '''<abbr title="LL2M is a Service Mezzanine within this floor">LL2</abbr>''' - Motor Lobby
+* '''<abbr title="LL1M is a Service Mezzanine within this floor">LL1</abbr>''' - Lower Lobby, Observatory Entrance
+* '''<abbr title="Floors L2-L3 take up the upper parts of L">L</abbr>''' - 3-floor Lobby and Street Level
+* '''<abbr title="Floors M2-M3 take up the upper parts of M">M</abbr>''' - Mezzanine, Meeting Rooms
+* '''1-9''' - Meeting Rooms
+* '''10-48''' - Offices, Zone 1
+* '''49-49M''' - Zone 1 Mechanical
+
+==== Zone 2 ====
+* '''50''' - Zone 2 Office Skylobby
+* '''50M''' - Skylobby Mezzanine
+* '''51-98''' - Offices, Zone 2
+* '''99-99M''' - Zone 2 Mechanical
+
+==== Zone 3 ====
+* '''100''' - Hotel Skylobby
+* '''100M''' - Skylobby Mezzanine
+* '''100U''' - Hotel Service Level
+* '''101-132''' - Hotel Rooms
+* '''132M''' - Hotel / Residential Service Level
+* '''133''' - Residential Skylobby
+* '''133M''' - Skylobby Mezzanine
+* '''133U''' - Residential Service Level
+* '''134-148''' - Residences, Zone 1
+* '''149-149M''' - Zone 3 Mechanical
+
+==== Zone 4A ====
+* '''150-167''' - Residences, Zone 2
+* '''168-172''' - Penthouses
+* '''172M''' - Upper Service Level
+
+==== Zone 4B ====
+* '''173''' - Restaurant Kitchen
+* '''174''' - Line Restaurant
+* '''174M''' - Restaurant Mezzanine
+* '''175''' - Observation Deck Lower Level
+* '''175M''' - Observation Deck Mezzanine
+* '''176''' - Observation Deck Upper Level
+* '''177-180''' - Communications
+==== Zone R ====
+* '''LPH-MPH''' - Zone 4 Mechanical
+* '''UPH''' - Main Roof / Mechanical Penthouse Lower Level
+* '''PR''' - <abbr title="Mechanical for Service/Freight elevators">Elevator Machinery</abbr>, Mechanical Penthouse Upper Level
+* '''RF''' - Rooftop
+* '''ANT''' - <abbr title="500 feet tall">Antenna Mast</abbr>
+
+=== Parking Garage ===
+''Note: There will be up to four parking towers on either side of the main tower in separate BLD files. The floorplan below shows the tallest planned garage.''
+* '''1''' - Lobby, Parking
+* '''2-<abbr title="No 13th floor">25</abbr>''' - Parking
+* '''26''' - Rooftop Parking
