@@ -1,4 +1,4 @@
-'''Ayaka Tower 5''' (formerly Simple - EM113 Testing 2) is a 70-floors simple building that was edited by EM113 (now H!PEI)
+'''Ayaka Tower 5''' (formerly Simple - EM113 Testing 2) is a 70-floors simple building that was edited by EM113 (now HPEI)
 == Floors ==
 * '''P5-P1''' - Parking
 * '''LG''' - Supermarket
