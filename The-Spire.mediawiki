@@ -1,8 +1,9 @@
 == Versions ==
-* The Spire (by EG881 and SS Showcase)
-* McDowellopolis Skyline Tower (by EGR1312)
-* Dogeville Triton Tower (by RandomUser (now Haru))
-* Fukumura Tower (by EM113)
+* The Spire (EG881)
+* The Spire (SS Showcase)
+* McDowellopolis Skyline Tower (EGR1312)
+* Dogeville Triton Tower (Haru)
+* Fukumura Tower (EM113)
 = Fukumura Tower =
 == Floors ==
 === Zone 1 ===
@@ -32,7 +33,7 @@
 * '''200''' - Condominium Skylobby
 * '''201-213''' - Apartments
 * '''214''' - Pool Maintenance
-* '''215''' - Pool and Fitness Center
+* '''215''' - Pool, Fitness Center, and Spa
 * '''216-238''' - Condominiums
 * '''239''' - Zone 5 Mechanical
 === Zone 6 ===
