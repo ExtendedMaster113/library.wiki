@@ -45,25 +45,24 @@
 - **1** - Main Lobby, Mall
 - **2-4** - Mall
 - **5-6** - Mechanical
-- **7-18** - Lower Offices
-- **19-20** - Mechanical
-- **21-36** - Middle Offices
-- **37** - Mechanical
-- **38-57** - Upper Offices
-- **58** - Middle Service
-- **59-60** - Hotel Skylobby
-- **61** - Hotel Guestrooms
-- **62-63** - Mechanical
-- **64** - Hotel Guestrooms
-- **65** - Hotel Service
-- **66-112** - Hotel Guestrooms
-- **113:** - Mechanical
-- **114-115** - Luxury Restaurant
-- **116-118** - Observatory
-- **119-120** - Mechanical
-- **121-122** - Residential Skylobby
+- **7-17** - Lower Office
+- **L** - Hotel Skylobby
+- **29-47** - Lower Office
+- **48-49** - Mechanical
+- **50-95** - Upper Office
+- **96-97** - Residential Skylobby
+- **98-99** - Mechanical
+- **100-118** - Hotel Rooms
+- **119-122** - Mechanical
 - **123-137** - Residences
 - **138** - Mechanical
+- **139-154** - Residences
+- **155-156** - Mechanical
+- **157-172** - Residences
+- **173** - Mechanical
+- **174** - Luxury Restaurant
+- **175-176** - Observatory
+- **177-178** - Mechanical
 - **RF** - Rooftop
 # Wilis Tower
 - **LL3-LL1** - Lower Lobby, Skydeck Entrance, Shops and Restaurants
