@@ -45,15 +45,16 @@
 - **1** - Main Lobby, Mall
 - **2-4** - Mall
 - **5-6** - Mechanical
-- **7-17** - Lower Office
+- **7-17** - Low-Rise Hotel Rooms
 - **L** - Hotel Skylobby
-- **29-47** - Lower Office
+- **29-47** - Zone 1 Office
 - **48-49** - Mechanical
-- **50-95** - Upper Office
-- **96-97** - Residential Skylobby
-- **98-99** - Mechanical
-- **100-118** - Hotel Rooms
-- **119-122** - Mechanical
+- **50-82** - Zone 2 Office
+- **83-84** - Mechanical
+- **85** - Residential Skylobby
+- **86-103** - Mid-Rise Hotel Rooms
+- **104-120** - High-Rise Hotel Rooms
+- **121-122** - Mechanical
 - **123-137** - Residences
 - **138** - Mechanical
 - **139-154** - Residences
