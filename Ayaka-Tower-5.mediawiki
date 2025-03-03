@@ -1,4 +1,4 @@
-'''Ayaka Tower 5''' (formerly Simple - EM113 Testing 2) is a 70-floors simple building that was edited by ElevatorMaster113 (now Hello! Project Elevators Indonesia)
+'''Ayaka Tower 5''' (formerly Simple - EM113 Testing 2) is a 70-floors simple building that was edited by ElevatorMaster113 (now Hello! Project Elevators of Indonesia)
 == Floors ==
 * '''P5-P1''' - Parking
 * '''LG''' - Supermarket
