@@ -21,8 +21,13 @@
 * [World Management Center](https://wiki.skyscrapersim.net/index.php?title=World_Management_Center)
 * [Fukumura Tower](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Fukumura-Tower)
 * [Sayumi Tower](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Sayumi-Tower)
+* Taipei 101
 * King Power MahaNakhon
-* Rita SuperMall (Tegal & Purwokerto)
-* Abeno Harukas
-* Ryurey House
 * District 8
+* Shanghai Tower
+* Abeno Harukas
+* Tokyo Skytree
+* Rita SuperMall Tegal
+* Rita SuperMall Purwokerto
+* Ryurey House (Jeruklegi)
+* ANGERME's House
