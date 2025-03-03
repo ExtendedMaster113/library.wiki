@@ -7,4 +7,4 @@
 * [**ConScript Unicode Registry**](https://www.evertype.com/standards/csur/)
 * [**Under-ConScript Unicode Registry**](https://www.kreativekorp.com/ucsur/)
 * _Under-ConScript Unicode Registry (Extended)_
-* Extreme-ConScript Unicode Registry
+* Super-Under-ConScript Unicode Registry
