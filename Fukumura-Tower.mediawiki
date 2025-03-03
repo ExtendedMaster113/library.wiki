@@ -3,7 +3,7 @@
 * The Spire (SS Showcase)
 * McDowellopolis Skyline Tower (EGR1312)
 * Dogeville Triton Tower (Haru)
-* Fukumura Tower (H!PEoI)
+* Fukumura Tower (HPEoI)
 == Floors ==
 === Zone 1 ===
 * '''P4-P1''' - Parking
