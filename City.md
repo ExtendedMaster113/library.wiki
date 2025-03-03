@@ -1,4 +1,4 @@
-## List Buildings
+## Included Buildings
 * [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
 * [Observation Tower](https://wiki.skyscrapersim.net/index.php?title=Observation_Tower)
 * [Glass Tower](https://wiki.skyscrapersim.net/index.php?title=Glass_Tower)
