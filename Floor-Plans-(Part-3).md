@@ -38,23 +38,23 @@
 - **R** - Roof
 - **PR** - Penthouse Roof
 # Nanchatte Tower
-- **B12-B6** - Basement Parking
-- **B5** - Motor Lobby
-- **B4-B3** - Supermarket
-- **B2-B1** - Mall
-- **1** - Main Lobby, Mall
-- **2-4** - Mall
-- **5-6** - Mechanical
-- **7-17** - Low-Rise Hotel Rooms
+- **B6-B2** - Basement Parking
+- **B1** - Motor Lobby
+- **LG** - Lower Lobby
+- **G** - Main Lobby
+- **1** - Skydeck Lobby
+- **2-4** - Mechanical
+- **5-17** - Low-Rise Hotel Rooms
 - **L** - Hotel Skylobby
-- **29-47** - Zone 1 Office
+- **29-39** - High-Rise Hotel Rooms
+- **40-47** - Offices
 - **48-49** - Mechanical
-- **50-82** - Zone 2 Office
-- **83-84** - Mechanical
-- **85** - Residential Skylobby
-- **86-103** - Mid-Rise Hotel Rooms
-- **104-120** - High-Rise Hotel Rooms
-- **121-122** - Mechanical
+- **50-87** - Offices
+- **88-89** - Mechanical
+- **90-118** - Offices
+- **119-120** - Mechanical
+- **121** - Residential Skylobby
+- **122** - Residential Service
 - **123-137** - Residences
 - **138** - Mechanical
 - **139-154** - Residences
