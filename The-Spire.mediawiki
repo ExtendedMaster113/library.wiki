@@ -1,4 +1,4 @@
-= Versions =
+== Versions ==
 * The Spire (by EG881 and SS Showcase)
 * McDowellopolis Skyline Tower (by EGR1312)
 * Dogeville Triton Tower (by RandomUser (now Haru))
