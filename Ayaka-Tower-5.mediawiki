@@ -1,22 +1,13 @@
-'''Ayaka Tower 5''' (formerly Simple - EM113 Testing 2) is a 70-floors simple building that was edited by HPEoI
+'''Ayaka Tower 5''' (formerly Simple - EM113 Testing 2) is a 44-floors simple building that was edited by HPEoI
 == Floors ==
-* '''P5-P1''' - Parking
-* '''LG''' - Supermarket
-* '''GL''' - Ground Level, Mall
-* '''LL''' - Lobby Level, Mall
-* '''1-9''' - Mall
-* '''10''' - Lower Observation Deck
-* '''11''' - Lower Observation Deck Mezzanine
-* '''M1''' - Mechanical
-* '''12-28''' - Offices
-* '''M2-M3''' - Mechanical
-* '''33-47''' - Offices
-* '''M4''' - Mechanical
-* '''49-60''' - Offices
-* '''61''' - Restaurant Kitchen
-* '''62''' - Restaurant
-* '''M5''' - Mechanical
-* '''66-67''' - Upper Observation Deck
-* '''68-70''' - Communications
-* '''71-72''' - Mechanical
-* '''R''' - Roof
+* '''GL''' - Ground Lobby
+* '''P1-P9''' - Parking
+* '''ML''' - Morning Musume Lobby
+* '''1-40''' - Offices
+* '''41''' - Sahur Restaurant
+* '''42-43''' - Mechanical
+* '''44''' - Observation Deck
+* '''45''' - Sky Restaurant
+* '''46-48''' - Communications
+* '''PH''' - Mechanical Penthouse
+* '''Roof''' - Roof
