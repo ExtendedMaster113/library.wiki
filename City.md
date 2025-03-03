@@ -1,5 +1,4 @@
 ## Included Buildings
-* [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
 * [Ayaka Tower 5](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Ayaka-Tower-5)
 * [Observation Tower](https://wiki.skyscrapersim.net/index.php?title=Observation_Tower)
 * [Glass Tower](https://wiki.skyscrapersim.net/index.php?title=Glass_Tower)
@@ -20,6 +19,7 @@
 * Interchange Hospital
 * Intercontinental Hotel Interchange City
 * [World Management Center](https://wiki.skyscrapersim.net/index.php?title=World_Management_Center)
+* [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
 * [Fukumura Tower](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Fukumura-Tower)
 * [Sayumi Tower](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Sayumi-Tower)
 * [Inori Tower](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Inori-Tower)
