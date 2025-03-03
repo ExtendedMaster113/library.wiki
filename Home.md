@@ -1,1 +1,1 @@
-Welcome to the ExtendedMaster113 (now Hello! Project Elevators Indonesia) wiki!
+Welcome to the EM113 (ExtendedMaster113 or ElevatorMaster113) or HPEI (Hello! Project Elevators of Indonesia) wiki!
