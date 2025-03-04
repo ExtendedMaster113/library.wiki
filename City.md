@@ -11,10 +11,10 @@
 * [Dellerton Plaza (V2)](https://wiki.skyscrapersim.net/index.php?title=Dellerton_Plaza_(V2))
 * [Eternity Plaza (V2)](https://wiki.skyscrapersim.net/index.php?title=Eternity_Plaza_(V2))
 * [Westin Tranquility City](https://wiki.skyscrapersim.net/index.php?title=Westin_Tranquility_City)
-* [One Mantis Center](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/One-Mantis-Center-(EM113))
+* [One Mantis Center](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/One-Mantis-Center)
 * [Terrace V3](https://wiki.skyscrapersim.net/index.php?title=Terrace_V3)
 * [Apex Beach Hotel](https://wiki.skyscrapersim.net/index.php?title=Apex_Beach_Hotel)
-* [Triton Center III](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Triton-Center-III-(EM113))
+* [Triton Center III](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Triton-Center-III)
 * [Skydream Tower](https://wiki.skyscrapersim.net/index.php?title=Skydream_Tower)
 * [Simulation Tower](https://wiki.skyscrapersim.net/index.php?title=Simulation_Tower)
 * Interchange Hospital
