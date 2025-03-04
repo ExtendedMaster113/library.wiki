@@ -1,18 +1,18 @@
 == Floors ==
 === Section 1.1 (3 towers) ===
-==== J-Pop Residences (Tower 1) ====
+==== J-Pop Residences ====
 * '''G''' - Ground Floor
 * '''1-40''' - Residences
 * '''R''' - Roof
 * '''M''' - Mechanical
 * '''T''' - Rooftop
-==== Hello! Project Residences (Tower 2) ====
+==== Hello! Project Residences ====
 * '''G''' - Ground Floor
 * '''1-30''' - Residences
 * '''R''' - Roof
 * '''M''' - Mechanical
 * '''T''' - Rooftop
-==== K-Pop Residences (Tower 3) ====
+==== K-Pop Residences ====
 * '''G''' - Ground Floor
 * '''1-38''' - Residences
 * '''R''' - Roof
@@ -30,7 +30,7 @@ This is the only building that has fire alarm extensions.
 * '''G''' - Ground Floor, Shops (double-height)
 * '''1-4''' - Shops (double height)
 * '''4A''' - Service Area
-==== Residential Towers Phase I (Towers 4 and 5) ====
+==== Residential Towers Phase I ====
 * '''G''' - Ground Floor
 * '''1-9''' - Parking
 * '''10''' - Podium Lobby / Residences (Towers 4 and 5 split here)
@@ -52,24 +52,21 @@ This is the only building that has fire alarm extensions.
 * '''4A''' - Service Area
 ==== Residential Towers Phase II ====
 ==== Common Area ====
-* '''LG''' - Parking (Towers 6 and 8) / Skydeck Lobby (Tower 7)
 * '''G''' - Ground Floor
 * '''1-9''' - Parking
-* '''10''' - Podium Lobby / Residences (Towers 6-8 split here)
+* '''10''' - Podium Lobby / Residences (Towers 6-9 split here)
 ==== Tower 6 ====
-* '''11-48''' - Residences
+* '''11-72''' - Residences
 * '''R''' - Roof
 * '''M''' - Mechanical
 * '''T''' - Rooftop
-==== Tower 7 ====
+==== Towers 7 and 9 ====
 * '''11-60''' - Residences
-* '''61''' - Mechanical
-* '''62''' - Observation Deck
 * '''R''' - Roof
 * '''M''' - Mechanical
 * '''T''' - Rooftop
 ==== Tower 8 ====
-* '''11-72''' - Residences
+* '''11-62''' - Residences
 * '''R''' - Roof
 * '''M''' - Mechanical
 * '''T''' - Rooftop
