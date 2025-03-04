@@ -10,7 +10,7 @@
 * [Girls²](https://en.wikipedia.org/wiki/Girls%C2%B2)
 * Oha² (in ANGERME)
 ## Hello! Project
-* [Morning Musume](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Morning-Musume) ([Wikipedia](https://en.wikipedia.org/wiki/Morning_Musume))
+* [Morning Musume](https://en.wikipedia.org/wiki/Morning_Musume)
 * [C-ute](https://en.wikipedia.org/wiki/C-ute)
 * [ANGERME](https://en.wikipedia.org/wiki/ANGERME)
 * [Juice=Juice](https://en.wikipedia.org/wiki/Juice=Juice)
