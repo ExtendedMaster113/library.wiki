@@ -2,7 +2,7 @@
 ***
 # Main Menu
 ## Basic
-* [City](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/City)
+* [Buildings](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Buildings)
 * [UCSUR](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Under%E2%80%90ConScript-Unicode-Registry)
 * [EM113 Games](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/EM113-Games)
 * [Program Acara (in Indonesian)](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Program-Acara)
