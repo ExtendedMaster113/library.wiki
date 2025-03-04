@@ -5,7 +5,7 @@
 * Setiap Hari pukul 13:30-14:00 WIB
 ## Indonesia Malam (menggantikan My News Prime)
 * Setiap Hari pukul 17:30 WIB sampai setelah Adzan Maghrib
-## Indonesia Terakhir (menggantikan My News Evening)
-* Setiap Hari pukul 00:00-00:30 WIB
+## Indonesia Utama (menggantikan My News Evening)
+* Setiap Hari pukul 20:00-21:00 WIB
 ## News Update (dihentikan sementara selama bulan Ramadan)
 ## Breaking News
