@@ -7,5 +7,5 @@
 * Setiap Hari pukul 17:30-18:00 WIB
 ## The World Tonight
 * Setiap Hari pukul 01:00-01:30 WIB
-## News Update (dileburkan dalam Newsroom)
+## News Update (dihentikan sementara selama bulan Ramadan)
 ## Breaking News
