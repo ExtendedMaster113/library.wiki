@@ -40,7 +40,7 @@
 
 ==== Zone 4B ====
 * '''173''' - Restaurant Kitchen
-* '''174''' - Line Restaurant
+* '''174''' - Sayumi Restaurant
 * '''174M''' - Restaurant Mezzanine
 * '''175''' - Observation Deck Lower Level
 * '''175M''' - Observation Deck Mezzanine
