@@ -1,13 +1,11 @@
 # News (Berita)
-## Buletin Pagi
-* Setiap Hari pukul 07:00 WIB
-## Buletin Siang
-* Setiap Hari pukul 13:30 WIB
-## Newsroom
-* Setiap Hari pukul 16:00 WIB
-## Buletin Malam
-* Setiap Hari pukul 17:30 WIB
+## Indonesia Pagi
+* Setiap Hari pukul 07:00-08:00 WIB
+## Indonesia Siang
+* Setiap Hari pukul 13:30-14:00 WIB
+## Indonesia Malam
+* Setiap Hari pukul 17:30-18:00 WIB
 ## The World Tonight
-* Setiap Hari pukul 01:00 WIB
+* Setiap Hari pukul 01:00-01:30 WIB
 ## News Update (dileburkan dalam Newsroom)
 ## Breaking News
