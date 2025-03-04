@@ -1,0 +1,25 @@
+==Overview==
+This building is an attempt to reproduce the Structure of Earth on a 1/1000 scale. Built By OTSShimajiro.
+Create the basic part with BENO BUILDING CREATOR 2 and Customized announcements and indicators. 
+It takes 40 seconds to descend to the inner core(内核) at a depth of 6400 m.
+
+==Floor Layout==
+:0m:Ground(地上)
+:-4.5m:Crust(地殻)
+:-2900m:Mantle(マントル)
+:-5100m:Outer Core(外核)
+:-6400m:Inner Core(内核)
+
+==Elevator Info==
+:Maker: KONE
+:Model: <b>Br</b>odisc
+:Speed: 11155m / min (610fps)
+:ServicedFloors:
+:*Ground(地上)
+:*Crust(地殻)
+:*Mantle(マントル)
+:*Outer Core(外核)
+:*Inner Core(内核)
+:Number of installations: 3
+:Chime: Yes
+:Announcement: Yes (Japanese only)
