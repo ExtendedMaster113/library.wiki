@@ -1,0 +1,9 @@
+== Floors ==
+*'''L''' - Lobby
+*'''2''' - Mezzanine
+*'''3-29''' - Offices
+*'''30''' - Mechanical
+*'''31-55''' - Offices
+*'''56''' - Mechanical
+*'''PH''' - Mechanical penthouse
+*'''R''' - Roof
