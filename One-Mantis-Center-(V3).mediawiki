@@ -1,9 +1,9 @@
 '''One Mantis Center V3''' is a 49-floor office building made by EG881 and EM113. It has a total of 48 elevators with Otis Series 1 fixtures.
 == Floors ==
 * '''SB''' - Service Basement
-* '''P6-P1''' - Parking
-* '''LL2''' - Storage
-* '''LL1''' - Lower Level
+* '''B7-B2''' - Parking
+* '''B1''' - Storage
+* '''LL''' - Lower Level
 * '''L''' - Lobby
 * '''2''' - Mezzanine
 * '''3''' - Upper Level
