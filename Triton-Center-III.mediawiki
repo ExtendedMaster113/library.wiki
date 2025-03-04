@@ -20,6 +20,7 @@
 * '''90''' - Hotel Skylobby
 * '''91''' - Meeting Rooms/Hotel Facilities
 * '''92''' - Hotel Service Area
+* '''92A''' - Hotel Spa and Fitness Center
 * '''93-112''' - Hotel Guestrooms
 * '''113''' - Residential Skylobby
 * '''114''' - Residential Mezzanine
