@@ -1,5 +1,7 @@
 == Floors ==
 === Zone B ===
+* '''G''' - Basement
+* '''LSP''' - Lower Staff Parking
 * '''SP''' - Staff Parking
 * '''P7-P1''' - Parking
 * '''LL''' - Lower level (Concourse & observation deck lobby)
@@ -16,7 +18,7 @@
 * '''88-89''' - Zone 2 Mechanical
 === Zone 3 ===
 * '''90''' - Hotel Skylobby
-* '''91''' - Hotel Guestrooms
+* '''91''' - Meeting Rooms/Hotel Facilities
 * '''92''' - Hotel Service Area
 * '''93-112''' - Hotel Guestrooms
 * '''113''' - Residential Skylobby
