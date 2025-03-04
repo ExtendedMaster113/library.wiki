@@ -8,11 +8,11 @@
 * [NTCC](https://wiki.skyscrapersim.net/index.php?title=NTCC)
 * [Twin Towers](https://wiki.skyscrapersim.net/index.php?title=Twin_Towers)
 * [The Palace Tower](https://wiki.skyscrapersim.net/index.php?title=The_Palace_Tower)
-* [Dellerton Plaza (V2)](https://wiki.skyscrapersim.net/index.php?title=Dellerton_Plaza_(V2))
-* [Eternity Plaza (V2)](https://wiki.skyscrapersim.net/index.php?title=Eternity_Plaza_(V2))
+* [Dellerton Plaza](https://wiki.skyscrapersim.net/index.php?title=Dellerton_Plaza_(V2))
+* [Eternity Plaza](https://wiki.skyscrapersim.net/index.php?title=Eternity_Plaza_(V2))
 * [Westin Tranquility City](https://wiki.skyscrapersim.net/index.php?title=Westin_Tranquility_City)
 * [One Mantis Center](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/One-Mantis-Center)
-* [Terrace V3](https://wiki.skyscrapersim.net/index.php?title=Terrace_V3)
+* [Terrace](https://wiki.skyscrapersim.net/index.php?title=Terrace_V3)
 * [Apex Beach Hotel](https://wiki.skyscrapersim.net/index.php?title=Apex_Beach_Hotel)
 * [Triton Center III](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Triton-Center-III)
 * [Skydream Tower](https://wiki.skyscrapersim.net/index.php?title=Skydream_Tower)
@@ -24,19 +24,16 @@
 * [Fukumura Tower](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Fukumura-Tower)
 * [Sayumi Tower](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Sayumi-Tower)
 * [Inori Tower](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Inori-Tower)
-* Taipei 101 (Taipei)
-* King Power MahaNakhon (Bangkok)
-* District 8 (Jakarta)
-* Shanghai Tower (Shanghai)
-* Abeno Harukas (Osaka)
-* Tokyo Skytree (Tokyo)
-* Rita SuperMall (Purwokerto)
-* Lippo Mall Nusantara (Jakarta)
-* Aldo Hotel (Cilacap)
-* Ryurey House (Jeruklegi)
-* ANGERME's House
+* Taipei 101
+* King Power MahaNakhon
+* Shanghai Tower
+* Abeno Harukas
+* Tokyo Skytree
+* Aldo Hotel
 * [Central Tower II](https://skyscrapersim.fandom.com/wiki/Central_Tower_II)
 * [Norman Center III](https://skyscrapersim.fandom.com/wiki/Norman_Center_III)
 * [Norman Center 4](https://skyscrapersim.fandom.com/wiki/Norman_Center_4)
 * [Triton Center 4](https://skyscrapersim.fandom.com/wiki/Triton_Centre_4)
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
+* Hayate TVB Tower
+* EM113 Housing Estate
