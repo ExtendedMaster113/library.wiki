@@ -1,0 +1,70 @@
+== Floors ==
+=== Section 1.1 (3 towers) ===
+==== J-Pop Residences (Tower 1) ====
+* '''G''' - Ground Floor
+* '''1-40''' - Residences
+* '''R''' - Roof
+* '''M''' - Mechanical
+* '''T''' - Rooftop
+==== Hello! Project Residences (Tower 2) ====
+* '''G''' - Ground Floor
+* '''1-30''' - Residences
+* '''R''' - Roof
+* '''M''' - Mechanical
+* '''T''' - Rooftop
+==== K-Pop Residences (Tower 3) ====
+* '''G''' - Ground Floor
+* '''1-38''' - Residences
+* '''R''' - Roof
+* '''M''' - Mechanical
+* '''T''' - Rooftop
+=== Section 1.2 ===
+==== Office Building ====
+This is the only building that has fire alarm extensions.
+* '''G''' - Lobby, offices
+* '''1-13''' - Offices
+* '''R''' - Roof
+* '''M''' - Mechanical
+* '''T''' - Rooftop
+==== Shopping Center ====
+* '''G''' - Ground Floor, Shops (double-height)
+* '''1-4''' - Shops (double height)
+* '''4A''' - Service Area
+==== Residential Towers (Towers 4 and 5) ====
+* '''G''' - Ground Floor
+* '''1-9''' - Parking
+* '''10''' - Podium Lobby / Residences (Towers 4 and 5 split here)
+* '''11-42''' - Residences
+* '''R''' - Roof
+* '''M''' - Mechanical
+* '''T''' - Rooftop
+=== Section 1.3 ===
+==== Office Building Phase II ====
+This is the only building that has fire alarm extensions.
+* '''G''' - <span style="color:blue;">Lobby, offices</span>
+* '''1-13''' - Offices
+* '''R''' - Roof
+* '''M''' - Mechanical
+* '''T''' - Rooftop
+==== Shopping Center Phase II ====
+* '''G''' - <span style="color:blue;">Ground Floor, Shops (double-height)</span>
+* '''1-4''' - Shops (double height)
+* '''4A''' - Service Area
+==== Residential Towers Phase II (Towers 6 and 7) ====
+==== Common Area ====
+* '''LG''' - <span style="color:green;">Hello! Project Official Shop (Towers 6) / Skydeck Lobby (Towers 7)</span>
+* '''G''' - <span style="color:blue;">Ground Floor</span>
+* '''1-9''' - Parking
+* '''10''' - <span style="color:green;">Podium Lobby / Residences (Towers 6 and 7 split here)</span>
+==== Tower 6 ====
+* '''11-48''' - Residences
+* '''R''' - Roof
+* '''M''' - Mechanical
+* '''T''' - Rooftop
+==== Tower 7 ====
+* '''11-60''' - Residences
+* '''61''' - Mechanical
+* '''62''' - Observation Deck
+* '''R''' - Roof
+* '''M''' - Mechanical
+* '''T''' - Rooftop
