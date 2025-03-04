@@ -8,7 +8,7 @@
 * [Program Acara (in Indonesian)](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Program-Acara)
 ## Words with ²
 * [Girls²](https://en.wikipedia.org/wiki/Girls%C2%B2)
-* [Oha²](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Oha²) (in ANGERME)
+* Oha² (in ANGERME)
 ## H!P
 * [Morning Musume](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Morning-Musume)
 * [ANGERME](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/ANGERME)
