@@ -19,7 +19,7 @@
 * '''89-89M''' - Zone 2 Mechanical
 === Zone 3 ===
 * '''90''' - Hotel Skylobby
-* '''91''' - Sabana Fried Chicken
+* '''91''' - Rocket Chicken
 * '''92''' - Hotel Guestrooms
 * '''92M''' - Hotel Service Area
 * '''93-112''' - Hotel Guestrooms
