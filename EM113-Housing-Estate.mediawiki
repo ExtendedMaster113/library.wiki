@@ -51,21 +51,21 @@ This is the only building that has fire alarm extensions.
 * '''1-4''' - Shops (double height)
 * '''4A''' - Service Area
 ==== Residential Towers Phase II ====
-==== Common Area ====
+===== Common Area =====
 * '''G''' - Ground Floor
 * '''1-9''' - Parking
 * '''10''' - Podium Lobby / Residences (Towers 6-9 split here)
-==== Tower 6 ====
+===== Tower 6 =====
 * '''11-72''' - Residences
 * '''R''' - Roof
 * '''M''' - Mechanical
 * '''T''' - Rooftop
-==== Towers 7 and 9 ====
+===== Towers 7 and 9 =====
 * '''11-60''' - Residences
 * '''R''' - Roof
 * '''M''' - Mechanical
 * '''T''' - Rooftop
-==== Tower 8 ====
+===== Tower 8 =====
 * '''11-62''' - Residences
 * '''R''' - Roof
 * '''M''' - Mechanical
