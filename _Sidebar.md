@@ -10,6 +10,6 @@
 * [Girls²](https://en.wikipedia.org/wiki/Girls%C2%B2)
 * Oha² (in ANGERME)
 ## H!P
-* [Morning Musume](https://en.wikipedia.org/wiki/Morning_Musume)
+* [Morning Musume](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Morning-Musume) ([Wikipedia](https://en.wikipedia.org/wiki/Morning_Musume))
 * [ANGERME](https://en.wikipedia.org/wiki/ANGERME)
-* [Rosy Chronicle](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Rosy-Chronicle) ([on Wikipedia](https://en.wikipedia.org/wiki/Rosy_Chronicle))
+* [Rosy Chronicle](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Rosy-Chronicle) ([Wikipedia](https://en.wikipedia.org/wiki/Rosy_Chronicle))
