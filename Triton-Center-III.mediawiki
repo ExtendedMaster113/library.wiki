@@ -1,6 +1,6 @@
 == Floors ==
 === Zone B ===
-* '''G''' - Basement
+* '''T''' - Basement
 * '''LSP''' - Lower Staff Parking
 * '''SP''' - Staff Parking
 * '''P7-P1''' - Parking
@@ -20,7 +20,7 @@
 === Zone 3 ===
 * '''90''' - Hotel Skylobby
 * '''91''' - Sabana Fried Chicken
-* '''92''' - Meeting rooms/Hotel facilities
+* '''92''' - Hotel Guestrooms
 * '''92M''' - Hotel Service Area
 * '''93-112''' - Hotel Guestrooms
 * '''113''' - Residential Skylobby
