@@ -52,10 +52,10 @@ This is the only building that has fire alarm extensions.
 * '''4A''' - Service Area
 ==== Residential Towers Phase II (Towers 6 and 7) ====
 ==== Common Area ====
-* '''LG''' - <span style="color:green;">Hello! Project Official Shop (Towers 6) / Skydeck Lobby (Towers 7)</span>
-* '''G''' - <span style="color:blue;">Ground Floor</span>
+* '''LG''' - Mechanical (Towers 6) / Skydeck Lobby (Towers 7)
+* '''G''' - Ground Floor
 * '''1-9''' - Parking
-* '''10''' - <span style="color:green;">Podium Lobby / Residences (Towers 6 and 7 split here)</span>
+* '''10''' - Podium Lobby / Residences (Towers 6 and 7 split here)
 ==== Tower 6 ====
 * '''11-48''' - Residences
 * '''R''' - Roof
