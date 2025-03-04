@@ -19,4 +19,4 @@
 * [Tsubaki Factory](https://en.wikipedia.org/wiki/Tsubaki_Factory)
 * [BEYOOOOONDS](https://en.wikipedia.org/wiki/BEYOOOOONDS)
 * [OCHA NORMA](https://en.wikipedia.org/wiki/OCHA_NORMA)
-* [Rosy Chronicle](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Rosy-Chronicle) ([Wikipedia](https://en.wikipedia.org/wiki/Rosy_Chronicle))
+* [Rosy Chronicle](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Rosy-Chronicle)
