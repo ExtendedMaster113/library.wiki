@@ -1,0 +1,11 @@
+== Floors ==
+* '''0-2''' - Parking (Floor 0 is Street Level)
+* '''3''' - Lower Lobby
+* '''4''' - Main Lobby
+* '''MZ''' - Mezzanine
+* '''UL''' - Upper Lobby
+* '''5''' - Kokoroashi Cafe
+* '''6''' - Service Level
+* '''7-32''' - Offices
+* '''33''' - Observation Deck
+* '''RF''' - Roof
