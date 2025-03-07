@@ -7,7 +7,7 @@
 * '''46''' - Rocket Chicken
 * '''47-101''' - Mechanical/Express Zone
 * '''102''' - Restaurant
-* '''103''' - Ballroom
+* '''103''' - Skylobby
 * '''104''' - Skydeck
 * '''105''' - Skydeck Mezzanine
 * '''106-107''' - Sky Parking
