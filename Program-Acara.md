@@ -1,8 +1,7 @@
 # **Berita**
-* TG News (Setiap Hari pukul 18:30-19:30 WIB)
+* TG News
+  * +62 (Setiap Hari pukul 08:00-09:00 WIB)
 * Khusus VOA
-  * Reportase Weekend (Sabtu-Minggu pukul 18:00-18:30 WIB)
+  * Reportase Weekend (Sabtu-Minggu pukul 17:30-18:00 WIB)
 # **Permainan Game**
-* Osu!
-# **Khusus Hello! Project**
-* OMAKE CHANNEL (Senin-Jumat pukul 18:00-18:30 WIB)
+* Osu! (dini hari)
