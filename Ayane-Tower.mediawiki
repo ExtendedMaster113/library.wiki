@@ -1,14 +1,14 @@
 == Floors ==
 * '''B6-B1''' - Parking
-* '''LL''' - Lower Lobby
-* '''C''' - Concourse, Skydeck Lobby
-* '''H1''' - Tamaheiya (Otokonoko)
-* '''H2''' - Tamaheiya (Onnanoko)
-* '''1''' - Lower Mall
-* '''2''' - Main Lobby, Mall
-* '''3-6''' - Mall
-* '''7-8''' - Mechanical
-* '''9-43''' - Offices
-* '''44''' - Lower Observation Deck
-* '''OD''' - Upper Observation Deck
+* '''G (0)''' - Ground Floor
+* '''L (1)''' - Main Lobby
+* '''M (2)''' - Mezzanine
+* '''3-45''' - Offices
+* '''46''' - Rocket Chicken
+* '''EX (47-101)''' - Mechanical
+* '''102''' - Restaurant
+* '''103''' - Ballroom
+* '''SKY (104)''' - Observation Deck
+* '''105''' - Empty
+* '''106-107''' - Parking
 * '''RF''' - Roof
