@@ -1,12 +1,8 @@
 # **Berita**
-## Indonesia Pagi
-* Setiap Hari pukul 06:00-07:00 WIB
-## Indonesia Siang
-* Setiap Hari pukul 12:00-13:00 WIB
-## Indonesia Petang
-* Setiap Hari pukul 17:00-18:00 WIB
-## Indonesia Malam
-* Setiap Hari pukul 22:00-23:00 WIB
-## News Update (dihentikan sementara selama bulan Ramadan)
-* Setiap Hari pukul 16:00-17:00 WIB
-## Breaking News
+* Nusantara TG Pagi (Setiap Hari pukul 07:00-08:00 WIB)
+* Nusantara TG Malam (Setiap Hari pukul 20:00-21:00 WIB)
+* Nusantara TG Files (Sabtu-Minggu pukul 18:00-18:30 WIB)
+# **Permainan Game**
+* Osu!
+# **Hello! Project**
+* OMAKE CHANNEL (Senin-Jumat pukul 18:00-18:30 WIB)
