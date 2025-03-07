@@ -2,24 +2,13 @@
 * '''B6-B1''' - Parking
 * '''LL''' - Lower Lobby
 * '''C''' - Concourse, Skydeck Lobby
-* '''1''' - Tamaheiya (Otokonoko)
-* '''2''' - Tamaheiya (Onnanoko)
-* '''3''' - Mall, Hotel Entrance
-* '''4''' - Main Lobby, Mall
-* '''5''' - Mezzanine, Mall
-* '''6''' - Cinema
+* '''H1''' - Tamaheiya (Otokonoko)
+* '''H2''' - Tamaheiya (Onnanoko)
+* '''1''' - Lower Mall
+* '''2''' - Main Lobby, Mall
+* '''3-6''' - Mall
 * '''7-8''' - Mechanical
-* '''9-17''' - Hotel Rooms
-* '''18''' - Mechanical
-* '''18A''' - Hotel Rooms
-* '''19''' - Hotel Kitchen
-* '''20''' - Hotel Restaurant
-* '''21''' - Hotel Ballroom
-* '''22''' - Hotel Meeting Rooms
-* '''23''' - Pool Maintenance
-* '''24''' - Pool, Kasahiro Lounge
-* '''25''' - Spa, Fitness Center
-* '''26-43''' - Offices
+* '''9-43''' - Offices
 * '''44''' - Lower Observation Deck
 * '''OD''' - Upper Observation Deck
 * '''RF''' - Roof
