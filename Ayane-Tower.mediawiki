@@ -5,10 +5,11 @@
 * '''M (2)''' - Mezzanine
 * '''3-45''' - Offices
 * '''46''' - Rocket Chicken
-* '''EX (47-101)''' - Mechanical
+* '''47-101''' - Mechanical/Express Zone
 * '''102''' - Restaurant
 * '''103''' - Ballroom
-* '''SKY (104)''' - Observation Deck
-* '''105''' - Empty
-* '''106-107''' - Parking
+* '''104''' - Skydeck
+* '''105''' - Skydeck Mezzanine
+* '''106-107''' - Sky Parking
+* '''108-110''' - Communications
 * '''RF''' - Roof
