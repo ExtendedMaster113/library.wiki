@@ -11,5 +11,6 @@
 * '''5''' - Kasaimo Shops
 * '''6''' - Service Level
 * '''7-43''' - Offices
-* '''44''' - Observation Deck
+* '''44''' - Lower Observation Deck
+* '''OD''' - Upper Observation Deck
 * '''RF''' - Roof
