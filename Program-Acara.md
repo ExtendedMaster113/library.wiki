@@ -5,3 +5,5 @@
   * Reportase Weekend (Sabtu-Minggu pukul 17:30-18:00 WIB)
 # **Permainan Game**
 * Osu! (dini hari)
+# Program keagamaan 
+* _Live From Masjidil Haram_ **(selama bulan Ramadan di waktu Sahur)**
