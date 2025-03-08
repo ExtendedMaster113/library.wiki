@@ -41,28 +41,22 @@
 # EM113 Games/Otome no Kajitsu
 ## Languages
 ### Current
-* English
-* Spanish
-* French
-* Portuguese
-* Russian
-* Dutch
-* German
-* Polish
-* Indonesian
-* Turkish
-* Greek
-* Italian
-* Japanese
-* Medefaidrin
-* Toki Pona
-### Newcomers in 2026
-* Thai
-* Vietnamese
-* Malay
-* Tamil
+* 🇬🇧English
+* 🇪🇸Spanish
+* 🇫🇷French
+* 🇵🇹Portuguese
+* 🇷🇺Russian
+* 🇳🇱Dutch
+* 🇩🇪German
+* 🇵🇱Polish
+* 🇮🇩Indonesian
+* 🇹🇷Turkish
+* 🇬🇷Greek
+* 🇮🇹Italian
+* 🇯🇵Japanese
+* 🇳🇬Medefaidrin
 ### Removed/Scrapped
 * Chinese
 * Arabic
 ### Possible/Planned
-* Shaleian
+* Korean
