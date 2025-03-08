@@ -40,16 +40,16 @@
 * EM113 Housing Estate
 # EM113 Games/Otome no Kajitsu
 ## Languages
-In the Nintendo Switch version, the options for Turkish, Greek, Indonesian, Medefaidrin and Toki Pona are not seen in the eShop.
+In the Nintendo Switch version, the options for Turkish, Greek, Indonesian, Youkinese, Medefaidrin and Toki Pona are not seen in the eShop.
 ### Current
 * English
-* Chinese
+* Youkinese
 * French
 * Spanish
+* German
+* Dutch
 * Portuguese
 * Russian
-* Dutch
-* German
 * Polish
 * Indonesian
 * Turkish
@@ -59,7 +59,7 @@ In the Nintendo Switch version, the options for Turkish, Greek, Indonesian, Mede
 * Medefaidrin
 * Toki Pona
 ### Removed/Scrapped
-* Syai
 * Arabic
 ### Possible/Planned
 * Korean
+* Chinese
