@@ -48,7 +48,7 @@
 * French
 * Korean
 * Italian
-* Brazilian Portuguese
+* Youkinese
 * Portuguese
 * Toaq (Derani)
 * Russian
