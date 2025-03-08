@@ -51,12 +51,12 @@
 * Brazilian Portuguese
 * Portuguese
 * Russian
+* Esperanto
 * Medefaidrin
 * Polish
-* Esperanto
 * Indonesian
 * Japanese
-* Wanya
+* Toki Pona
 * Thai
 * Vietnamese
 * Malay
@@ -67,4 +67,4 @@
 ### Removed/Scrapped
 * Tamanegi
 ### Possible/Planned
-* Toki Pona
+* Shaleian
