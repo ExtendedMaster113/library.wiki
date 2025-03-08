@@ -38,7 +38,7 @@
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 * Hayate TVB Tower
 * EM113 Housing Estate
-# EM113 Games/Otome no Kajitsu
+# EM113 Games/Sky Restaurant
 ## Languages
 ### Current
 * 🇬🇧 English
