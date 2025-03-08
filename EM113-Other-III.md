@@ -41,7 +41,7 @@
 # EM113 Games/Girls² X Juice=Juice Elevator Adventure
 ## Languages
 ### Notes
-In the Nintendo Switch version, the options for Turkish, Greek, Indonesian, Medefaidrin and Arabic are not seen in the eShop.
+In the Nintendo Switch version, the options for Turkish, Greek, Indonesian and Medefaidrin are not seen in the eShop.
 ### Current
 * 🇬🇧 English
 * 🇪🇸 Spanish (Español)
