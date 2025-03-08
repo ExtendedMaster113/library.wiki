@@ -46,26 +46,21 @@
 * Spanish
 * German
 * French
-* Korean
-* Italian
-* Brazilian Portuguese
 * Portuguese
 * Russian
-* Medefaidrin
 * Polish
-* Czech
 * Indonesian
-* Japanese
-* Toki Pona
-* Thai
-* Vietnamese
-* Malay
 * Turkish
-* Dutch
 * Greek
+* Czech
+* Youkinese
+* Medefaidrin
+* Japanese
+* Italian
+### Removed/Scrapped
+* Gothic
 * Arabic
-### Removed
-* Tamanegi
 ### Planned
 * Esperanto
 * Shaleian
+* Korean
