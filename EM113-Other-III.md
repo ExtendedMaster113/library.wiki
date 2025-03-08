@@ -54,7 +54,7 @@
 * 🇬🇷 Greek (Ελληνικά)
 * 🇮🇹 Italian (Italiano)
 * 🇯🇵 Japanese (日本語)
-* 🇸🇦 Arabic (عربي)
+* 🇸🇦 Arabic (العربية)
 * 🇳🇬 Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 * 🇰🇷 Korean (한국어)
 ### Removed/Scrapped
