@@ -56,9 +56,10 @@
 * 🇯🇵 Japanese (日本語)
 * 🇸🇦 Arabic (عربي)
 * 🇳🇬 Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
-* 🇰🇷 Korean (한국인)
+* 🇰🇷 Korean (한국어)
 ### Removed/Scrapped
 * Malay (Bahasa Melayu)
 * Chinese (中文)
+* Tamil (தமிழ்)
 ### Possible/Planned
-* Toki Pona
+* Toki Pona (󱥬󱦖󱥔)
