@@ -53,7 +53,7 @@
 * Turkish
 * Greek
 * Italian
-* Korean
+* Thai
 * Japanese
 * Medefaidrin
 * Toki Pona
@@ -61,4 +61,5 @@
 * Chinese
 * Arabic
 ### Possible/Planned
+* Vietnamese
 * Shaleian
