@@ -48,12 +48,14 @@
 * French
 * Korean
 * Italian
+* Brazilian Portuguese
 * Portuguese
 * Russian
 * Medefaidrin
 * Polish
 * Indonesian
 * Japanese
+### Newcomers
 * Thai
 * Vietnamese
 * Malay
@@ -63,5 +65,4 @@
 * Greek
 * Arabic
 ### Possible/Planned
-* Toaq
 * Toki Pona
