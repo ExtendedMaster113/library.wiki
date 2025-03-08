@@ -1,1 +1,0 @@
-* Dek and Upin And Tamanegi (dileburkan ke Medefaidrin)
