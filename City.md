@@ -42,6 +42,8 @@
 * English
 * Youkinese
 * Chinese
-* Thai
 * Japanese
+* Korean
+* Thai
 * Indonesian
+* Malay
