@@ -41,22 +41,22 @@
 # EM113 Games/Otome no Kajitsu
 ## Languages
 ### Current
-* 🇬🇧English
-* 🇪🇸Spanish
-* 🇫🇷French
-* 🇵🇹Portuguese
-* 🇷🇺Russian
-* 🇳🇱Dutch
-* 🇩🇪German
-* 🇵🇱Polish
-* 🇮🇩Indonesian
-* 🇹🇷Turkish
-* 🇬🇷Greek
-* 🇮🇹Italian
-* 🇯🇵Japanese
-* 🇸🇦Arabic
-* 🇳🇬Medefaidrin
-* 🇰🇷Korean
+* 🇬🇧 English
+* 🇪🇸 Spanish
+* 🇫🇷 French
+* 🇵🇹 Portuguese
+* 🇷🇺 Russian
+* 🇳🇱 Dutch
+* 🇩🇪 German
+* 🇵🇱 Polish
+* 🇮🇩 Indonesian
+* 🇹🇷 Turkish
+* 🇬🇷 Greek
+* 🇮🇹 Italian
+* 🇯🇵 Japanese
+* 🇸🇦 Arabic
+* 🇳🇬 Medefaidrin
+* 🇰🇷 Korean
 ### Removed/Scrapped
 * Chinese
 * Tamil
