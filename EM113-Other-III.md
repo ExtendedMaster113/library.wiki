@@ -38,15 +38,14 @@
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 * Hayate TVB Tower
 * EM113 Housing Estate
-# EM113 Music
+# EM113 Games/Otome no Kajitsu
 ## Languages
-In the Nintendo Switch version, the options for Turkish, Greek, Youkinese, Indonesian, Medefaidrin and Toki Pona are not seen in the eShop.
+In the Nintendo Switch version, the options for Turkish, Greek, Indonesian, Medefaidrin and Toki Pona are not seen in the eShop.
 ### Current
 * English
+* Chinese
 * French
 * Spanish
-* Youkinese
-* Medefaidrin
 * Portuguese
 * Russian
 * Dutch
@@ -57,10 +56,10 @@ In the Nintendo Switch version, the options for Turkish, Greek, Youkinese, Indon
 * Greek
 * Italian
 * Japanese
+* Medefaidrin
 * Toki Pona
 ### Removed/Scrapped
-* Lycian
-* Tamanegi
+* Syai
 * Arabic
 ### Possible/Planned
 * Korean
