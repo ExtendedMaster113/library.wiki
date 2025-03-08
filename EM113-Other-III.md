@@ -42,19 +42,19 @@
 ## Languages
 ### Current
 * English
-* Youkinese
+* Toki Pona
 * Spanish
 * German
 * French
 * Korean
 * Italian
-* Verdurian
+* Brazilian Portuguese
 * Portuguese
+* Toaq (Derani)
 * Russian
 * Medefaidrin
 * Polish
 * Indonesian
-* Toki Pona
 * Japanese
 * Thai
 * Vietnamese
