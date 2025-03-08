@@ -44,6 +44,7 @@
 * Mandarin
 * French
 * German
+* Korean
 * Italian
 * Japanese
 * Spanish
@@ -52,6 +53,9 @@
 * Polish
 * Indonesian
 * Youkinese
+* Thai
+* Vietnamese
+* Malay
 * Instrumental
 * Unknown
 * Other
