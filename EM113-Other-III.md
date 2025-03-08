@@ -51,9 +51,9 @@
 * Brazilian Portuguese
 * Portuguese
 * Russian
-* Esperanto
 * Medefaidrin
 * Polish
+* Czech
 * Indonesian
 * Japanese
 * Toki Pona
@@ -64,7 +64,8 @@
 * Dutch
 * Greek
 * Arabic
-### Removed/Scrapped
+### Removed
 * Tamanegi
-### Possible/Planned
+### Planned
+* Esperanto
 * Shaleian
