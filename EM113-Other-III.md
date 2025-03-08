@@ -53,13 +53,16 @@
 * Turkish
 * Greek
 * Italian
-* Thai
 * Japanese
 * Medefaidrin
 * Toki Pona
+### Newcomers in 2026
+* Thai
+* Vietnamese
+* Malay
+* Tamil
 ### Removed/Scrapped
 * Chinese
 * Arabic
 ### Possible/Planned
-* Vietnamese
 * Shaleian
