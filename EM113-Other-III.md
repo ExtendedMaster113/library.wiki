@@ -52,6 +52,7 @@
 * Indonesian
 * Turkish
 * Greek
+* Czech
 * Italian
 * Japanese
 * Medefaidrin
@@ -60,5 +61,4 @@
 * Chinese
 * Arabic
 ### Possible/Planned
-* Toaq
 * Korean
