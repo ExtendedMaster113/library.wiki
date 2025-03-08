@@ -11,21 +11,21 @@
 * '''M''' - Mezzanine / Service Area
 * '''MU''' - Upper Service Area (not accessible by elevator)
 * '''1-6''' - Conference Center
-* '''7-42''' - Zone 1 Offices
-* '''43-43M''' - Zone 1 Mechanical
+* '''7-41''' - Zone 1 Offices
+* '''42-43''' - Zone 1 Mechanical
 === Zone 2 ===
 * '''44''' - Office Skylobby
-* '''45-88''' - Zone 2 Offices
-* '''89-89M''' - Zone 2 Mechanical
+* '''45-87''' - Zone 2 Offices
+* '''88-89''' - Zone 2 Mechanical
 === Zone 3 ===
 * '''90''' - Hotel Skylobby
-* '''91-92''' - Hotel Guestrooms
-* '''92M''' - Hotel Service Area
+* '''91''' - Hotel Guestrooms
+* '''92''' - Hotel Service Area
 * '''93-112''' - Hotel Guestrooms
 * '''113''' - Residential Skylobby
-* '''113M''' - Residential Mezzanine
-* '''113U''' - Residential Service Area
-* '''114-136''' - Lower Residences
+* '''114''' - Residential Mezzanine
+* '''115''' - Residential Service Area
+* '''116-136''' - Lower Residences
 * '''137''' - Zone 3 Mechanical
 === Zone 4 ===
 * '''138-153''' - Upper Residences
@@ -34,12 +34,9 @@
 * '''156''' - Upper Service Level
 * '''157''' - Restaurant Service and Kitchen
 * '''158''' - Diamond View Restaurant
-* '''158M''' - Diamond View Restaurant Mezzanine
 * '''159-160''' - Triton Grand Ballroom
-* '''161''' - Diamond View Observatory Lower Level
-* '''161M''' - Diamond View Observatory Mezzanine
-* '''162''' - Diamond View Observatory Upper Level
-* '''163-163M''' - Zone 4 Mechanical
+* '''161''' - Diamond View Observatory
+* '''162-163''' - Zone 4 Mechanical
 === Zone R ===
 * '''164''' - Roof / Communications
 * '''165-173''' - Communications Floors (not accessible by elevator)
