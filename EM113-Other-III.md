@@ -40,11 +40,13 @@
 * EM113 Housing Estate
 # EM113 Music
 ## Languages
-In the Nintendo Switch version, the options for Turkish, Greek, AprilianReyvan2020, Indonesian, Medefaidrin and Thai are not seen in the eShop.
+In the Nintendo Switch version, the options for Turkish, Greek, Youkinese, Indonesian, Medefaidrin and Toki Pona are not seen in the eShop.
 ### Current
 * English
 * French
 * Spanish
+* Youkinese
+* Medefaidrin
 * Portuguese
 * Russian
 * Dutch
@@ -54,11 +56,11 @@ In the Nintendo Switch version, the options for Turkish, Greek, AprilianReyvan20
 * Turkish
 * Greek
 * Italian
-* Medefaidrin
-* Thai
-* AprilianReyvan2020
 * Japanese
+* Toki Pona
 ### Removed/Scrapped
+* Lycian
+* Tamanegi
 * Arabic
 ### Possible/Planned
 * Korean
