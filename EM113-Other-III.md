@@ -52,8 +52,8 @@
 * Indonesian
 * Turkish
 * Greek
-* Czech
 * Italian
+* Korean
 * Japanese
 * Medefaidrin
 * Toki Pona
@@ -61,4 +61,4 @@
 * Chinese
 * Arabic
 ### Possible/Planned
-* Korean
+* Shaleian
