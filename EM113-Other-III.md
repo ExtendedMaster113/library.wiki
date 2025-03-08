@@ -54,9 +54,9 @@
 * Greek
 * Italian
 * Japanese
-* Shaleian
 * Medefaidrin
 * Toki Pona
+* Tuki Tiki
 ### Removed/Scrapped
 * Chinese
 * Arabic
