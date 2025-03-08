@@ -38,12 +38,18 @@
 * Hayate TVB Tower
 * EM113 Housing Estate
 ## Languages
-* Mute
+* Chinese
 * English
 * Youkinese
-* Chinese
+* French
+* German
+* Italian
 * Japanese
-* Korean
-* Thai
+* Spanish
+* Swedish
+* Russian
+* Polish
 * Indonesian
-* Malay
+* Instrumental
+* Thai
+* Other
