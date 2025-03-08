@@ -56,7 +56,9 @@
 * 🇯🇵Japanese
 * 🇸🇦Arabic
 * 🇳🇬Medefaidrin
+* 🇰🇷Korean
 ### Removed/Scrapped
 * Chinese
+* Tamil
 ### Possible/Planned
-* Korean
+* Toki Pona
