@@ -47,6 +47,7 @@
 * German
 * French
 * Korean
+* Toaq (Derani)
 * Italian
 * Brazilian Portuguese
 * Portuguese
