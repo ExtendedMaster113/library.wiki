@@ -49,11 +49,9 @@
 * Korean
 * Italian
 * Verdurian
-* Portuguese (Brazil)
 * Portuguese
 * Russian
 * Medefaidrin
-* Greek
 * Polish
 * Indonesian
 * Toki Pona
@@ -64,7 +62,7 @@
 * Turkish
 * Dutch
 ### Removed/Scrapped
-* Tamanegi
+* Greek
 * Arabic
 ### Possible/Planned
 * Chinese
