@@ -53,8 +53,9 @@
 * Turkish
 * Greek
 * Italian
-* Medefaidrin
 * Japanese
+* Shaleian
+* Medefaidrin
 * Toki Pona
 ### Removed/Scrapped
 * Chinese
