@@ -49,6 +49,7 @@
 * Swedish
 * Russian
 * Polish
+* Indonesian
 * Instrumental
-* Other
 * Unknown
+* Other
