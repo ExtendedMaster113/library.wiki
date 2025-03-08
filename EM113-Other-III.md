@@ -58,9 +58,7 @@
 * Japanese
 * Italian
 ### Removed/Scrapped
-* Gothic
+* Dutch
 * Arabic
 ### Planned
-* Esperanto
-* Shaleian
 * Korean
