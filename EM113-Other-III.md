@@ -42,23 +42,23 @@
 ## Languages
 ### Current
 * 🇬🇧 English
-* 🇪🇸 Spanish
-* 🇫🇷 French
-* 🇵🇹 Portuguese
-* 🇷🇺 Russian
-* 🇳🇱 Dutch
-* 🇩🇪 German
-* 🇵🇱 Polish
-* 🇮🇩 Indonesian
-* 🇹🇷 Turkish
-* 🇬🇷 Greek
-* 🇮🇹 Italian
-* 🇯🇵 Japanese
-* 🇸🇦 Arabic
-* 🇳🇬 Medefaidrin
-* 🇰🇷 Korean
+* 🇪🇸 Spanish (Español)
+* 🇫🇷 French (Français)
+* 🇵🇹 Portuguese (Português)
+* 🇷🇺 Russian (Русский)
+* 🇳🇱 Dutch (Nederlands)
+* 🇩🇪 German (Deutsch)
+* 🇵🇱 Polish (Polski)
+* 🇮🇩 Indonesian (Bahasa Indonesia)
+* 🇹🇷 Turkish (Turkçe)
+* 🇬🇷 Greek (Ελληνικά)
+* 🇮🇹 Italian (Italiano)
+* 🇯🇵 Japanese (日本語)
+* 🇸🇦 Arabic (عربي)
+* 🇳🇬 Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
+* 🇰🇷 Korean (한국인)
 ### Removed/Scrapped
-* Chinese
-* Tamil
+* Malay (Bahasa Melayu)
+* Chinese (中文)
 ### Possible/Planned
 * Toki Pona
