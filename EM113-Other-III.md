@@ -54,9 +54,9 @@
 * Greek
 * Italian
 * Japanese
-* Singkong
 * Medefaidrin
 * Toki Pona
+* Vietnamese
 ### Removed/Scrapped
 * Chinese
 * Arabic
