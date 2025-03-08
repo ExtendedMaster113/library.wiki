@@ -38,7 +38,7 @@
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 * Hayate TVB Tower
 * EM113 Housing Estate
-# EM113 Games/Girls² X Juice=Juice Elevator Adventure
+# EM113 Games
 ## Languages
 ### Notes
 In the Nintendo Switch version, the options for Turkish, Greek and Indonesian are not seen in the eShop.
