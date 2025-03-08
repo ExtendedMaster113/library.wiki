@@ -56,10 +56,9 @@
 * Japanese
 * Medefaidrin
 * Toki Pona
-* Vietnamese
 ### Removed/Scrapped
 * Chinese
 * Arabic
 ### Possible/Planned
+* Toaq
 * Korean
-* Tuki Tiki
