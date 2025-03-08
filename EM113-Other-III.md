@@ -42,15 +42,13 @@
 ## Languages
 ### Current
 * English
-* Toki Pona
+* Chinese
 * Spanish
 * German
 * French
 * Korean
 * Italian
-* Youkinese
 * Portuguese
-* Toaq (Derani)
 * Russian
 * Medefaidrin
 * Polish
@@ -65,4 +63,5 @@
 * Greek
 * Arabic
 ### Possible/Planned
-* Chinese
+* Toaq
+* Toki Pona
