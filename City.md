@@ -37,7 +37,7 @@
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 * Hayate TVB Tower
 * EM113 Housing Estate
-## Music Languages
+## Languages
 * Youkinese
 * English
 * Mandarin
@@ -50,6 +50,7 @@
 * Russian
 * Polish
 * Indonesian
+* Toki Pona
 * Instrumental
 * Unknown
 * Other
