@@ -40,7 +40,6 @@
 * EM113 Housing Estate
 # EM113 Music
 ## Languages
-* Youkinese
 * English
 * Mandarin
 * French
@@ -52,7 +51,7 @@
 * Russian
 * Polish
 * Indonesian
-* Toki Pona
+* Youkinese
 * Instrumental
 * Unknown
 * Other
