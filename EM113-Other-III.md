@@ -55,9 +55,9 @@
 * Italian
 * Medefaidrin
 * Japanese
-* Arabic
 * Toki Pona
 ### Removed/Scrapped
 * Chinese
+* Arabic
 ### Planned
 * Korean
