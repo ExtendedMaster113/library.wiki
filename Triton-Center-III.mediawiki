@@ -34,7 +34,7 @@
 * '''155M''' - Upper Service Level
 * '''156''' - Restaurant Service and Kitchen
 * '''157''' - Diamond View Restaurant
-* '''158-189''' - Triton Grand Ballroom
+* '''158-159''' - Triton Grand Ballroom
 * '''160-161''' - Diamond View Observatory
 * '''162-163''' - Zone 4 Mechanical
 === Zone R ===
