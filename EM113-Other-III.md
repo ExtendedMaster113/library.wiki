@@ -54,9 +54,9 @@
 * 🇬🇷Greek
 * 🇮🇹Italian
 * 🇯🇵Japanese
+* 🇸🇦Arabic
 * 🇳🇬Medefaidrin
 ### Removed/Scrapped
 * Chinese
-* Arabic
 ### Possible/Planned
 * Korean
