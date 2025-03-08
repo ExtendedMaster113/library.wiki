@@ -54,11 +54,12 @@
 * Greek
 * Italian
 * Japanese
+* Singkong
 * Medefaidrin
 * Toki Pona
-* Tuki Tiki
 ### Removed/Scrapped
 * Chinese
 * Arabic
-### Planned
+### Possible/Planned
 * Korean
+* Tuki Tiki
