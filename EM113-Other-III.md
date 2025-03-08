@@ -47,23 +47,24 @@
 * German
 * French
 * Korean
-* Toaq (Derani)
 * Italian
 * Brazilian Portuguese
 * Portuguese
 * Russian
 * Medefaidrin
 * Polish
+* Esperanto
 * Indonesian
 * Japanese
-### Newcomers
+* Wanya
 * Thai
 * Vietnamese
 * Malay
 * Turkish
 * Dutch
-### Removed/Scrapped
 * Greek
 * Arabic
+### Removed/Scrapped
+* Tamanegi
 ### Possible/Planned
 * Toki Pona
