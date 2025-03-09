@@ -59,9 +59,7 @@ In the Nintendo Switch version, the options for Turkish, Greek and Indonesian ar
 * 🇸🇦 Arabic (العربية)
 * 🇳🇬 Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 * 🇰🇷 Korean (한국어)
-### Removed/Scrapped
-* Malay (Bahasa Melayu)
-* Chinese (中文)
-* Tamil (தமிழ்)
-### Possible/Planned
+* 🇹🇭 Thai (ไทย)
+* 🇻🇳 Vietnamese (Tiếng Việt)
+* 🇲🇾 Malay (Bahasa Melayu)
 * Toki Pona (󱥬󱦖󱥔)
