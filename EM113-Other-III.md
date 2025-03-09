@@ -52,7 +52,7 @@
 * Russian (Русский)
 * Polish (Polski)
 * Indonesian (Bahasa Indonesia)
-* Youkinese (Mimi Yōki Shin)
+* Youkinese (Yōkishin)
 * Instrumental
 * Unknown
 * Other
