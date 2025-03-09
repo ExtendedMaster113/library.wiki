@@ -43,10 +43,9 @@
 ### Current
 * English (English)
 * Youkinese (Yōkíʒĩ)
-* Korean (한국어)
-* Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 * Indonesian (Bahasa Indonesia)
 * Japanese (日本語)
+* Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 ### Newcomers
 * Spanish (Español)
 * French (Français)
@@ -57,4 +56,5 @@
 ### Planned
 * Simplified Chinese (简体中文)
 * Traditional Chinese (繁體中文)
+* Korean (한국어)
 * Thai (ไทย)
