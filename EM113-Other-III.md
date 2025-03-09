@@ -39,7 +39,7 @@
 * Hayate TVB Tower
 * EM113 Housing Estate
 # EM113 Games/Otome no Heiya/Music
-## Languages
+## Music Languages
 ### Current
 * English (English)
 * Chinese (中文)
@@ -57,7 +57,7 @@
 * Instrumental (Instrumental)
 * Unknown (???)
 * Other (…)
-### Merged into Other
+### Other
 * Korean (한국어)
 * Portuguese (Português)
 * Thai (ไทย)
