@@ -41,7 +41,7 @@
 # EM113 Games/Otome no Heiya/Music
 ## Languages
 ### Current
-* English
+* English (English)
 * Chinese (中文)
 * French (Français)
 * German (Deutsch)
