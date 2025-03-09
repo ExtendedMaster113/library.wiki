@@ -40,9 +40,7 @@
 * EM113 Housing Estate
 # EM113 Games
 ## Languages
-### Notes
-In the Nintendo Switch version, the options for Turkish, Greek, Medefaidrin, Thai, Vietnamese, Malay, Toki Pona and Indonesian are not seen in the eShop.
-### Current
+### Current Version
 * 🇬🇧 English
 * 🇪🇸 Spanish (Español)
 * 🇫🇷 French (Français)
@@ -62,4 +60,19 @@ In the Nintendo Switch version, the options for Turkish, Greek, Medefaidrin, Tha
 * 🇹🇭 Thai (ไทย)
 * 🇻🇳 Vietnamese (Tiếng Việt)
 * 🇲🇾 Malay (Bahasa Melayu)
+* 🏴󠁸󠁸󠁣󠁯󠁮󠁬󠁡󠁮󠁧󠁴󠁯󠁫󠁩󠁰󠁯󠁮󠁡󠁿 Toki Pona (󱥬󱦖󱥔)
+### Nintendo Switch Version
+* 🇬🇧 English
+* 🇪🇸 Spanish (Español)
+* 🇫🇷 French (Français)
+* 🇵🇹 Portuguese (Português)
+* 🇷🇺 Russian (Русский)
+* 🇳🇱 Dutch (Nederlands)
+* 🇩🇪 German (Deutsch)
+* 🇵🇱 Polish (Polski)
+* 🇮🇹 Italian (Italiano)
+* 🇯🇵 Japanese (日本語)
+* 🇸🇦 Arabic (العربية)
+* 🇳🇬 Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
+* 🇰🇷 Korean (한국어)
 * 🏴󠁸󠁸󠁣󠁯󠁮󠁬󠁡󠁮󠁧󠁴󠁯󠁫󠁩󠁰󠁯󠁮󠁡󠁿 Toki Pona (󱥬󱦖󱥔)
