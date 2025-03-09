@@ -53,15 +53,15 @@
 * 🇳🇬 Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 * 🇳🇱 Dutch (Nederlands)
 * 🇵🇱 Polish (Polski)
-* 🇨🇿 Czech (Čeština)
 * 🇮🇩 Indonesian (Bahasa Indonesia)
 * 🇯🇵 Japanese (日本語)
+* 🇸🇦 Arabic (العربية)
 * 🇹🇭 Thai (ไทย)
 * 🇻🇳 Vietnamese (Tiếng Việt)
 * 🇲🇾 Malay (Bahasa Melayu)
 * 🇹🇷 Turkish (Turkçe)
 * 🇬🇷 Greek (Ελληνικά)
 ### Removed
-* 🇸🇦 Arabic (العربية)
+* 🇨🇿 Czech (Čeština)
 ### Planned
 * 🏴󠁸󠁸󠁣󠁯󠁮󠁬󠁡󠁮󠁧󠁴󠁯󠁫󠁩󠁰󠁯󠁮󠁡󠁿 Toki Pona (󱥬󱦖󱥔)
