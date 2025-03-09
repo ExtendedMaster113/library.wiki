@@ -1,0 +1,14 @@
+== Acara saat ini ==
+=== Program berita ===
+* ''Youki Breaking News''
+* ''Youki News Sport''
+* ''Youki News Morning''
+* ''Youki News Business''
+* ''Youki News Daily''
+* ''Youki News Now''
+* ''Youki News Extra''
+* ''Youki News Prime''
+* ''Youki News Evening''
+* ''Youki News Ramadan'' '''(selama bulan Ramadan)'''
+* ''Youki News Crime''
+* ''Youki News Update'' '''(dihentikan sementara selama bulan Ramadan)'''
