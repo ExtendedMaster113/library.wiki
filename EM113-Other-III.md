@@ -41,7 +41,7 @@
 # EM113 Games
 ## Languages
 ### Notes
-In the Nintendo Switch version, the options for Turkish, Greek, Thai, Vietnamese, Malay and Indonesian are not seen in the eShop.
+In the Nintendo Switch version, the options for Turkish, Greek, Medefaidrin, Thai, Vietnamese, Malay, Toki Pona and Indonesian are not seen in the eShop.
 ### Current
 * 🇬🇧 English
 * 🇪🇸 Spanish (Español)
