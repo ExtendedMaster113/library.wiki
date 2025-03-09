@@ -43,11 +43,10 @@
 ### Current
 * 🇬🇧 English
 * 🇨🇳 Chinese (中文)
-* 🇩🇪 German (Deutsch)
 * 🇫🇷 French (Français)
+* 🇩🇪 German (Deutsch)
 * 🇮🇹 Italian (Italiano)
 * 🇯🇵 Japanese (日本語)
-* 🇰🇷 Korean (한국어)
 * 🇪🇸 Spanish (Español)
 * 🇸🇪 Swedish (Svenska)
 * 🇷🇺 Russian (Русский)
@@ -58,7 +57,8 @@
 * Instrumental
 * Unknown
 * Other
-### Removed/Scrapped
+### Merged into Other
+* 🇰🇷 Korean (한국어)
 * 🇵🇹 Portuguese (Português)
 * 🇹🇭 Thai (ไทย)
 * 🇻🇳 Vietnamese (Tiếng Việt)
@@ -67,5 +67,4 @@
 * 🇳🇱 Dutch (Nederlands)
 * 🇬🇷 Greek (Ελληνικά)
 * 🇸🇦 Arabic (العربية)
-### Possible/Planned
 * 🏴󠁸󠁸󠁣󠁯󠁮󠁬󠁡󠁮󠁧󠁴󠁯󠁫󠁩󠁰󠁯󠁮󠁡󠁿 Toki Pona (󱥬󱦖󱥔)
