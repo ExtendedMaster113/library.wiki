@@ -52,12 +52,11 @@
 * Russian (Русский)
 * Polish (Polski)
 * Indonesian (Bahasa Indonesia)
-* Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
-* Instrumental (Instrumental)
-* Unknown (???)
-* Other (…)
+* Youkinese (Mimi Yōki Shin)
+* Instrumental
+* Unknown
+* Other
 ### Other
-* Korean (한국어)
 * Dutch (Nederlands)
 * Portuguese (Português)
 * Czech (Čeština)
@@ -67,4 +66,6 @@
 * Turkish (Turkçe)
 * Greek (Ελληνικά)
 * Arabic (العربية)
+* Korean (한국어)
+* Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 * Toki Pona (󱥬󱦖󱥔)
