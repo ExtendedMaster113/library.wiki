@@ -62,4 +62,4 @@ In the Nintendo Switch version, the options for Turkish, Greek and Indonesian ar
 * 🇹🇭 Thai (ไทย)
 * 🇻🇳 Vietnamese (Tiếng Việt)
 * 🇲🇾 Malay (Bahasa Melayu)
-* Toki Pona (󱥬󱦖󱥔)
+* 🏴󠁸󠁸󠁣󠁯󠁮󠁬󠁡󠁮󠁧󠁴󠁯󠁫󠁩󠁰󠁯󠁮󠁡󠁿 Toki Pona (󱥬󱦖󱥔)
