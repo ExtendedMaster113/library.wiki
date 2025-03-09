@@ -43,12 +43,11 @@
 ### Current
 * English (English)
 * Simplified Chinese (简体中文)
-* Traditional Chinese (繁體中文)
+* Korean (한국어)
 * Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 * Indonesian (Bahasa Indonesia)
 * Japanese (日本語)
-* Korean (한국어)
-### Removed
+### Newcomers
 * Spanish (Español)
 * French (Français)
 * German (Deutsch)
@@ -56,4 +55,5 @@
 * Dutch (Nederlands)
 * Portuguese (Português)
 ### Planned
+* Traditional Chinese (繁體中文)
 * Thai (ไทย)
