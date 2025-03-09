@@ -66,6 +66,7 @@
 * Turkish (Turkçe)
 * Greek (Ελληνικά)
 * Arabic (العربية)
+### Planned
 * Korean (한국어)
 * Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 * Toki Pona (󱥬󱦖󱥔)
