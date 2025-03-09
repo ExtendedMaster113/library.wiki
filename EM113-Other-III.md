@@ -48,11 +48,12 @@
 * 🇫🇷 French (Français)
 * 🇰🇷 Korean (한국어)
 * 🇮🇹 Italian (Italiano)
+* 🇳🇱 Dutch (Nederlands)
 * 🇵🇹 Portuguese (Português)
 * 🇷🇺 Russian (Русский)
 * 🇳🇬 Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
-* 🇳🇱 Dutch (Nederlands)
 * 🇵🇱 Polish (Polski)
+* 🇨🇿 Czech (Čeština)
 * 🇮🇩 Indonesian (Bahasa Indonesia)
 * 🇯🇵 Japanese (日本語)
 * 🇹🇭 Thai (ไทย)
@@ -60,8 +61,8 @@
 * 🇲🇾 Malay (Bahasa Melayu)
 * 🇹🇷 Turkish (Turkçe)
 * 🇬🇷 Greek (Ελληνικά)
-* 🇸🇦 Arabic (العربية)
 ### Removed
-* 🇨🇿 Czech (Čeština)
+* 🏴󠁸󠁸󠁣󠁯󠁮󠁬󠁡󠁮󠁧󠁫󠁬󠁩󠁮󠁧󠁯󠁮󠁿 Klingon
+* 🇸🇦 Arabic (العربية)
 ### Planned
 * 🏴󠁸󠁸󠁣󠁯󠁮󠁬󠁡󠁮󠁧󠁴󠁯󠁫󠁩󠁰󠁯󠁮󠁡󠁿 Toki Pona (󱥬󱦖󱥔)
