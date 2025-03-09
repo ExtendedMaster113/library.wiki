@@ -43,30 +43,16 @@
 ### Current
 * English (English)
 * Chinese (中文)
+* Korean (한국어)
+* Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
+* Indonesian (Bahasa Indonesia)
+* Japanese (日本語)
+### Removed
+* Spanish (Español)
 * French (Français)
 * German (Deutsch)
 * Italian (Italiano)
-* Japanese (日本語)
-* Spanish (Español)
-* Swedish (Svenska)
-* Russian (Русский)
-* Polish (Polski)
-* Indonesian (Bahasa Indonesia)
-* Youkinese (Yōkishin)
-* Instrumental
-* Unknown
-* Other
-### Other
 * Dutch (Nederlands)
 * Portuguese (Português)
-* Czech (Čeština)
-* Thai (ไทย)
-* Vietnamese (Tiếng Việt)
-* Malay (Bahasa Melayu)
-* Turkish (Turkçe)
-* Greek (Ελληνικά)
-* Arabic (العربية)
 ### Planned
-* Korean (한국어)
-* Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
-* Toki Pona (󱥬󱦖󱥔)
+* Thai (ไทย)
