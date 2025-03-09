@@ -55,12 +55,12 @@
 * 🇵🇱 Polish (Polski)
 * 🇮🇩 Indonesian (Bahasa Indonesia)
 * 🇯🇵 Japanese (日本語)
-* 🇸🇦 Arabic (العربية)
 * 🇹🇭 Thai (ไทย)
 * 🇻🇳 Vietnamese (Tiếng Việt)
 * 🇲🇾 Malay (Bahasa Melayu)
 * 🇹🇷 Turkish (Turkçe)
 * 🇬🇷 Greek (Ελληνικά)
+* 🇸🇦 Arabic (العربية)
 ### Removed
 * 🇨🇿 Czech (Čeština)
 ### Planned
