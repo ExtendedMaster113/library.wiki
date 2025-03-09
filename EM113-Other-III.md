@@ -38,9 +38,9 @@
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 * Hayate TVB Tower
 * EM113 Housing Estate
-# EM113 Games
+# EM113 Games/Otome no Heiya/Localized
 ## Languages
-### Current Version
+### Current
 * 🇬🇧 English
 * 🇪🇸 Spanish (Español)
 * 🇫🇷 French (Français)
@@ -73,6 +73,4 @@
 * 🇮🇹 Italian (Italiano)
 * 🇯🇵 Japanese (日本語)
 * 🇸🇦 Arabic (العربية)
-* 🇳🇬 Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 * 🇰🇷 Korean (한국어)
-* 🏴󠁸󠁸󠁣󠁯󠁮󠁬󠁡󠁮󠁧󠁴󠁯󠁫󠁩󠁰󠁯󠁮󠁡󠁿 Toki Pona (󱥬󱦖󱥔)
