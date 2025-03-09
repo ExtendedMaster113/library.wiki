@@ -38,11 +38,11 @@
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 * Hayate TVB Tower
 * EM113 Housing Estate
-# EM113 Games/Otome no Heiya/Music
+# EM113 Games/Otome no Heiya/Translations
 ## Languages
 ### Current
 * English (English)
-* Simplified Chinese (简体中文)
+* Youkinese (Yōkíʒĩ)
 * Korean (한국어)
 * Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 * Indonesian (Bahasa Indonesia)
@@ -55,5 +55,6 @@
 * Dutch (Nederlands)
 * Portuguese (Português)
 ### Planned
+* Simplified Chinese (简体中文)
 * Traditional Chinese (繁體中文)
 * Thai (ไทย)
