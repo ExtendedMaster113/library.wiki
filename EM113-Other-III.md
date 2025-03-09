@@ -61,5 +61,7 @@
 * 🇲🇾 Malay (Bahasa Melayu)
 * 🇹🇷 Turkish (Turkçe)
 * 🇬🇷 Greek (Ελληνικά)
+### Removed
 * 🇸🇦 Arabic (العربية)
+### Planned
 * 🏴󠁸󠁸󠁣󠁯󠁮󠁬󠁡󠁮󠁧󠁴󠁯󠁫󠁩󠁰󠁯󠁮󠁡󠁿 Toki Pona (󱥬󱦖󱥔)
