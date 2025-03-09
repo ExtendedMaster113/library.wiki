@@ -1,5 +1,5 @@
 == Acara saat ini ==
-=== Program berita ===
+=== Berita ===
 * Youki News
 ** Youki Breaking News
 ** Youki News Morning
@@ -10,25 +10,25 @@
 ** Youki News Ramadan '''(selama bulan Ramadan)'''
 ** Youki News Crime
 
-==== Gelar Wicara ====
+=== Gelar Wicara ===
 
-==== Hobi & Gaya Hidup ====
+=== Hobi & Gaya Hidup ===
 
-==== Infotainment ====
+=== Infotainment ===
 * Youki Celebrities News
 
-==== Animasi ====
+=== Animasi ===
 * Youki Anime
 * Youki Cartoon
 
-==== Majalah Berita ====
+=== Majalah Berita ===
 
-==== Musik ====
+=== Musik ====
 * Youki Music Morning
 * Youki Music Japan
 * Youki Music Evening
 
-==== Olahraga ====
+=== Olahraga ===
 * Youki Sports
 
-==== Religi ====
+=== Religi ===
