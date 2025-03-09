@@ -42,6 +42,7 @@
 ## Languages
 ### Current
 * 🇬🇧 English
+* 🇨🇳 Chinese (中文)
 * 🇪🇸 Spanish (Español)
 * 🇩🇪 German (Deutsch)
 * 🇫🇷 French (Français)
@@ -49,6 +50,8 @@
 * 🇮🇹 Italian (Italiano)
 * 🇵🇹 Portuguese (Português)
 * 🇷🇺 Russian (Русский)
+* 🇳🇬 Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
+* 🇳🇱 Dutch (Nederlands)
 * 🇵🇱 Polish (Polski)
 * 🇨🇿 Czech (Čeština)
 * 🇮🇩 Indonesian (Bahasa Indonesia)
@@ -57,8 +60,6 @@
 * 🇻🇳 Vietnamese (Tiếng Việt)
 * 🇲🇾 Malay (Bahasa Melayu)
 * 🇹🇷 Turkish (Turkçe)
-* 🇳🇱 Dutch (Nederlands)
 * 🇬🇷 Greek (Ελληνικά)
 * 🇸🇦 Arabic (العربية)
-* 🇳🇬 Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 * 🏴󠁸󠁸󠁣󠁯󠁮󠁬󠁡󠁮󠁧󠁴󠁯󠁫󠁩󠁰󠁯󠁮󠁡󠁿 Toki Pona (󱥬󱦖󱥔)
