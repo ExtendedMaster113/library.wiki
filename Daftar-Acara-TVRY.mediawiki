@@ -1,14 +1,38 @@
 == Acara saat ini ==
 === Program berita ===
-* ''Youki Breaking News''
-* ''Youki News Sport''
-* ''Youki News Morning''
-* ''Youki News Business''
-* ''Youki News Daily''
-* ''Youki News Now''
-* ''Youki News Extra''
-* ''Youki News Prime''
-* ''Youki News Evening''
-* ''Youki News Ramadan'' '''(selama bulan Ramadan)'''
-* ''Youki News Crime''
-* ''Youki News Update'' '''(dihentikan sementara selama bulan Ramadan)'''
+* ''Youki News''
+** ''Youki News Morning''
+** ''Youki News Today''
+** ''Youki News Update'' '''(dihentikan sementara selama bulan Ramadan)'''
+** ''Youki News Room''
+** ''Youki News Extra''
+** ''Youki News Prime''
+** ''Youki News Sports''
+** ''Youki News Tonight''
+** ''Youki News Ramadan'' '''(selama bulan Ramadan)'''
+** ''Youki News Crime''
+** ''Youki Breaking News''
+
+==== Gelar Wicara ====
+* Youki Sport Cast
+
+==== Hobi & Gaya Hidup ====
+
+==== Infotainment ====
+* Youki C-News
+
+==== Animasi ====
+
+==== Majalah Berita ====
+
+==== Musik ====
+* Youki Music
+** Youki Music Japan
+
+==== Olahraga ====
+
+==== Religi ====
+* Islam
+** Youki IZ
+* Kristen
+** Youki IO
