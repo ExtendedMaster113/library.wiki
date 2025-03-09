@@ -1,36 +1,34 @@
 == Acara saat ini ==
 === Program berita ===
-* ''Youki News''
-** ''Youki News Breakfast'' (Setiap Hari pukul 04:00-05:00 WIB)
-** ''Youki News Morning'' (Setiap Hari pukul 08:00-10:00 WIB)
-** ''Youki News Today'' (Setiap Hari pukul 12:00-14:00 WIB)
-** ''Youki News Room'' (Setiap Hari pukul 16:00-18:00 WIB)
-** ''Youki News Extra'' (Setiap Hari pukul 18:00-18:30 WIB)
-** ''Youki News Prime'' (Setiap Hari pukul 18:30-20:00 WIB)
-** ''Youki News Election'' (Setiap Hari pukul 23:00-00:00 WIB)
-** ''Youki News Sports'' (Setiap Hari pukul 00:00-01:00 WIB)
-** ''Youki News Tonight'' (Setiap Hari pukul 01:00-02:00 WIB)
-** ''Youki News Update'' '''(dihentikan sementara selama bulan Ramadan)'''
-** ''Youki News Ramadan'' '''(selama bulan Ramadan)'''
-** ''Youki News Crime''
-** ''Youki Breaking News''
+* Youki News
+** Youki Breaking News
+** Youki News Morning
+** Youki News Daily
+** Youki News Prime
+** Youki News Evening
+** Youki News Update '''(dihentikan sementara selama bulan Ramadan)'''
+** Youki News Ramadan '''(selama bulan Ramadan)'''
+** Youki News Crime
 
 ==== Gelar Wicara ====
 
 ==== Hobi & Gaya Hidup ====
 
 ==== Infotainment ====
+* Youki Celebrities News
 
 ==== Animasi ====
+* Youki Anime
+* Youki Cartoon
 
 ==== Majalah Berita ====
 
 ==== Musik ====
-* Youki Music Morning (Setiap Hari pukul 05:00-08:00 WIB)
-* Youki Music Japan (Setiap Hari pukul 10:00-12:00 WIB)
-* Youki Music Evening (Setiap Hari pukul 14:00-16:00 WIB)
-* Youki Music Live (Setiap Hari pukul 20:00-23:00 WIB)
+* Youki Music Morning
+* Youki Music Japan
+* Youki Music Evening
 
 ==== Olahraga ====
+* Youki Sports
 
 ==== Religi ====
