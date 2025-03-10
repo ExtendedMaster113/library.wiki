@@ -42,7 +42,7 @@
 ## Languages
 ### Current
 * English (English)
-* Youkinese (Yōkíʒĩ)
+* Youkinese (Mimi Yōkíʒĩ)
 * Indonesian (Bahasa Indonesia)
 * Japanese (日本語)
 * Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
