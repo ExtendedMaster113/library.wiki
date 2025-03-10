@@ -42,8 +42,9 @@
 ## Languages
 ### Current
 * English (English)
-* Youkinese (Mimi Yōkíʒĩ)
+* Youkinese (Mimi Yōkíʒĩ/Mimi Yokishin)
 * Indonesian (Bahasa Indonesia)
+* Czech (Čeština)
 * Japanese (日本語)
 * Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
 ### Newcomers
