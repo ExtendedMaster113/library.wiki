@@ -1,8 +1,5 @@
-== Based in Tower (from Versions) ==
-* The Spire (EG881)
-* The Spire (SS Showcase)
-* McDowellopolis Skyline Tower (EGR1312)
-* Dogeville Triton Tower (Haru)
+== Notes ==
+* Based on Dogeville Triton Tower (Haru)
 == Floors ==
 === Zone 1 ===
 * '''P4-P1''' - Parking
