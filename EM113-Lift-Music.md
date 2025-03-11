@@ -1,10 +1,9 @@
 # Music Playlist
 ## Part 1
-* Cassava (Kishou Shinka)
-* Discord (QWER)
-* Beginning (AKB48)
-* Triangles (cYsmix)
-* Airplane (TYPHOON)
-## Part 2
-* Bubbles (STAYC)
-* Gangnam Style (PSY)
+* RFS5471 – キャッサバ (茶色、ピンク、白)
+* fripSide – Distant Moon
+* TYPHOON – Airplane
+* Morning Musume – Nanchatte Renai
+* cYsmix – Triangles
+* ANGERME – Hakkiri Shiyou Ze
+* QWER – Discord
