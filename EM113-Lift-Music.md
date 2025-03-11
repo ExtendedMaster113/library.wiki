@@ -1,9 +1,10 @@
 # Music Playlist
 ## Part 1
-* RFS5471 – キャッサバ (茶色、ピンク、白)
+* Kishou Shinka – Chairo Pinku Shiro no Kyassaba
 * fripSide – Distant Moon
 * TYPHOON – Airplane
 * Morning Musume – Nanchatte Renai
 * cYsmix – Triangles
 * ANGERME – Hakkiri Shiyou Ze
+* Padi – Sahabat Selamanya
 * QWER – Discord
