@@ -1,6 +1,9 @@
 ## Local Channels
 2. Info Channel
 3. EM113 Channel
+## Japanese Channels \#1
+97. NHK-G
+98. NHK-E
 ## Indonesian Channels
 100. TVRI
 101. Metro TV
@@ -19,10 +22,12 @@
 114. Kompas TV
 115. BTV
 116. CNBC Indonesia
-117. iNews
-## Japanese Channels
-118. TV Asahi
-119. Nippon TV
-120. TBS
-121. TV Tokyo
-122. Fuji TV
+117. Garuda TV
+118. Nusantara TV
+119. iNews
+## Japanese Channels \#2
+930. TV Asahi
+931. Nippon TV
+932. TBS
+933. TV Tokyo
+934. Fuji TV
