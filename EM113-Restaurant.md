@@ -34,6 +34,6 @@
   * Mbok Nom (Es Sinom)
   * STW (iced tea)
   * Susu Remaja (milk mixed with egg, honey and ginger extract)
-  * Mineral Water (192 in EM113 Logos)
-  * Coke (1 in EM113 Logos)
+  * Various Juice (73 or 75 from EM113 Logos)
+  * Mineral Water
   * Other beverages
