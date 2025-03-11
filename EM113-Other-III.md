@@ -25,7 +25,7 @@
 * Intercontinental Hotel Interchange City
 * [World Management Center](https://wiki.skyscrapersim.net/index.php?title=World_Management_Center)
 * [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
-## Fourth Party
+### Fourth Party
 * Taipei 101
 * King Power MahaNakhon
 * Shanghai Tower
@@ -34,6 +34,3 @@
 * Aldo Hotel
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 * Hayate TVB Tower
-### House
-* Ryurey House
-* ANGERME's House
