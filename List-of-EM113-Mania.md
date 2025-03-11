@@ -6,9 +6,8 @@
 * Underground (by f5ve)
 * Gangnam Style (by PSY)
 * Memes (by NIVIRO)
-* Love Machine (by Morning Musume)
+* Featured in Morning Musume
 * Cassava (by Kishou Shinka)
-* Hatsukoi Hanabie (by ANGERME)
 * Airplane (by TYPHOON)
 * Teddy Bear (by STAYC)
 * Grand Blue (by fripSide)
@@ -18,7 +17,6 @@
 * After Like (by IVE)
 * Discord (by QWER)
 ## Unlockable
-* Ups and Down (by ANGERME)
 * [**Naive and Cheating**](https://www.youtube.com/watch?v=FtneGn-X1Dg) (by Rosy Chronicle)
 * Chuwapane! (by Girls²)
 ## Downloadable
