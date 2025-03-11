@@ -6,7 +6,7 @@
 * Memes (by NIVIRO) – 3rd Party
 * Love Machine (by Morning Musume) – 3rd Party
 * Cassava (by Kishou Shinka) – 4th Party
-* Rebirth (by Lensko) – 3rd Party
+* Bibitaru Ichigeki (by ANGERME) – 3rd Party
 * Gangnam Style (by PSY) – 3rd Party
 * Airplane (by TYPHOON) – 3rd Party
 * Teddy Bear (by STAYC) – 3rd Party
