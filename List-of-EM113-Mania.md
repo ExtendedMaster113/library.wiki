@@ -5,7 +5,6 @@
 * [**Naive and Cheating**](https://www.youtube.com/watch?v=FtneGn-X1Dg) (by Rosy Chronicle)
 ## Recommend
 * Beginning (by AKB48)
-* Memes (by NIVIRO)
 * Cassava (by Kishou Shinka)
 * Airplane (by TYPHOON)
 * Letters (by Girls²)
@@ -14,8 +13,4 @@
 ## Unlockable
 * Gangnam Style (by PSY)
 * Teddy Bear (by STAYC)
-* Chuwapane! (by Girls²)
-## Downloadable
-* 1st-Party Songs
-* 3rd-Party Songs
-* 4th-Party Songs
+* Distant Moon (by fripSide)
