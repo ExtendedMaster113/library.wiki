@@ -2,7 +2,7 @@
 ## Recommend
 * Cassava (by Kishou Shinka)
 * Discord (by QWER)
-* Nanchatte Renai (by Morning Musume)
+* FOREVER (by BABYMONSTER)
 * Triangles (by cYsmix)
 * Airplane (by TYPHOON)
 * Bubbles (by STAYC)
