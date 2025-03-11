@@ -1,5 +1,4 @@
-# Music Playlist
-## Part 1
+# Random Music Playlist
 * Kishou Shinka – Chairo Pinku Shiro no Kyassaba
 * fripSide – Distant Moon
 * TYPHOON – Airplane
