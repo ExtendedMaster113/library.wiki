@@ -1,23 +1,20 @@
 # Beatmap Songs
-## Tutorial Music
+## Tutorial
 * Heavy Rotation (by AKB48)
+* After Like (by IVE)
 ## Recommend
 * Beginning (by AKB48)
-* Underground (by f5ve)
-* Gangnam Style (by PSY)
 * Memes (by NIVIRO)
-* Featured in Morning Musume
 * Cassava (by Kishou Shinka)
 * Airplane (by TYPHOON)
-* Teddy Bear (by STAYC)
-* Grand Blue (by fripSide)
 * Letters (by Girls²)
 * Bubbles (by STAYC)
 * IEAUЮỌOĪ (by RFS5471)
-* After Like (by IVE)
 * Discord (by QWER)
 ## Unlockable
 * [**Naive and Cheating**](https://www.youtube.com/watch?v=FtneGn-X1Dg) (by Rosy Chronicle)
+* Gangnam Style (by PSY)
+* Teddy Bear (by STAYC)
 * Chuwapane! (by Girls²)
 ## Downloadable
 * 1st-Party Songs
