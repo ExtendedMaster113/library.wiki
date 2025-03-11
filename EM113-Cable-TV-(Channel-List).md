@@ -1,33 +1,23 @@
-## Local Channels-A
-2. Info Channel
-3. EM113 Channel
-## Local Channels-B
-97. NHK-G
-98. NHK-E
-99. TVRI
-100. Metro TV
-101. SEA Today
-102. CNN Indonesia
-103. tvOne
-104. Trans TV
-105. Trans 7
-106. MAGNA TV
-107. SCTV
-108. Indosiar
-109. ANTV
-110. RCTI
-111. GTV
-112. MNCTV
-113. RTV
-114. Kompas TV
-115. BTV
-116. CNBC Indonesia
-117. Garuda TV
-118. Nusantara TV
-119. iNews
-## Japanese Channels
-930. TV Asahi
-931. Nippon TV
-932. TBS
-933. TV Tokyo
-934. Fuji TV
+## Channels
+* 0001: EM113 Channel HD
+* 0002: EM113 Channel
+* 0400: MDTV
+* 0919: TVRI
+* 0920: Metro TV
+* 0922: CNN Indonesia
+* 0923: tvOne
+* 0924: Trans TV
+* 0925: Trans 7
+* 0927: SCTV
+* 0928: Indosiar
+* 0929: ANTV
+* 0930: RCTI
+* 0931: GTV
+* 0932: MNCTV
+* 0933: RTV
+* 0934: Kompas TV
+* 0935: BTV
+* 0936: Nusantara TV
+* 0937: Garuda TV
+* 0939: ANGERME TV Indonesia
+* 0945: iNews
