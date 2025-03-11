@@ -10,7 +10,6 @@
 * Airplane (by TYPHOON)
 * Letters (by Girls²)
 * Bubbles (by STAYC)
-* IEAUЮỌOĪ (by RFS5471)
 * Discord (by QWER)
 ## Unlockable
 * Gangnam Style (by PSY)
