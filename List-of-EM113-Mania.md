@@ -2,6 +2,7 @@
 ## Tutorial
 * Heavy Rotation (by AKB48)
 * After Like (by IVE)
+* [**Naive and Cheating**](https://www.youtube.com/watch?v=FtneGn-X1Dg) (by Rosy Chronicle)
 ## Recommend
 * Beginning (by AKB48)
 * Memes (by NIVIRO)
@@ -12,7 +13,6 @@
 * IEAUЮỌOĪ (by RFS5471)
 * Discord (by QWER)
 ## Unlockable
-* [**Naive and Cheating**](https://www.youtube.com/watch?v=FtneGn-X1Dg) (by Rosy Chronicle)
 * Gangnam Style (by PSY)
 * Teddy Bear (by STAYC)
 * Chuwapane! (by Girls²)
