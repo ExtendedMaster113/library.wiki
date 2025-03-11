@@ -1,6 +1,7 @@
-## Local Channels
+## Local Channels-A
 2. Info Channel
 3. EM113 Channel
+## Local Channels-B
 97. NHK-G
 98. NHK-E
 99. TVRI
