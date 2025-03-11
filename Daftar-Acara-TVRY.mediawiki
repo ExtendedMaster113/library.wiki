@@ -3,8 +3,6 @@
 * Youki News
 ** Youki Breaking News
 ** Youki News Morning
-** Youki News Daily
-** Youki News Prime
 ** Youki News Evening
 ** Youki News Update '''(dihentikan sementara selama bulan Ramadan)'''
 ** Youki News Ramadan '''(selama bulan Ramadan)'''
@@ -32,3 +30,6 @@
 * Youki Sports
 
 === Religi ===
+
+=== Permainan Game ===
+* Osu! (dini hari)
