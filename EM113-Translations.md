@@ -1,11 +1,9 @@
 ## Current
-* English (US)
-* English (UK)
-* Mimi Yōkíʒĩ (Yōkímäçí)
+* English
 * Oberi Ɔkaimɛ
 * la .lojban.
 * toki pona
-* 日本語 (日本)
+* 日本語
 * 中文
 * Polski
 * Español
@@ -20,3 +18,4 @@
 * Italiano
 * Tóaqzu
 * عربي
+* Mimi Yōkíʒĩ
