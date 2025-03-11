@@ -1,30 +1,33 @@
 ## Indonesian Channels \#1
 * TVRI
 * RTV
-* RCTI
 * CNN Indonesia
 * MDTV
-* MNCTV
+* MAGNA TV
 * SCTV
 * Indosiar
 * Trans 7
 * Trans TV
 * ANTV
-* GTV
+* BTV
 * tv0ne
 * Kompas TV
 * Metro TV
 * iNews
 * JTV
-* Nusantara TV
 * Garuda TV
-## Japanese Channels
+* Nusantara TV
+## Japanese Channels #1
+* TV Tokyo
 * TV Asahi
+* Nippon TV
+* Fuji TV
 ## Indonesian Channels \#2
-* CNBC Indonesia
-* MOJI
+* MOJI TV
 * Mentari TV
-* VTV
-* MAGNA TV
-* BN TV
-* BTV
+## Japanese Channels #2
+* TBS
+## Indonesian Channels \#3
+* RCTI
+* GTV
+* MNCTV
