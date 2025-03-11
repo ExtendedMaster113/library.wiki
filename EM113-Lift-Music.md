@@ -1,8 +1,10 @@
 # Music Playlist
-## Recommend
-* Cassava (by Kishou Shinka)
-* Discord (by QWER)
-* Beginning (by AKB48)
-* Triangles (by cYsmix)
-* Airplane (by TYPHOON)
-* Bubbles (by STAYC)
+## Part 1
+* Cassava (Kishou Shinka)
+* Discord (QWER)
+* Beginning (AKB48)
+* Triangles (cYsmix)
+* Airplane (TYPHOON)
+## Part 2
+* Bubbles (STAYC)
+* Gangnam Style (PSY)
