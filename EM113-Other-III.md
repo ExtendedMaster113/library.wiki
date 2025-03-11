@@ -38,18 +38,6 @@
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 * Hayate TVB Tower
 * EM113 Housing Estate
-# EM113 Games/Otome no Heiya/Translations
-## Languages
-### Current
-* English (English)
-* Simplified Chinese (简体中文)
-* French (Français)
-* German (Deutsch)
-* Italian (Italiano)
-* Japanese (日本語)
-* Spanish (Español)
-* Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
-* Russian (Русский)
-* Polish (Polski)
-* Indonesian (Bahasa Indonesia)
-* Youkinese (Mimi Yōkíʒĩ/Mimi Yokishin)
+## Included Buildings II
+* Ryurey House
+* ANGERME's House
