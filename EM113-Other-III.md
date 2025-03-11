@@ -42,20 +42,14 @@
 ## Languages
 ### Current
 * English (English)
-* Youkinese (Mimi Yōkíʒĩ/Mimi Yokishin)
-* Indonesian (Bahasa Indonesia)
-* Czech (Čeština)
-* Japanese (日本語)
-* Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
-### Newcomers
-* Spanish (Español)
+* Simplified Chinese (简体中文)
 * French (Français)
 * German (Deutsch)
 * Italian (Italiano)
-* Dutch (Nederlands)
-* Portuguese (Português)
-### Planned
-* Simplified Chinese (简体中文)
-* Traditional Chinese (繁體中文)
-* Korean (한국어)
-* Thai (ไทย)
+* Japanese (日本語)
+* Spanish (Español)
+* Medefaidrin (𖹝𖹰𖹯𖹼𖹫 𖹚𖹬𖹾𖹠𖹯)
+* Russian (Русский)
+* Polish (Polski)
+* Indonesian (Bahasa Indonesia)
+* Youkinese (Mimi Yōkíʒĩ/Mimi Yokishin)
