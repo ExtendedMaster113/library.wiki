@@ -2,9 +2,9 @@
 * Foods
   * Traditional cakes
   * Kue lumpur
-  * Martabak
+  * _Spring Bed_ (martabak)
   * _Makura_ (spring rolls)
-  * Rrisoles
+  * Risoles
   * Fancy meals
   * Steaks
   * Burgers
@@ -19,6 +19,7 @@
   * Snack used as a codename for Android operating system versions
   * Foods and Snack featured in Hello! Project member series
   * Krisdayanti (fried chicken intensine satay)
+  * Medefaidrin Foods
   * Other foods
 * Condiments
   * Black pepper sauce (33 levels)
