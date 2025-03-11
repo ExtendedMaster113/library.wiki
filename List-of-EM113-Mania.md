@@ -1,6 +1,6 @@
 # Beatmap Songs
 ## Recommend
-* Beginning (by AKB48)
+* Nanchatte (by Morning Musume)
 * Cassava (by Kishou Shinka)
 * Airplane (by TYPHOON)
 * Letters (by Girls²)
