@@ -1,4 +1,4 @@
-# Beatmap Songs
+# EM113 Mania/Beatmap Songs
 ## Tutorial Music
 * [**Naive and Cheating**](https://www.youtube.com/watch?v=FtneGn-X1Dg) (by Rosy Chronicle) – 3rd Party
 ## Recommend
@@ -6,7 +6,8 @@
 * Memes (by NIVIRO) – 3rd Party
 * Love Machine (by Morning Musume) – 3rd Party
 * Cassava (by Kishou Shinka) – 4th Party
-* Cetus (by Lensko) – 3rd Party
+* Rebirth (by Lensko) – 3rd Party
+* Gangnam Style (by PSY) – 3rd Party
 * Airplane (by TYPHOON) – 3rd Party
 * Teddy Bear (by STAYC) – 3rd Party
 * Colorful Objects (by Tapioka Musume) – 4th Party
