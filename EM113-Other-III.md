@@ -1,7 +1,10 @@
 # City
 ## Included Buildings
+### First-Party
 * [Kobushi Complex](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Kobushi-Complex)
 * [Ayaka Tower 5](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Ayaka-Tower-5)
+* EM113 Housing Estate
+### Third-Party
 * [Observation Tower](https://wiki.skyscrapersim.net/index.php?title=Observation_Tower)
 * [Glass Tower](https://wiki.skyscrapersim.net/index.php?title=Glass_Tower)
 * [Wilis Tower](https://wiki.skyscrapersim.net/index.php?title=Sears_Tower)
@@ -22,22 +25,15 @@
 * Intercontinental Hotel Interchange City
 * [World Management Center](https://wiki.skyscrapersim.net/index.php?title=World_Management_Center)
 * [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
-* [Fukumura Tower](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Fukumura-Tower)
-* [Sayumi Tower](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Sayumi-Tower)
-* [Inori Tower](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Inori-Tower)
+## Fourth Party
 * Taipei 101
 * King Power MahaNakhon
 * Shanghai Tower
 * Abeno Harukas
 * Tokyo Skytree
 * Aldo Hotel
-* [Central Tower II](https://skyscrapersim.fandom.com/wiki/Central_Tower_II)
-* [Norman Center III](https://skyscrapersim.fandom.com/wiki/Norman_Center_III)
-* [Norman Center 4](https://skyscrapersim.fandom.com/wiki/Norman_Center_4)
-* [Triton Center 4](https://skyscrapersim.fandom.com/wiki/Triton_Centre_4)
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 * Hayate TVB Tower
-* EM113 Housing Estate
-## Included Buildings II
+### House
 * Ryurey House
 * ANGERME's House
