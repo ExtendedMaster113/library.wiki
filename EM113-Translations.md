@@ -3,7 +3,6 @@
 * English (UK)
 * Mimi Yōkíʒĩ (Yōkímäçí)
 * Oberi Ɔkaimɛ
-* Tóaqzu
 * la .lojban.
 * toki pona
 * 日本語 (日本)
@@ -19,4 +18,5 @@
 * Turkçe
 * Ελληνικά
 * Italiano
+* Tóaqzu
 * عربي
