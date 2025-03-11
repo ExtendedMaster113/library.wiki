@@ -1,10 +1,10 @@
 # Notable menus
 * Foods
   * Traditional cakes
-  * Lapindo (kue lumpur)
-  * Spring Bed (martabak)
-  * Bantal (spring rolls)
-  * Guling (risoles)
+  * Kue lumpur
+  * Martabak
+  * _Makura_ (spring rolls)
+  * Rrisoles
   * Fancy meals
   * Steaks
   * Burgers
@@ -17,6 +17,7 @@
   * Ice creams
   * Foods featured in One Piece manga series
   * Snack used as a codename for Android operating system versions
+  * Foods and Snack featured in Hello! Project member series
   * Krisdayanti (fried chicken intensine satay)
   * Other foods
 * Condiments
@@ -32,4 +33,5 @@
   * Mbok Nom (Es Sinom)
   * STW (iced tea)
   * Susu Remaja (milk mixed with egg, honey and ginger extract)
+  * Mineral Water (192 in EM113 Logos)
   * Other beverages
