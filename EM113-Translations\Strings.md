@@ -12,4 +12,8 @@
 * Русский
 * Čeština
 * Bahasa Indonesia
-* Medefaidrin
+* Turkçe
+* Ελληνικά
+* Italiano
+* عربي
+* Mimi Yōkíʒĩ
