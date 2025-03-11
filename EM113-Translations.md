@@ -1,8 +1,10 @@
-* English
+* English (US)
+* English (UK)
+* Mimi Yōkíʒĩ (Yōkímäçí)
 * Tóaqzu
 * la .lojban.
 * toki pona
-* 日本語
+* 日本語 (日本)
 * 中文
 * Polski
 * Español
@@ -16,4 +18,3 @@
 * Ελληνικά
 * Italiano
 * عربي
-* Mimi Yōkíʒĩ
