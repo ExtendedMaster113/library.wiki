@@ -1,4 +1,4 @@
-# EM113 Mania/Beatmap Songs
+# Beatmap Songs
 ## Tutorial Music
 * [**Naive and Cheating**](https://www.youtube.com/watch?v=FtneGn-X1Dg) (by Rosy Chronicle) – 3rd Party
 ## Recommend
