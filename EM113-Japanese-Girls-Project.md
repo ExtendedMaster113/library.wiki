@@ -1,6 +1,9 @@
+## Template
+### Members
+* Nickname (Seiyuu)
 ## Members
-* Hana Kajitsu (Haruka Shimazaki)
-* Dukuma Abinzy (Sayaka Yamamoto)
-* Nimazid Youki (Mayu Watanabe)
+* Hana (Haruka Shimazaki)
+* Dukuma (Sayaka Yamamoto)
+* Nimazid (Mayu Watanabe)
 * Pimeja (Momona Kasahara)
 * Walo (Inori Minase)
