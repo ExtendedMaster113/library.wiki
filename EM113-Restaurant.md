@@ -19,7 +19,7 @@
   * Snack used as a codename for Android operating system versions
   * Foods and Snack featured in Hello! Project member series
   * Krisdayanti (fried chicken intensine satay)
-  * Medefaidrin Foods
+  * Yisru (fufu)
   * Other foods
 * Condiments
   * Black pepper sauce (33 levels)
