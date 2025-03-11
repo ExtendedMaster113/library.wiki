@@ -35,4 +35,5 @@
   * STW (iced tea)
   * Susu Remaja (milk mixed with egg, honey and ginger extract)
   * Mineral Water (192 in EM113 Logos)
+  * Coke (1 in EM113 Logos)
   * Other beverages
