@@ -1,1 +1,0 @@
-* [ウブとズル](https://www.youtube.com/watch?v=FtneGn-X1Dg)
