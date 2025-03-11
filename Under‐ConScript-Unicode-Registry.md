@@ -1,4 +1,4 @@
-# 2025 + 2022
+# Plane 0
 * Tengwar
 * Cirth
 * Engsvanyali
@@ -58,7 +58,6 @@
 * Martin Hexadecimal Numerals
 * Cylenian
 * Syrrin
-* Tamanegi
 * Graflect
 * Whitaker Hexadecimal Numerals
 * Deini
@@ -66,16 +65,15 @@
 * ???
 * ???
 * Iranic
-* ???
 * Tassarunese
 * Zese
 * Grawlixes
-* Old Hungarian
+* Old Hungarian (Withdrawn)
 * ???
 * ???
 * ???
 * ???
-* Kamakawi
+* Kamakawi (in Momusu Sans)
 * ???
 * ???
 * ???
@@ -90,7 +88,7 @@
 * ???
 * ???
 * ???
-* Camp Duodecimal Numerals
+* Camp Duodecimal Numerals (in Nishiki-Teki)
 * ???
 * ???
 * ???
@@ -103,6 +101,7 @@
 * ???
 * Aiha
 * Klingon
+# Plane F
 * Kinya Syllables
 * Pikto
 * Derani
@@ -110,13 +109,11 @@
 * Semtog
 * Sitelen Pona
 * Sitelen Pona Extended-A
-* Aneruwik
-* Goma
 * Shidinn
 * Titi Pula
 * Sitelen Pona Radicals
-* ???
-* ???
+* Tengwar-Ex
+* Rumilian Sarati
 * ???
 * ???
 * ???
@@ -129,9 +126,9 @@
 * Shaleian
 * Sarati (Moved)
 * Zbalermorna
-* ???
+* Shaleian Extended (Removed)
 * Visible Speech Extended
-* ???
+* New English Alphabet
 * ???
 * ???
 * ???
