@@ -1,7 +1,7 @@
 > Removing Language with Toaq instead of Japanese
 ## Current
 * English
-* Youkishin
+* Bahasa Indonesia
 * la .lojban.
 * toki pona
 * 日本語
@@ -13,10 +13,6 @@
 * Deutsch
 * Русский
 * Čeština
-* Bahasa Indonesia
-* Turkçe
-* Ελληνικά
-* Italiano
 ## Removed/Scrapped
 * Tóaqzu
 * عربي
