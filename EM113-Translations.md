@@ -1,6 +1,6 @@
 ## Current
 * English
-* Oberi Ɔkaimɛ
+* Automatic
 * la .lojban.
 * toki pona
 * 日本語
@@ -11,6 +11,7 @@
 * Français
 * Deutsch
 * Русский
+* Nederlands
 * Čeština
 * Bahasa Indonesia
 * Turkçe
@@ -20,4 +21,4 @@
 * Tóaqzu
 * عربي
 ## Possible/Planned
-* Nederlands
+* 한국어
