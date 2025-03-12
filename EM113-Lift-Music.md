@@ -9,5 +9,5 @@
 * Girls² – Chuwapane!
 * Tobu – Candyland
 * IKU – Kanashii Seiza
-## Regular
+## Random Music Playlist (on Idle Music)
 * cYsmix – Triangles
