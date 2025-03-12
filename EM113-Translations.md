@@ -16,6 +16,8 @@
 * Turkçe
 * Ελληνικά
 * Italiano
+## Removed/Scrapped
 * Tóaqzu
 * عربي
-* Mimi Yōkíʒĩ
+## Possible/Planned
+* Nederlands
