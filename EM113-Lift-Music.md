@@ -1,7 +1,7 @@
-## Random Music Playlist (for Artists)
-* Kishou Shinka
-* fripSide
-* Morning Musume
-* Tobu
+## Random Music Playlist
+* Kishou Shinka - Chairo Pinku Shiro no Kyassaba
+* fripSide - Distant Moon
+* Morning Musume - Nanchatte Renai
 ## Random Music Playlist (on Idle Music)
-* cYsmix – Triangles
+* cYsmix - Triangles
+* Tobu - Candyland
