@@ -1,9 +1,13 @@
-# Random Music Playlist
+## Random Music Playlist
 * Kishou Shinka – Chairo Pinku Shiro no Kyassaba
 * fripSide – Distant Moon
 * TYPHOON – Airplane
 * Morning Musume – Nanchatte Renai
-* cYsmix – Triangles
+* QWER – Discord
 * ANGERME – Hakkiri Shiyou Ze
 * Padi – Sahabat Selamanya
-* QWER – Discord
+* Girls² – Chuwapane!
+* Tobu – Candyland
+* IKU – Kanashii Seiza
+## Regular
+* cYsmix – Triangles
