@@ -1,5 +1,5 @@
 ## Notes
-* Toaq (instead of Japanese) has Removed
+> Toaq (instead of Japanese) has Removed
 ## Current
 * English
 * Youkishin
