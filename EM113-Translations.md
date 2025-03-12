@@ -1,6 +1,8 @@
+## Notes
+* Toaq (instead of Japanese) has Removed
 ## Current
 * English
-* Automatic
+* Youkishin
 * la .lojban.
 * toki pona
 * 日本語
@@ -11,7 +13,6 @@
 * Français
 * Deutsch
 * Русский
-* Nederlands
 * Čeština
 * Bahasa Indonesia
 * Turkçe
