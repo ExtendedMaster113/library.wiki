@@ -1,4 +1,4 @@
-> Removed in Toaq instead of Japanese
+> Removing Language with Toaq instead of Japanese
 ## Current
 * English
 * Youkishin
