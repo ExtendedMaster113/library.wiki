@@ -1,5 +1,4 @@
-## Notes
-> Toaq (instead of Japanese) has Removed
+> Removed Language in Toaq instead of Japanese
 ## Current
 * English
 * Youkishin
