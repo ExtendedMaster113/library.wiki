@@ -1,4 +1,4 @@
-> Removing Language with Toaq instead of Japanese
+> Remove Language: Toaq instead of Japanese
 ## Current
 * English
 * Bahasa Indonesia
