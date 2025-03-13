@@ -3,4 +3,4 @@
 ## Versi Siang
 * Private Use Area
 ## Versi Malam
-* The Unicode Standard
+* Unicode
