@@ -1,18 +1,24 @@
 == Floors ==
-* '''B2-B1''' - Underground Parking
-* '''C''' - Concourse, Street Level
-* '''L''' - Main Lobby
-* '''2-14''' - Aboveground Parking
-* '''15''' - Zone L Mechanical
-* '''16''' - Rooftop Parking
-* '''17-50''' - Zone 1 Offices
-* '''51''' - Zone 1 Mechanical
-* '''52''' - Zone 2 Office Skylobby
-* '''53-87''' - Zone 2 Offices
-* '''88-89''' - Zone 2 Mechanical
-* '''90''' - Zone 3 Office Skylobby
-* '''91-134''' - Zone 3 Offices
-* '''135-136''' - Skydeck
-* '''137-140''' - Communications
-* '''141-142''' - Zone 3 Mechanical
+* '''B3-B2''' - Parking, Mechanical
+* '''B1''' - Basement Mall
+* '''G''' - Main Lobby
+* '''1''' - Lift Lobby, Mall
+* '''2-4''' - Mall
+* '''5-5M''' - Supermarket
+* '''6-12''' - Mall
+* '''14-16''' - Mall
+* '''17''' - Upper Lift Lobby, Mall
+* '''18-25''' - Mall
+* '''26-51''' - Offices
+* '''52''' - Mechanical
+* '''53-87''' - Offices
+* '''88-89''' - Mechanical
+* '''90''' - Upper Skylobby
+* '''91-133''' - Offices
+* '''134''' - Restaurant Kitchen
+* '''135''' - Restaurant
+* '''136''' - Service Mezzanine
+* '''137''' - Observation Deck
+* '''138-140''' - Communications
+* '''141-142''' - Topside Mechanical
 * '''RF''' - Roof
