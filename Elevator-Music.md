@@ -13,6 +13,7 @@
 * Tobu - Roots
 * …
 * さくらんぼ　Full Version-Sakuranbo
+* °C-ute - Massara Blue Jeans
 ### Plane 1
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
@@ -26,34 +27,27 @@
 * cubesato - April Showers
 * AKB48 - Heavy Rotation
 * Soundtrack Fakta +62
+* RFS5471 - 𖹋𖹏𖹍𖹒𖹓𖹚𖹝𖹞
 * °C-ute - FOREVER LOVE
 * ANGERME - Ups and Down
+* Skyscrapersim - intro.ogg
 ### Plane 2
-* Morning Musume - Fantasy ga Hajimaru
 * Berryz Kobo - Manatsu no Kajitsu
-* °C-ute - Massara Blue Jeans
+* Morning Musume - 3, 2, 1 Breakin' Out
+* RFS5471 - Kyassaba (Chairo Pinku Shiro)
 * S/mileage - Uchouten Love
 * Girls² - Chuwapane!
 * Tobu - ^^®
 * 3rd Prototype - Get In
-* Girls² - Centimeter
 * SeVen.13 - Limitless
 * OLWIK - Villain (feat. Tyler Fiore)
-* RFS5471 - Kyassaba (Chairo Pinku Shiro)
-* RFS5471 - 𖹋𖹏𖹍𖹒𖹓𖹚𖹝𖹞
-* Morning Musume - Koi no Dance Site
-* Morning Musume - 3, 2, 1 Breakin' Out
-* Morning Musume - Sexy Cats Speech
-* Morning Musume - Super Neko World
 ### Plane 4
 * Morning Musume - One Two Three
 * Morning Musume - Love Machine
 * Morning Musume - Help Me!!
 * Morning Musume - Moonlight night
+* Morning Musume - Sexy Cats Speech
 * Morning Musume '14 - What Is LOVE
 * Morning Musume '15 - Tsumetai Kaze to Kataomoi
 * °C-ute - Kiss me Aishiteru
 * °C-ute - The Power
-* ANGERME - Watashi Wo Tsukuru No Wa Watashi
-* BEYOOOOONDS - Vitamin ME (short ver.)
-* OCHA NORMA - cha cha SING
