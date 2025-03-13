@@ -23,3 +23,5 @@
 * RFS5471 - Kasa no On'na
 * Tobu - ^^®
 * °C-ute - The Power
+* Morning Musume '14 - What's Is LOVE?
+* 3rd Prototype - Get In
