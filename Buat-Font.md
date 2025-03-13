@@ -1,6 +1,6 @@
-Buat Font (Versi Pagi)
+## Versi Pagi
 * Today's Kanji
-Buat Font (Versi Siang)
+## Versi Siang
 * Private Use Area
-Buat Font (Versi Malam)
+## Versi Malam
 * The Unicode Standard
