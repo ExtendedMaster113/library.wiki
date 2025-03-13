@@ -1,18 +1,27 @@
 == Floors ==
 * '''B6-B1''' - Parking
-* '''G''' - Ground Floor
-* '''L''' - Main Lobby
+* '''LL''' - Lower Lobby
+* '''C''' - Concourse Level
+* '''G''' - Ground Lobby
 * '''M''' - Mezzanine
-* '''3-45''' - Zone 1 Offices
-* '''46''' - Rocket Chicken
-* '''47''' - Hotel Skylobby
-* '''48-49''' - Mechanical
-* '''50''' - Zone 2 Office Skylobby
-* '''51-85''' - Zone 2 Offices
-* '''86-100''' - Hotel Rooms
-* '''101''' - Mechanical
+* '''2''' - Rumah Mas Reyvan
+* '''3''' - International Level
+* '''4-30''' - Zone 1 Offices
+* '''31-32''' - Mechanical
+* '''33-34''' - Zone 2 Skylobby
+* '''35-63''' - Zone 2 Offices
+* '''64-65''' - Mechanical
+* '''66-67''' - Zone 3 Skylobby
+* '''68-85''' - Zone 3 Offices
+* '''86-98''' - Hotel Rooms
+* '''99''' - Alternate Observation Deck and Restaurant
+* '''100-101''' - Mechanical
 * '''102''' - Hotel Service Level
-* '''103''' - Zone 3 Office Skylobby
-* '''104-117''' - Hotel Rooms
-* '''118-139''' - Zone 3 Offices
+* '''103''' - Lower Observation Deck
+* '''104-122''' - Hotel Rooms
+* '''123''' - Upper Observation Deck
+* '''124''' - Pool Maintenance
+* '''125''' - Sky Pool and Bar
+* '''126-128''' - Communications
+* '''129-130''' - Mechanical
 * '''RF''' - Roof
