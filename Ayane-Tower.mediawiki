@@ -1,18 +1,16 @@
 == Floors ==
-* '''B6-B1''' - Parking
-* '''LC''' - Lower Concourse
-* '''UC''' - Upper Concourse
-* '''G''' - Ground Floor, Main Lobby
-* '''R''' - Restaurant
-* '''2-3''' - Zone 1 Mechanical
-* '''4-39''' - Zone 1 Offices
-* '''40-41''' - Zone 2 Skylobby
-* '''42-43''' - Zone 2 Mechanical
-* '''44-82''' - Zone 2 Offices
-* '''83-83M''' - Zone 3 Skylobby, Skydeck Entrance
-* '''84-87''' - Zone 3 Mechanical
-* '''88-134''' - Zone 3 Offices
-* '''135-136''' - Ayane Skydeck
+* '''C''' - Concourse, Main Street Level
+* '''L''' - Main Lobby, Upper Street Level
+* '''2-17''' - Parking
+* '''18-19''' - Zone L Mechanical
+* '''20-47''' - Zone 1 Offices
+* '''48-49''' - Zone 1 Mechanical
+* '''50''' - Zone 2 Skylobby
+* '''51-87''' - Zone 2 Offices
+* '''88-89''' - Zone 2 Mechanical
+* '''90''' - Zone 3 Skylobby
+* '''91-134''' - Zone 3 Offices
+* '''135-136''' - Skydeck
 * '''137-140''' - Communications
-* '''141-142''' - Zone 4 Mechanical
+* '''141-142''' - Zone 3 Mechanical
 * '''RF''' - Roof
