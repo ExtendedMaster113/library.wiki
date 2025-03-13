@@ -10,18 +10,10 @@
 * '''43-44''' - Zone 1 Mechanical
 * '''45''' - Zone 2 Skylobby
 * '''46-82''' - Zone 2 Offices
-* '''83''' - Hotel Skylobby
-* '''84''' - Zone 2 Offices
-* '''85''' - Zone 2 Service Level
-* '''86-98''' - Hotel Rooms
-* '''99''' - Alternate Observation Deck and Restaurant
-* '''100-101''' - Zone 2 Mechanical
-* '''102''' - Hotel Service Level
-* '''103''' - Lower Observation Deck
-* '''104-122''' - Hotel Rooms
-* '''123''' - Upper Observation Deck
-* '''124''' - Pool Maintenance
-* '''125''' - Sky Pool and Bar
-* '''126-128''' - Communications
-* '''129-130''' - Zone 3 Mechanical
-* '''RF''' - Roof
+* '''83''' - Upper Skylobby, Lower Skydeck, and Restaurant
+* '''84-84M3''' - Zone 2 Mechanical/Express Zone
+* '''85-86''' - Upper Skydeck
+* '''87-90''' - Communications
+* '''91-92''' - Topside Mechanical
+* '''R''' - Outdoor Skydeck
+* '''RR''' - Roof
