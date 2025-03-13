@@ -17,9 +17,9 @@
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
+* S/mileage - Uchouten Love
 * Berryz Kobo - Manatsu no Kajitsu
 * MDK - Button Masher
-* AKB48 - Heavy Rotation
 * OLWIK - Villain (feat. Tyler Fiore)
-* RFS5471 - キャッサバ（茶色・ピンク・白）
-* S/mileage - Uchouten Love
+* キャッサバ（茶色・ピンク・白）
+* AKB48 - Heavy Rotation
