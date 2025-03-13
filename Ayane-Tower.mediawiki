@@ -1,20 +1,19 @@
 == Floors ==
 * '''B6-B1''' - Parking
 * '''LL''' - Lower Level, Mall
-* '''C''' - Concourse Lobby, Mall
-* '''G''' - Ground Lobby, Mall
-* '''M''' - Mezzanine, Mall
-* '''HL''' - Hotel Lobby, Mall
-* '''3-6''' - Mall
-* '''7-8''' - Mechanical
-* '''9-28''' - Zone 1 Offices
-* '''29-32''' - Mechanical
-* '''33-34''' - Zone 2 Skylobby
-* '''35-63''' - Zone 2 Offices
-* '''64-65''' - Mechanical
-* '''66-67''' - Zone 3 Skylobby
-* '''68-85''' - Zone 3 Offices
-* '''86-98''' - Hotel Rooms
+* '''CL''' - Concourse Level, Mall
+* '''ML''' - Main Lobby, Mall
+* '''IL''' - International Level, Mall
+* '''2-14''' - Mall
+* '''15-16''' - Mechanical
+* '''17-42''' - Zone 1 Offices
+* '''43-44''' - Mechanical
+* '''45''' - Zone 2 Skylobby
+* '''46-84''' - Zone 2 Offices
+* '''85''' - Hotel Lobby
+* '''86''' - Zone 2 Offices
+* '''87''' - Mechanical
+* '''88-98''' - Hotel Rooms
 * '''99''' - Alternate Observation Deck and Restaurant
 * '''100-101''' - Mechanical
 * '''102''' - Hotel Service Level
