@@ -1,24 +1,5 @@
 == Floors ==
-=== Section 1.1 (3 towers) ===
-==== J-Pop Residences ====
-* '''G''' - Ground Floor
-* '''1-40''' - Residences
-* '''R''' - Roof
-* '''M''' - Mechanical
-* '''T''' - Rooftop
-==== Hello! Project Residences ====
-* '''G''' - Ground Floor
-* '''1-30''' - Residences
-* '''R''' - Roof
-* '''M''' - Mechanical
-* '''T''' - Rooftop
-==== K-Pop Residences ====
-* '''G''' - Ground Floor
-* '''1-38''' - Residences
-* '''R''' - Roof
-* '''M''' - Mechanical
-* '''T''' - Rooftop
-=== Section 1.2 ===
+=== Section 1 ===
 ==== Office Building ====
 This is the only building that has fire alarm extensions.
 * '''G''' - Lobby, offices
@@ -30,43 +11,11 @@ This is the only building that has fire alarm extensions.
 * '''G''' - Ground Floor, Shops (double-height)
 * '''1-4''' - Shops (double height)
 * '''4A''' - Service Area
-==== Residential Towers Phase I ====
+==== Residential Towers ====
 * '''G''' - Ground Floor
 * '''1-9''' - Parking
-* '''10''' - Podium Lobby / Residences (Towers 4 and 5 split here)
-* '''11-42''' - Residences
-* '''R''' - Roof
-* '''M''' - Mechanical
-* '''T''' - Rooftop
-=== Section 1.3 ===
-==== Office Building Phase II ====
-This is the only building that has fire alarm extensions.
-* '''G''' - Lobby, offices
-* '''1-13''' - Offices
-* '''R''' - Roof
-* '''M''' - Mechanical
-* '''T''' - Rooftop
-==== Shopping Center Phase II ====
-* '''G''' - Ground Floor, Shops (double-height)
-* '''1-4''' - Shops (double height)
-* '''4A''' - Service Area
-==== Residential Towers Phase II ====
-===== Common Area =====
-* '''G''' - Ground Floor
-* '''1-9''' - Parking
-* '''10''' - Podium Lobby / Residences (Towers 6-9 split here)
-===== Tower 6 =====
+* '''10''' - Podium Lobby / Residences (Towers 1 and 2 split here)
 * '''11-72''' - Residences
-* '''R''' - Roof
-* '''M''' - Mechanical
-* '''T''' - Rooftop
-===== Towers 7 and 9 =====
-* '''11-60''' - Residences
-* '''R''' - Roof
-* '''M''' - Mechanical
-* '''T''' - Rooftop
-===== Tower 8 =====
-* '''11-62''' - Residences
 * '''R''' - Roof
 * '''M''' - Mechanical
 * '''T''' - Rooftop
