@@ -1,11 +1,8 @@
 # City
+## Buildings
+* Triton Center
 ## Included Buildings
-### First-Party
-* [Kobushi Complex](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Kobushi-Complex)
-* [Ayaka Tower 5](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Ayaka-Tower-5)
-* Tokyo Skytree
-* EM113 Housing Estate
-### Third-Party
+### Main
 * [Observation Tower](https://wiki.skyscrapersim.net/index.php?title=Observation_Tower)
 * [Glass Tower](https://wiki.skyscrapersim.net/index.php?title=Glass_Tower)
 * [Wilis Tower](https://wiki.skyscrapersim.net/index.php?title=Sears_Tower)
@@ -25,5 +22,9 @@
 * Interchange Hospital
 * Intercontinental Hotel Interchange City
 * [World Management Center](https://wiki.skyscrapersim.net/index.php?title=World_Management_Center)
+### Extended
+* [Kobushi Complex](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Kobushi-Complex)
+* [Ayaka Tower 5](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Ayaka-Tower-5)
+* Tokyo Skytree
 * [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
