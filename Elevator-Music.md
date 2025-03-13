@@ -1,5 +1,5 @@
 ## Songs
-### Lower
+### Default
 * fripSide - Trust in You
 * fripSide - Distant Moon
 * fripSide - True Eternity -Album Version-
@@ -16,10 +16,8 @@
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
-### Upper
+### Unlockable
+* キャッサバ（茶色・ピンク・白）
 * S/mileage - Uchouten Love
 * Berryz Kobo - Manatsu no Kajitsu
 * MDK - Button Masher
-* OLWIK - Villain (feat. Tyler Fiore)
-* キャッサバ（茶色・ピンク・白）
-* AKB48 - Heavy Rotation
