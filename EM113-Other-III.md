@@ -1,6 +1,6 @@
 # City
-## Buildings
-* Triton Center
+## Main Buildings
+* [Triton Center](https://wiki.skyscrapersim.net/index.php?title=Triton_Center)
 ## Included Buildings
 ### Main
 * [Observation Tower](https://wiki.skyscrapersim.net/index.php?title=Observation_Tower)
