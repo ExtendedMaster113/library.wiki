@@ -17,12 +17,17 @@
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
-* Morning Musume - Naichau Kamo
-* Morning Musume - Pepper Keibu
-* Morning Musume - Sexy Cats Speech
+* MDK - Button Masher
+* nekodex - Circles!
 * cYsmix - Triangles
 * RFS5471 - Masavawa
 * cubesato - April Showers
+* Morning Musume '18 - Are You Happy!?
+* ANGERME - Nakenai Ze
+### Plane 2
+* Morning Musume - Naichau Kamo
+* Morning Musume - Pepper Keibu
+* Morning Musume - Fantasy ga Hajimaru
 * Berryz Kobo - Dschinghis Khan
 * Berryz Kobo - Ryuusei Boy
 * Berryz Kobo - Maji-Bomber
@@ -32,33 +37,34 @@
 * °C-ute - Kiss me Aishiteru
 * °C-ute - Tokaikko Junjou
 * °C-ute - FOREVER LOVE
-* Morning Musume - Pyoko Pyoko Ultra
 * S/mileage - Uchouten Love
 * BEYOOOOONDS - Megane no Otokonoko
 * Girls² - Chuwapane!
-* Morning Musume - Moonlight night
 * Tobu - ^^®
 * °C-ute - The Power
-* Morning Musume '14 - What Is LOVE
 * 3rd Prototype - Get In
-* Morning Musume - Fantasy ga Hajimaru
+* Morning Musume - Pyoko Pyoko Ultra
 * Morning Musume - Onna ni Sachi Are
 * Morning Musume - Guruguru Jump
 * Girls² - Centimeter
+* SeVen.13 - Limitless
+* OLWIK - Villain (feat. Tyler Fiore)
+* RFS5471 - Kyassaba (Chairo Pinku Shiro)
+* RFS5471 - 𖹋𖹏𖹍𖹒𖹓𖹚𖹝𖹞
+* Morning Musume - Koi no Dance Site
+* Morning Musume - 3, 2, 1 Breakin' Out
+* Morning Musume - Sexy Cats Speech
+* Morning Musume - Super Neko World
+### Plane 4
 * Morning Musume - One Two Three
 * Morning Musume - Love Machine
 * Morning Musume - Help Me!!
+* Morning Musume - Moonlight night
+* Morning Musume '14 - What Is LOVE
 * Morning Musume '15 - Tsumetai Kaze to Kataomoi
-* Morning Musume - Koi no Dance Site
-* Morning Musume - 3, 2, 1 Breakin' Out
-* Morning Musume - Super Neko World
-* OLWIK - Villain
-* RFS5471 - Kyassaba (Chairo Pinku Shiro)
+* Morning Musume '15 - Ai no Gundan
 * ANGERME - Ups and Down
 * ANGERME - Watashi Wo Tsukuru No Wa Watashi
 * ANGERME - [Sally the Witch] (Promotion edit)
 * BEYOOOOONDS - Vitamin ME (short ver.)
 * OCHA NORMA - cha cha SING
-* Morning Musume '15 - Ai no Gundan
-* Morning Musume '18 - Are You Happy!?
-* Morning Musume '24 - Saikyou
