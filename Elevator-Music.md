@@ -1,6 +1,4 @@
 ## Songs
-* Syn Cole - Feel Good
-* RFS5471 - Kyassaba (Shiro Version)
 * fripSide - Trust in You
 * fripSide - Distant Moon
 * fripSide - True Eternity -Album Version-
@@ -9,9 +7,9 @@
 * fripSide - Snow Blind
 * fripSide - Transient Wind
 * fripSide - Grand Blue
-* fripSide - ひだまりバスケット
 * IKU - Kanashii Seiza
 * Tobu - Roots
+* Lifts Music from CobaltPlus 4.x.x
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
@@ -20,7 +18,7 @@
 * S/mileage - Uchouten Love
 * BEYOOOOONDS - Megane no Otokonoko
 * Girls² - Chuwapane!
-* RFS5471 - Kasa no On'na
+* Features in Lucky²
 * Tobu - ^^®
 * °C-ute - The Power
 * Morning Musume '14 - What's Is LOVE?
