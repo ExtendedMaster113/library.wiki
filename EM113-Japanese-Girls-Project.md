@@ -1,5 +1,5 @@
 # List of J-Pop Settings
-* [Members](https://github.com/TG635-alt126xA/ExtendedMaster113/blob/main/jpop_fans.md)
+* ¿Members?
 # List of J-Pop Music
-## Kishou Shinka
+## RFS5471
 * Chairo Pinku Shiro no Kyassaba
