@@ -4,6 +4,10 @@
 * '''2-<abbr title="No 13th floor">16</abbr>''' - Parking
 * '''17''' - Rooftop Parking
 === Tower 4 (Syai + Office + Meeting Rooms + Observation Tower) ===
+==== Notes ====
+* H-M3 (excluding M and N) = Changed Floors
+* M and N = Keep Floors
+==== Floor Names ====
 * '''B6-B1''' - Parking
 * '''ST''' - Storage
 * '''LL''' - Lower Lobby
@@ -22,7 +26,7 @@
 * '''M''' - Mechanical
 * '''76-90''' - Offices
 * '''N''' - Mechanical
-* '''92-104''' - Offices
+* '''91-104''' - Offices
 * '''S''' - Mechanical
 * '''106-116''' - Offices
 * '''P''' - Mechanical
