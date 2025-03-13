@@ -13,10 +13,10 @@
 * Tobu - Roots
 * …
 * さくらんぼ　Full Version-Sakuranbo
-### Plane 1
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
+### Plane 1
 * S/mileage - Uchouten Love
 * Berryz Kobo - Manatsu no Kajitsu
 * MDK - Button Masher
