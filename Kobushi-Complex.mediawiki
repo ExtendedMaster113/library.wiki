@@ -1,5 +1,44 @@
 == Floors ==
 === Parking Garage ===
 * '''1''' - Lobby, Parking
-* '''2-<abbr title="No 13th floor">25</abbr>''' - Parking
-* '''26''' - Rooftop Parking
+* '''2-<abbr title="No 13th floor">16</abbr>''' - Parking
+* '''17''' - Rooftop Parking
+=== Tower 4 (Syai + Office + Meeting Rooms + Observation Tower) ===
+* '''B6-B1''' - Parking
+* '''ST''' - Storage
+* '''LL''' - Lower Lobby
+* '''GL''' - Ground Lobby
+* '''MZ''' - Mezzanine
+* '''H''' - Mechanical
+* '''3-12''' - Meeting Rooms
+* '''J''' - Mechanical
+* '''14-30''' - Offices
+* '''W''' - Mechanical
+* '''32-48''' - Offices
+* '''L''' - Mechanical
+* '''50-63''' - Offices
+* '''R''' - Mechanical
+* '''65-75''' - Offices
+* '''M''' - Mechanical
+* '''76-90''' - Offices
+* '''N''' - Mechanical
+* '''92-104''' - Offices
+* '''S''' - Mechanical
+* '''106-116''' - Offices
+* '''P''' - Mechanical
+* '''118-136''' - Offices
+* '''F''' - Mechanical
+* '''138-158''' - Offices
+* '''K''' - Mechanical
+* '''160-176''' - Offices
+* '''T''' - Mechanical
+* '''178-197''' - Offices
+* '''M1''' - Mechanical
+* '''199-214''' - Offices
+* '''M2''' - Mechanical
+* '''216-238''' - Offices
+* '''M3''' - Mechanical
+* '''240-270''' - Offices
+* '''271''' - Topside Mechanical
+* '''272''' - Observation Deck
+* '''RF''' - Rooftop
