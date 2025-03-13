@@ -1,15 +1,13 @@
 ## Songs
 * Syn Cole - Feel Good
-* RFS5471 - Kyassaba (Shiro Version)
-* fripSide - Trust in You
 * fripSide - Distant Moon
-* fripSide - True Eternity -Album Version-
-* fripSide - Love To Sing
+* RFS5471 - Kyassaba (Shiro Version)
+* Vexento - We Are One
 * fripSide - An Evening Calm
-* fripSide - Snow Blind
-* fripSide - Transient Wind
+* ???
+* ???
 * fripSide - Grand Blue
-* fripSide - ひだまりバスケット
+* ???
 * IKU - Kanashii Seiza
 * Tobu - Roots
 * Tobu - Candyland
