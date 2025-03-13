@@ -17,6 +17,7 @@
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
 ### Unlockable
-* RFS5471 - キャッサバ（茶色・ピンク・白）
+* PassCode - Asterisk
+* RFS5471 - Syai
 * S/mileage - Uchouten Love
 * Berryz Kobo - Manatsu no Kajitsu
