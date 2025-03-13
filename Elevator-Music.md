@@ -9,7 +9,7 @@
 * fripSide - Grand Blue
 * IKU - Kanashii Seiza
 * Tobu - Roots
-* Lifts Music from CobaltPlus 4.x.x
+* Lift Music from VINH Corporation
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
