@@ -15,4 +15,9 @@
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
 * cYsmix - Triangles
+* cubesato - April Showers
+* S/mileage - Uchouten Love
+* BEYOOOOONDS - Megane no Otokonoko
 * RFS5471 - Kasa no On'na
+* Tobu - ^^®
+* °C-ute - The Power
