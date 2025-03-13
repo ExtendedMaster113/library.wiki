@@ -1,9 +1,10 @@
 == Floors ==
+* '''B2-B1''' - Underground Parking
 * '''C''' - Concourse, Street Level
 * '''L''' - Main Lobby
-* '''2-14''' - Parking
+* '''2-14''' - Aboveground Parking
 * '''15''' - Zone L Mechanical
-* '''16''' - Zone 1 Office Skylobby
+* '''16''' - Rooftop Parking
 * '''17-50''' - Zone 1 Offices
 * '''51''' - Zone 1 Mechanical
 * '''52''' - Zone 2 Office Skylobby
