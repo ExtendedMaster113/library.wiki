@@ -1,8 +1,7 @@
 == Floors ==
 * '''B6-B1''' - Parking
 * '''LL''' - Lower Lobby
-* '''C''' - Concourse Level
-* '''G''' - Ground Lobby
+* '''C''' - Concourse (Lobby)
 * '''M''' - Mezzanine
 * '''2''' - Rumah Mas Reyvan
 * '''3''' - International Level
