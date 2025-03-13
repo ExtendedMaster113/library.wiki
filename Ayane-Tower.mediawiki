@@ -3,7 +3,7 @@
 * '''LL''' - Lower Lobby
 * '''CL''' - Concourse (Lobby)
 * '''ML''' - Mezzanine
-* '''2''' - Rocket Chicken
+* '''HL''' - Hotel Lobby
 * '''3-6''' - Mall
 * '''7-8''' - Mechanical
 * '''9-28''' - Zone 1 Offices
