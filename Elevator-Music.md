@@ -17,36 +17,25 @@
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
+* Morning Musume - Naichau Kamo
+* Morning Musume - Pepper Keibu
 * MDK - Button Masher
-* nekodex - Circles!
+* nekodex - circles!
 * cYsmix - Triangles
 * RFS5471 - Masavawa
 * cubesato - April Showers
 * AKB48 - Heavy Rotation
 * Soundtrack Fakta +62
-* Soundtrack CNN Indonesia News Hour
+* °C-ute - FOREVER LOVE
+* ANGERME - Ups and Down
 ### Plane 2
-* Morning Musume - Naichau Kamo
-* Morning Musume - Pepper Keibu
 * Morning Musume - Fantasy ga Hajimaru
-* Berryz Kobo - Dschinghis Khan
-* Berryz Kobo - Ryuusei Boy
-* Berryz Kobo - Maji-Bomber
-* Berryz Kobo - Otakebi boy WAO!
 * Berryz Kobo - Manatsu no Kajitsu
 * °C-ute - Massara Blue Jeans
-* °C-ute - Kiss me Aishiteru
-* °C-ute - Tokaikko Junjou
-* °C-ute - FOREVER LOVE
 * S/mileage - Uchouten Love
-* BEYOOOOONDS - Megane no Otokonoko
 * Girls² - Chuwapane!
 * Tobu - ^^®
-* °C-ute - The Power
 * 3rd Prototype - Get In
-* Morning Musume - Pyoko Pyoko Ultra
-* Morning Musume - Onna ni Sachi Are
-* Morning Musume - Guruguru Jump
 * Girls² - Centimeter
 * SeVen.13 - Limitless
 * OLWIK - Villain (feat. Tyler Fiore)
@@ -56,8 +45,6 @@
 * Morning Musume - 3, 2, 1 Breakin' Out
 * Morning Musume - Sexy Cats Speech
 * Morning Musume - Super Neko World
-* Morning Musume '18 - Are You Happy!?
-* ANGERME - Nakenai Ze
 ### Plane 4
 * Morning Musume - One Two Three
 * Morning Musume - Love Machine
@@ -65,9 +52,8 @@
 * Morning Musume - Moonlight night
 * Morning Musume '14 - What Is LOVE
 * Morning Musume '15 - Tsumetai Kaze to Kataomoi
-* Morning Musume '15 - Ai no Gundan
-* ANGERME - Ups and Down
+* °C-ute - Kiss me Aishiteru
+* °C-ute - The Power
 * ANGERME - Watashi Wo Tsukuru No Wa Watashi
-* ANGERME - [Sally the Witch] (Promotion edit)
 * BEYOOOOONDS - Vitamin ME (short ver.)
 * OCHA NORMA - cha cha SING
