@@ -13,7 +13,6 @@
 * Tobu - Roots
 * …
 * さくらんぼ　Full Version-Sakuranbo
-* °C-ute - Massara Blue Jeans
 ### Plane 1
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
@@ -23,24 +22,18 @@
 * MDK - Button Masher
 * nekodex - circles!
 * cYsmix - Triangles
-* RFS5471 - Masavawa
 * cubesato - April Showers
 * AKB48 - Heavy Rotation
-* Soundtrack Fakta +62
-* RFS5471 - 𖹋𖹏𖹍𖹒𖹓𖹚𖹝𖹞
-* °C-ute - FOREVER LOVE
-* ANGERME - Ups and Down
-* Skyscrapersim - intro.ogg
-### Plane 2
-* Berryz Kobo - Manatsu no Kajitsu
-* Morning Musume - 3, 2, 1 Breakin' Out
-* RFS5471 - Kyassaba (Chairo Pinku Shiro)
-* S/mileage - Uchouten Love
-* Girls² - Chuwapane!
-* Tobu - ^^®
 * 3rd Prototype - Get In
 * SeVen.13 - Limitless
 * OLWIK - Villain (feat. Tyler Fiore)
+### Plane 2
+* Berryz Kobo - Manatsu no Kajitsu
+* Morning Musume - 3, 2, 1 Breakin' Out
+* RFS5471 - キャッサバ（茶色・ピンク・白）
+* S/mileage - Uchouten Love
+* °C-ute - Massara Blue Jeans
+* Girls² - Chuwapane!
 ### Plane 4
 * Morning Musume - One Two Three
 * Morning Musume - Love Machine
