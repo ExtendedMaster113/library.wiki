@@ -1,15 +1,18 @@
 == Floors ==
 * '''B6-B1''' - Parking
-* '''G (0)''' - Ground Floor
-* '''L (1)''' - Main Lobby
-* '''M (2)''' - Mezzanine
-* '''3-45''' - Offices
+* '''G''' - Ground Floor
+* '''L''' - Main Lobby
+* '''M''' - Mezzanine
+* '''3-45''' - Zone 1 Offices
 * '''46''' - Rocket Chicken
-* '''47-101''' - Mechanical/Express Zone
-* '''102''' - Restaurant
-* '''103''' - Skylobby
-* '''104''' - Skydeck
-* '''105''' - Skydeck Mezzanine
-* '''106-107''' - Sky Parking
-* '''108-110''' - Communications
+* '''47''' - Hotel Skylobby
+* '''48-49''' - Mechanical
+* '''50''' - Zone 2 Office Skylobby
+* '''51-85''' - Zone 2 Offices
+* '''86-100''' - Hotel Rooms
+* '''101''' - Mechanical
+* '''102''' - Hotel Service Level
+* '''103''' - Zone 3 Office Skylobby
+* '''104-117''' - Hotel Rooms
+* '''118-139''' - Zone 3 Offices
 * '''RF''' - Roof
