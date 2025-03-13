@@ -22,8 +22,9 @@
 * cYsmix - Triangles
 * RFS5471 - Masavawa
 * cubesato - April Showers
-* Morning Musume '18 - Are You Happy!?
-* ANGERME - Nakenai Ze
+* AKB48 - Heavy Rotation
+* Soundtrack Fakta +62
+* Soundtrack CNN Indonesia News Hour
 ### Plane 2
 * Morning Musume - Naichau Kamo
 * Morning Musume - Pepper Keibu
@@ -55,6 +56,8 @@
 * Morning Musume - 3, 2, 1 Breakin' Out
 * Morning Musume - Sexy Cats Speech
 * Morning Musume - Super Neko World
+* Morning Musume '18 - Are You Happy!?
+* ANGERME - Nakenai Ze
 ### Plane 4
 * Morning Musume - One Two Three
 * Morning Musume - Love Machine
