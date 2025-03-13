@@ -9,11 +9,9 @@
 * '''17-42''' - Zone 1 Offices
 * '''43-44''' - Mechanical
 * '''45''' - Zone 2 Skylobby
-* '''46-54''' - Zone 2 Offices
-* '''55''' - Hotel Lobby
-* '''56''' - Zone 2 Offices
-* '''57''' - Middle Service Level
-* '''58-85''' - Zone 2 Offices
+* '''46-69''' - Zone 2 Offices
+* '''70''' - Hotel Skylobby
+* '''71-85''' - Zone 2 Offices
 * '''86-98''' - Hotel Rooms
 * '''99''' - Alternate Observation Deck and Restaurant
 * '''100-101''' - Mechanical
