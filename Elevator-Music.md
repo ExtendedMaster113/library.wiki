@@ -1,5 +1,6 @@
 ## Songs
 * Syn Cole - Feel Good
+* RFS5471 - Kyassaba (Shiro Version)
 * fripSide - Trust in You
 * fripSide - Distant Moon
 * fripSide - True Eternity -Album Version-
@@ -18,6 +19,7 @@
 * cubesato - April Showers
 * S/mileage - Uchouten Love
 * BEYOOOOONDS - Megane no Otokonoko
+* Girls² - Chuwapane!
 * RFS5471 - Kasa no On'na
 * Tobu - ^^®
 * °C-ute - The Power
