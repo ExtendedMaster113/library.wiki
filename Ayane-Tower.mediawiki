@@ -1,12 +1,11 @@
 == Floors ==
 * '''B6-B1''' - Parking
-* '''LL''' - Lower Level
-* '''CL''' - Concourse
-* '''ML''' - Makura Lounge
-* '''GL''' - Ground Lobby
-* '''1''' - Restaurant
+* '''LC''' - Lower Concourse
+* '''UC''' - Upper Concourse
+* '''G''' - Ground Floor, Main Lobby
+* '''R''' - Restaurant
 * '''2-3''' - Zone 1 Mechanical
-* '''3-42''' - Zone 1 Offices
+* '''4-42''' - Zone 1 Offices
 * '''43-44''' - Zone 2 Mechanical
 * '''45''' - Zone 2 Skylobby
 * '''46-82''' - Zone 2 Offices
