@@ -9,7 +9,7 @@
 * fripSide - Grand Blue
 * IKU - Kanashii Seiza
 * Tobu - Roots
-* Lift Music from VINH Corporation
+* さくらんぼ　Full Version-Sakuranbo
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
