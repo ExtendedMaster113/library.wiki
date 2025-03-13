@@ -20,4 +20,3 @@
 * RFS5471 - キャッサバ（茶色・ピンク・白）
 * S/mileage - Uchouten Love
 * Berryz Kobo - Manatsu no Kajitsu
-* MDK - Button Masher
