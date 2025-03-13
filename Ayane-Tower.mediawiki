@@ -1,8 +1,8 @@
 == Floors ==
 * '''B3-B2''' - Parking, Mechanical
 * '''B1''' - Basement Mall
-* '''G''' - Main Lobby
-* '''1''' - Lift Lobby, Mall
+* '''G''' - Ground Mall
+* '''1''' - Main Lift Lobby, Mall
 * '''2-4''' - Mall
 * '''5-5M''' - Supermarket
 * '''6-12''' - Mall
