@@ -1,3 +1,6 @@
+## Notes
+* Triangles - Osu!
+* April Showers - TRG Lifts (now Elevator Satellite)
 ## Songs
 * Syn Cole - Feel Good
 * fripSide - Distant Moon
