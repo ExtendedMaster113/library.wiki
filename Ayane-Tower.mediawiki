@@ -5,16 +5,14 @@
 * '''G''' - Ground Floor, Main Lobby
 * '''R''' - Restaurant
 * '''2-3''' - Zone 1 Mechanical
-* '''4-42''' - Zone 1 Offices
-* '''43-44''' - Zone 2 Mechanical
-* '''45''' - Zone 2 Skylobby
-* '''46-82''' - Zone 2 Offices
-* '''83''' - Zone 3 Skylobby and Skydeck Entrance
-* '''84-84M3''' - Zone 3 Mechanical/Express Zone
-* '''85-86''' - Lower Skydeck
-* '''87-102''' - Zone 3 Offices
-* '''103''' - Upper Skydeck
-* '''C1-C4''' - Communications
-* '''M1-M2''' - Zone 4 Mechanical
-* '''PH''' - Outdoor Skydeck
+* '''4-39''' - Zone 1 Offices
+* '''40-41''' - Zone 2 Skylobby
+* '''42-43''' - Zone 2 Mechanical
+* '''44-82''' - Zone 2 Offices
+* '''83-83M''' - Zone 3 Skylobby, Skydeck Entrance
+* '''84-87''' - Zone 3 Mechanical
+* '''88-134''' - Zone 3 Offices
+* '''135-136''' - Ayane Skydeck
+* '''137-140''' - Communications
+* '''141-142''' - Zone 4 Mechanical
 * '''RF''' - Roof
