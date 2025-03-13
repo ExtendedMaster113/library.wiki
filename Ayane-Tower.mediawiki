@@ -1,12 +1,12 @@
 == Floors ==
 * '''C''' - Concourse, Main Street Level
 * '''L''' - Main Lobby, Upper Street Level
-* '''2-17''' - Parking
-* '''18-19''' - Zone L Mechanical
-* '''20-47''' - Zone 1 Offices
-* '''48-49''' - Zone 1 Mechanical
-* '''50''' - Zone 2 Skylobby
-* '''51-87''' - Zone 2 Offices
+* '''2-14''' - Parking
+* '''15''' - Zone L Mechanical
+* '''16-42''' - Zone 1 Offices
+* '''43-44''' - Zone 1 Mechanical
+* '''45''' - Zone 2 Skylobby
+* '''46-87''' - Zone 2 Offices
 * '''88-89''' - Zone 2 Mechanical
 * '''90''' - Zone 3 Skylobby
 * '''91-134''' - Zone 3 Offices
