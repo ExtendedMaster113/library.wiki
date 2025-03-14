@@ -1,0 +1,2 @@
+Description
+The song is a medley between RFS5471's song "Syai" and Morning Musume's song "Mikan". It performed by fictional band 133th Floor Music Station. This medley is following the stand up comedy scenario written by TG635 titled ???.
