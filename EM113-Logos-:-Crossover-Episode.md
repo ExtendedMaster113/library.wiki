@@ -9,6 +9,8 @@
 * Nusantara TV
 * TV3 Malaysia
 * Kagome
+* TVRI
+* Samsung
 * Nintendo Switch
 * Morning Musume
 * LG
