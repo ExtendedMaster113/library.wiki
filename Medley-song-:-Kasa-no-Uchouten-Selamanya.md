@@ -1,0 +1,2 @@
+## Description
+The song is a medley between Padi's song "Sahabat Selamanya", RFS5471's song "Kasa no Onna", and ANGERME's song "Uchouten Love". It performed by fictional band 133th Floor Music Station. This medley is following the stand up comedy scenario written by TG635 titled ???.
