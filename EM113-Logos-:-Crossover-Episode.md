@@ -4,5 +4,7 @@
 * QWER
 * BBC
 * Kagome
-* YTV
+* TRG Lifts (Me)
+* Latina
+* Samsung
 * Virtua Racing
