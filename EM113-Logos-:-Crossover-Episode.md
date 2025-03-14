@@ -15,13 +15,5 @@
 * Xbox Classic
 * Virtua Racing
 * Nintendo GameCube
-* Sega Dreamcast
-* MasterCard
-* McDonald‘s
-* Xbox Series X
-* Rovio
-* Coca-Cola
-* Samsung
-* MTC Video
-* Sega Saturn
 * KONE
+* CASIO
