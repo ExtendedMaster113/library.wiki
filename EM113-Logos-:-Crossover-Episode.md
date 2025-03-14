@@ -10,12 +10,10 @@
 * TV3 Malaysia
 * Kagome
 * TVRI
+* KONE
 * Samsung
 * Nintendo Switch
 * Morning Musume
 * LG
 * Xbox Classic
 * Virtua Racing
-* Nintendo GameCube
-* KONE
-* CASIO
