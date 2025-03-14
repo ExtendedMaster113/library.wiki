@@ -4,5 +4,5 @@
 * QWER
 * BBC
 * Kagome
-* Google Stadia
-* ME:I
+* YTV
+* Virtua Racing
