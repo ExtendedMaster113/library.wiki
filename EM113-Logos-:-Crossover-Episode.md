@@ -2,10 +2,13 @@
 * Vit
 * Netflix
 * Roblox
+* Fakta +62
 * QWER
-* Intel Core
-* MTC Video
+* Si Bolang
+* Sony Channel
+* Intel Pentium 4
 * Nusantara TV
+* TV3 Malaysia
 * Kagome
 * Nintendo Switch
 * Morning Musume
@@ -15,3 +18,9 @@
 * Nintendo GameCube
 * Sega Dreamcast
 * MasterCard
+* McDonald‘s
+* Xbox Series X
+* Rovio
+* Coca-Cola
+* Danone
+* KONE
