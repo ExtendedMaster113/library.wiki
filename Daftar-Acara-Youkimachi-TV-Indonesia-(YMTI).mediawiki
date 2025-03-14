@@ -3,7 +3,7 @@
 * Youki News
 ** Youki Breaking News
 ** Youki News Morning (Setiap Hari pukul 08.30-09.30 WIB)
-** Youki News Evening (Setiap Hari pukul 03.00-04.00 WIB, '''dihentikan sementara selama bulan Ramadan''')
+** Youki News Evening (Setiap Hari pukul 03.00-04.00 WIB) '''(dihentikan sementara selama bulan Ramadan)'''
 ** Youki News Ramadan '''(selama bulan Ramadan)'''
 ** Youki News Crime (Setiap Hari pukul 09.30-10.00 WIB)
 
