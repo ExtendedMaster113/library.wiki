@@ -6,12 +6,9 @@
 * QWER
 * Sony Channel
 * Intel Pentium 4
-* Nusantara TV
-* TV3 Malaysia
 * BBC
 * Kagome
 * Google Stadia
-* Morning Musume
-* LG Korea
-* Xbox Classic
+* Nusantara TV
 * Virtua Racing
+* Xbox 360
