@@ -1,12 +1,15 @@
 == Acara saat ini ==
 === Berita ===
-* East Asia Morning (Setiap Hari pukul 03.00-05.00 WIB)
-* Asia Morning (Setiap Hari pukul 05.00-07.00 WIB)
-* East Asia Now (Setiap Hari pukul 10.00-11.00 WIB)
+* East Asia Morning (Setiap Hari pukul 03.00-04.00 WIB)
+* Indonesia Morning (Setiap Hari pukul 04.00-05.00 WIB)
+* Asia Morning (Setiap Hari pukul 05.00-08.00 WIB)
+* East Asia Now (Setiap Hari pukul 11.00-12.00 WIB)
+* Indonesia Now (Setiap Hari pukul 12.00-13.00 WIB)
 * Asia Now (Setiap Hari pukul 13.00-14.00 WIB)
 * East Asia Tonight (Setiap Hari pukul 17.00-18.00 WIB)
 * Asia Tonight (Setiap Hari pukul 19.00-20.00 WIB)
 * The World Tonight (Setiap Hari pukul 21.00-22.00 WIB)
+* Indonesia Tonight (Setiap Hari pukul 01.00-02.00 WIB)
 * Breaking News
 
 === Gelar Wicara ===
