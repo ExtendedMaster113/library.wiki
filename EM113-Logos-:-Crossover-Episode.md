@@ -9,3 +9,13 @@
 * Samsung
 * Nintendo Switch
 * Morning Musume
+* Skyscraper Simulator
+* Garuda TV
+* Supermi
+* ANGERME
+* PlayStation
+* Rocket Chicken
+* MasterCard
+* HBO
+* Girls²
+* Juice=Juice
