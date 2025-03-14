@@ -4,7 +4,6 @@
 * Roblox
 * Fakta +62
 * QWER
-* Si Bolang
 * Sony Channel
 * Intel Pentium 4
 * Nusantara TV
