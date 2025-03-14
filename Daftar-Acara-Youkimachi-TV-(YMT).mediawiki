@@ -2,12 +2,10 @@
 === Berita ===
 * East Asia Morning (Setiap Hari pukul 03.00-04.00 WIB)
 * Asia Morning (Setiap Hari pukul 05.00-06.00 WIB)
-* The World Morning (Setiap Hari pukul 07.00-08.00 WIB)
 * East Asia Now (Setiap Hari pukul 13.00-14.00 WIB)
 * Asia Now (Setiap Hari pukul 15.00-16.00 WIB)
 * East Asia Tonight (Setiap Hari pukul 17.00-18.00 WIB)
 * Asia Tonight (Setiap Hari pukul 19.00-20.00 WIB)
-* The World Tonight (Setiap Hari pukul 21.00-22.00 WIB)
 * Breaking News
 
 === Gelar Wicara ===
