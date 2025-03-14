@@ -1,13 +1,17 @@
 ## Crossover (by TRG)
 * Vit
+* Netflix
 * Roblox
 * QWER
+* Intel Core
+* MTC Video
 * Nusantara TV
 * Kagome
 * Nintendo Switch
 * Morning Musume
-* Skyscraper Simulator
 * LG
+* Xbox Classic
 * Virtua Racing
 * Nintendo GameCube
-* YTV
+* Sega Dreamcast
+* MasterCard
