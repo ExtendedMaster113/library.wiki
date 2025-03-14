@@ -22,5 +22,7 @@
 * Xbox Series X
 * Rovio
 * Coca-Cola
-* Danone
+* Samsung
+* MTC Video
+* Sega Saturn
 * KONE
