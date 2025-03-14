@@ -5,8 +5,7 @@
 * '''1''' - Main Lift Lobby, Mall
 * '''2-4''' - Mall
 * '''5-5M''' - Supermarket
-* '''6-12''' - Mall
-* '''14-16''' - Mall
+* '''6-16''' - Mall
 * '''17''' - Upper Lift Lobby, Mall
 * '''18-25''' - Mall
 * '''26-51''' - Offices
