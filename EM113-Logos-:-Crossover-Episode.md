@@ -9,11 +9,12 @@
 * Nusantara TV
 * TV3 Malaysia
 * Kagome
-* TVRI
 * KONE
-* Samsung
+* Samsung Galaxy S1
+* PlayStation 2 (RSOD)
+* Nelvana
 * Nintendo Switch
 * Morning Musume
-* LG
+* LG Korea
 * Xbox Classic
 * Virtua Racing
