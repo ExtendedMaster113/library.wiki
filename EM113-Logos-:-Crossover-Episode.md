@@ -10,10 +10,7 @@
 * TV3 Malaysia
 * BBC
 * Kagome
-* CBS
 * Google Stadia
-* ME:I
-* Nintendo Switch
 * Morning Musume
 * LG Korea
 * Xbox Classic
