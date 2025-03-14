@@ -16,6 +16,7 @@
 * PlayStation
 * Rocket Chicken
 * MasterCard
-* HBO
+* FOX
+* GameCube
 * Girls²
 * Juice=Juice
