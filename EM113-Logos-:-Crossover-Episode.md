@@ -8,11 +8,11 @@
 * Intel Pentium 4
 * Nusantara TV
 * TV3 Malaysia
+* BBC
 * Kagome
-* KONE
-* Samsung Galaxy S1
-* PlayStation 2 (RSOD)
-* Nelvana
+* CBS
+* Google Stadia
+* ME:I
 * Nintendo Switch
 * Morning Musume
 * LG Korea
