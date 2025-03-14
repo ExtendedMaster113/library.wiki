@@ -1,5 +1,5 @@
 ## Songs
-### Default
+### Random Music Playlist version
 * fripSide - Trust in You
 * fripSide - Distant Moon
 * fripSide - True Eternity -Album Version-
@@ -25,13 +25,11 @@
 * O-Zone - Dragostea Din Tei (Shockspears Hardstyle)
 * Dj THT Feat. Auzern - Here We Are
 * frad - first date
-* …
 * さくらんぼ　Full Version-Sakuranbo
 * Tobu - Candyland
-* RFS5471 - Syai (V4)
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
-### Unlockable
+* …
 * PassCode - Asterisk
 * RFS5471 - Syai (V3)
 * S/mileage - Uchouten Love
