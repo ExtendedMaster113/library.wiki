@@ -30,7 +30,9 @@
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
 * …
+* キャッサバ（茶色、ピンク、白）
+* QWER - Discord
 * PassCode - Asterisk
-* RFS5471 - Syai (V3)
+* Girls² - Chuwapane!
 * S/mileage - Uchouten Love
 * Berryz Kobo - Manatsu no Kajitsu
