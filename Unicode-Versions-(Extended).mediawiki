@@ -2,8 +2,10 @@
 These are blocks that are for a future Version for 2025 or 2026 or 2027.<br/><br/>
 Plane 12 will be introduced (SPP)
 === New Blocks ===
+* '''Hangul Jamo Extended-C''' (U+2FE0-U+2FEF), containing 16 characters will be added.
 * '''Xaini''' (U+10C50-U+10C7F), containing 44 characters will be added.
-* '''Medefaidrin Supplement''' (U+11DF0-U+11DFF), containing 3 characters will be added. (Capital Symbol Aiva (U+11DF0), Capital Letter A in Heart Shaped (U+11DF1), Letter Liu (U+11DF2-U+11DF3))
+* '''Medefaidrin Supplement''' (U+191E0-U+191FF), containing 23 small numbers will be added.
+* '''Hello Project Symbols''' (U+1CFD0-U+1CFFF), containing 3 characters will be added.
 * '''Muppet Symbols''' (U+C0000-U+C00FF), containing 85 characters will be added.
 * '''Combining Marks for Muppets''' (U+C03A0-U+C03FF), containing 12 characters will be added.
 * '''Sesame Street Modifiers''' (U+C0400-U+C041F), containing 8 characters will be added.
