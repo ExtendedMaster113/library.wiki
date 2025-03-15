@@ -1,26 +1,24 @@
 ## Letters
-* ↑ = K
-* ⛩ = G
-* ﬃ = Ŋ
-* ﬄ = S
-* ♂ = Z
-* ↙ = Ñ
+* ੴ = B
 * ← = T
+* ↑ = K
 * → = D
 * ↕ = N
-* ﬂ = P
-* ੴ = B
-* ﬆ = F
+* ↙ = H
+* ↨ = Ə
 * ☂ = M
 * ♀ = V
+* ♂ = Z
+* ⛩ = G
 * ➰ = Ꝡ (W or Y)
-* ﬁ = L
-* ﬅ = R
 * ﬀ = X
+* ﬁ = L
+* ﬂ = P
+* ﬃ = Ŋ
+* ﬄ = S
+* ﬅ = R
+* ﬆ = F
 * ﬓ = A
-* ↔ = H
-## Vowel Letters
-* ↨ = Ə
 * ﬕ = E
 * ﬔ = I
 * ﬗ = O
@@ -40,4 +38,5 @@
 * ↘ = 9
 ## Signs
 * ↓ = Manji
-* ℓ = Reversed Manji
+* ℓ = Manji (Reversed)
+* ↔ = Anata
