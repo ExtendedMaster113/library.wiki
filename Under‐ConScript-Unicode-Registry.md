@@ -1,101 +1,70 @@
 # Plane 0
-* Tengwar
-* Cirth
-* Engsvanyali
-* Kinya
-* Ilianore
-* Syai
-* Verdurian
-* Aui
-* Amman-Iar
-* Streich
-* Xaini
-* Mizarian
-* Zirinka
-* Sarkai
-* Thelwik
-* Olaetyan
-* Niskloz
-* Kazat Akkorou
-* Kazvarad
-* Zarkhand
-* Rozhxh
-* Serivelna
-* Kelwathi
-* Saklor
-* Rynnan
-* Alzetjan
-* Telarasso
-* Ssuraki
-* Gargoyle
-* Ophidian
-* Ferengi
-* Seussian
-* Sylabica
-* Ewellic
-* Amlin
-* Unifon Extended
-* Unifon
-* Solresol
-* Visible Speech
-* Monofon
-* Dni
-* Aurebesh
-* Tonal
-* Glaitha-A
-* Glaitha-B
-* Lhenazi
-* Wanya
-* Orokin
-* Standard Galactic
-* Braille Extended
-* Cistercian Numerals
-* Lapointe Hexadecimal Numerals
-* Martin Hexadecimal Numerals
-* Cylenian
-* Syrrin
-* Graflect
-* Whitaker Hexadecimal Numerals
-* Deini
-* Niji
-* ???
-* Iranic
-* Tassarunese
-* Zese
-* Grawlixes
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* Ath
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* ???
-* Aiha
-* Klingon
+* Tengwar (E000-E07F)
+* Cirth (E080-E0FF)
+* Engsvanyali (E100-E14F)
+* Kinya (E150-E1AF)
+* Ilianore (E1B0-E1CF)
+* Syai (E1D0-E1FF)
+* Verdurian (E200-E26F)
+* Aui (E270-E28F)
+* Amman-Iar (E290-E2BF)
+* Streich (E2C0-E2CF)
+* Xaini (E2D0-E2FF)
+* Mizarian (E300-E33F)
+* Zirinka (E340-E35F)
+* Sarkai (E360-E37F)
+* Thelwik (E000-E07F)
+* Olaetyan (E000-E07F)
+* Niskloz (E000-E07F)
+* Kazat Akkorou (E000-E07F)
+* Kazvarad (E000-E07F)
+* Zarkhand (E000-E07F)
+* Rozhxh (E000-E07F)
+* Serivelna (E000-E07F)
+* Kelwathi (E000-E07F)
+* Saklor (E000-E07F)
+* Rynnan (E000-E07F)
+* Alzetjan (E000-E07F)
+* Telarasso (E000-E07F)
+* Ssuraki (E000-E07F)
+* Gargoyle (E000-E07F)
+* Ophidian (E000-E07F)
+* Ferengi (E000-E07F)
+* Seussian Latin Extensions (E000-E07F)
+* Sylabica (E000-E07F)
+* Ewellic (E000-E07F)
+* Amlin (E000-E07F)
+* Unifon Extended (E6F0-E73F)
+* Unifon (E740-E76F)
+* Solresol (E770-E77F)
+* Visible Speech (E780-E7FF)
+* Monofon (E000-E07F)
+* Dni (E000-E07F)
+* Aurebesh (E000-E07F)
+* Tonal (E000-E07F)
+* Glaitha-A (E000-E07F)
+* Glaitha-B (E000-E07F)
+* Lhenazi (EA00-EA9F)
+* Wanya (EAA0-EAFF)
+* Orokin (E000-E07F)
+* Standard Galactic (E000-E07F)
+* Braille Extended (E000-E07F)
+* Cistercian Numerals (E000-E07F)
+* Lapointe Hexadecimal Numerals (E000-E07F)
+* Martin Hexadecimal Numerals (E000-E07F)
+* Cylenian (E000-E07F)
+* Syrrin (E000-E07F)
+* Graflect (E000-E07F)
+* Whitaker Hexadecimal Numerals (E000-E07F)
+* Deini (ED00-ED3F)
+* Niji (ED40-ED5F)
+* Iranic (E000-E07F)
+* Tassarunese (E000-E07F)
+* Zese (E000-E07F)
+* Grawlixes (E000-E07F)
+* Ath (E000-E07F)
+* Aiha (E000-E07F)
+* Klingon (E000-E07F)
 # Plane F
 * Kinya Syllables (F0000-F0E6F)
 * Pikto (F0E70-F16AF)
@@ -106,9 +75,10 @@
 * Sitelen Pona Extended-A (F1A00-F1AFF)
 * Shidinn (F1B00-F1C3F)
 * Titi Pula (F1C40-F1C7F)
-* Sitelen Pona Radicals (F1c80-F1C9F)
+* Sitelen Pona Radicals (F1C80-F1C9F)
 * Tengwar-Ex (F1CA0-F1CFF)
 * Rumilian Sarati (F1D00-F1DFF)
+* Valmaric and Pre-Feanorian (F1E00-F1E9F)
 * Sitelen Pona Extended-B (F1F00-F1FFF)
 * Sadalian (F2000-F267F)
 * Quikscript (F2680-F26AF)
