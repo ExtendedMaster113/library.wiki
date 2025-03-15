@@ -1,15 +1,16 @@
 == Future Versions ==
-These are blocks that are for a future Version for 2025 or 2026 or 2027.<br/><br/>
+These are blocks that are for a future Version for 2025 or 2026.<br/><br/>
 Plane 12 will be introduced (SPP)
 === New Blocks ===
 * '''Combining Diacritical Marks Extended-A''' (U+2FE0-U+2FEF), containing 1 character will be added. (Angerme Above (U+2FE0)).
-* '''Combining Diacritical Marks Extended-B''' (U+107C0-U+107FF), containing 8 characters will be added.
 * '''Xaini''' (U+10C50-U+10C7F), containing 44 characters will be added.
-* '''Hello Project Symbols''' (U+16EE0-U+16EFF), containing 9 characters will be added.
+* '''Combining Diacritical Marks Extended-B''' (U+11DF0-U+11DFF), containing 11 characters for Toaq will be added.
+* '''Hello Project Symbols''' (U+16EE0-U+16EFF), containing 3 characters will be added.
 * '''Muppet Symbols''' (U+C0000-U+C00FF), containing 85 characters will be added.
 * '''Combining Marks for Muppets''' (U+C03A0-U+C03FF), containing 12 characters will be added.
 * '''Sesame Street Modifiers''' (U+C0400-U+C041F), containing 8 characters will be added.
 * '''Ornamental Dingbats for Sesame Street''' (U+C0500-U+C06FF), containing 288 characters will be added.
+* '''Hello Project Symbols Supplement''' (U+C0700-U+C088F), containing 300 characters will be added.
 === Extended Blocks ===
 * Cypriot Syllabary Je (total 1 character) will be added to '''Cypriot Syllabary'''. (U+10806)
 * Lisu Letters Q and Qh (total 2 characters) will be added to '''Lisu Supplement'''. (U+11FB1-U+11FB2)
