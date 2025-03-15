@@ -3,9 +3,10 @@
 * ← = T
 * ↑ = K
 * → = D
-* ↕ = N
 * ↙ = H
 * ↨ = Ə
+* ☀ = N
+* ☁ = Q
 * ☂ = M
 * ♀ = V
 * ♂ = Z
@@ -40,3 +41,4 @@
 * ↓ = Manji
 * ℓ = Manji (Reversed)
 * ↔ = Anata
+* ↕ = Subete
