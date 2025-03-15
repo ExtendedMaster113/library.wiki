@@ -1,30 +1,30 @@
 ## Letters
-* ﬓ = A
-* ੴ = B
-* ↓ = C
-* → = D
-* ﬕ = E
-* ﬆ = F
-* ⛩ = G
-* ↔ = H
-* ﬔ = I
-* ℓ = J
 * ↑ = K
-* ﬁ = L
-* ☂ = M
-* ↕ = N
-* ﬗ = O
-* ﬂ = P
-* ﬃ = Q or Ŋ
-* ﬅ = R
+* ⛩ = G
+* ﬃ = Ŋ
 * ﬄ = S
+* ♂ = Z
+* ↙ = Ñ
 * ← = T
-* ﬖ = U
+* → = D
+* ↕ = N
+* ﬂ = P
+* ੴ = B
+* ﬆ = F
+* ☂ = M
 * ♀ = V
 * ➰ = Ꝡ (W or Y)
+* ﬁ = L
+* ﬅ = R
 * ﬀ = X
+* ﬓ = A
+* ↔ = H
+## Vowel Letters
 * ↨ = Ə
-* ♂ = Z
+* ﬕ = E
+* ﬔ = I
+* ﬗ = O
+* ﬖ = U
 ## Modifier Letters
 * ○ = |
 ## Numbers
@@ -38,4 +38,6 @@
 * ↖ = 7
 * ↗ = 8
 * ↘ = 9
-* ↙ = 10
+## Signs
+* ↓ = Manji
+* ℓ = Reversed Manji
