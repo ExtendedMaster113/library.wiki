@@ -26,7 +26,7 @@
 * Rynnan
 * Alzetjan
 * Telarasso
-* Ssuraki
+* ???
 * Gargoyle
 * Ophidian
 * Ferengi
