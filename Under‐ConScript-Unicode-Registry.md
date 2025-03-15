@@ -9,7 +9,7 @@
 * Aui
 * Amman-Iar
 * Streich
-* Xaini (Withdrawn)
+* ???
 * Mizarian
 * Zirinka
 * Sarkai
@@ -34,26 +34,22 @@
 * Sylabica
 * Ewellic
 * Amlin
-* Phaistos Disc (Withdrawn)
-* Shavian (Withdrawn)
+* Unifon Extended
 * Unifon
 * Solresol
 * Visible Speech
 * Monofon
-* Deseret (Withdrawn)
 * Dni
 * Aurebesh
 * Tonal
 * Glaitha-A
 * Glaitha-B
-* Glaitha-B Reserved
 * Lhenazi
 * Wanya
 * Orokin
 * Standard Galactic
 * Braille Extended
 * Cistercian Numerals
-* Kaktovik Numerals (Withdrawn)
 * Lapointe Hexadecimal Numerals
 * Martin Hexadecimal Numerals
 * Cylenian
@@ -63,17 +59,16 @@
 * Deini
 * Niji
 * ???
-* ???
 * Iranic
 * Tassarunese
 * Zese
 * Grawlixes
-* Old Hungarian (Withdrawn)
 * ???
 * ???
 * ???
 * ???
-* Kamakawi (in Momusu Sans)
+* ???
+* ???
 * ???
 * ???
 * ???
@@ -88,7 +83,7 @@
 * ???
 * ???
 * ???
-* Camp Duodecimal Numerals (in Nishiki-Teki)
+* ???
 * ???
 * ???
 * ???
@@ -124,7 +119,6 @@
 * Hacm
 * Liparxe
 * Shaleian
-* Sarati (Moved)
 * Zbalermorna
 * Shaleian Extended (Removed)
 * Visible Speech Extended
