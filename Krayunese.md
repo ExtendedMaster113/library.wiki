@@ -1,4 +1,4 @@
-Letters
+## Letters
 * ﬓ = A
 * ੴ = B
 * ↓ = C
@@ -8,7 +8,7 @@ Letters
 * ⛩ = G
 * ↔ = H
 * ﬔ = I
-* ○ = J
+* ℓ = J
 * ↑ = K
 * ﬁ = L
 * ☂ = M
@@ -25,3 +25,5 @@ Letters
 * ﬀ = X
 * ↨ = Ə
 * ♂ = Z
+## Modifier Letters
+* ○ = |
