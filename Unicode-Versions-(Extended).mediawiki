@@ -7,4 +7,5 @@ Plane 12 will be introduced (SPP)
 * '''Sesame Street Modifiers''' (U+C0400-U+C041F), containing 8 characters will be added.
 * '''Ornamental Dingbats for Sesame Street''' (U+C0500-U+C06FF), containing 288 characters will be added.
 === Extended Blocks ===
+* An Letter Q and Qh (total 2 characters) will be added to '''Lisu Supplement'''. (U+11FB1-U+11FB2)
 * An Elmo, Cookie Monster, Grover, Big Bird, Bert, Ernie, Oscar, and Abby Miscellaneous Symbol (total 8 characters) will be added to '''Miscellaneous Symbols Supplement'''. (U+1CEF1-U+1CEF8)
