@@ -1,3 +1,11 @@
 ## Scripts
-* Krayunese (F0000-F007F)
+* Klingon (F8D0-F8FF)
+* Latin Extended Additional-B (F0000-F001F)
+* Krayunese (F0020-F007F)
+* Pikto (F0E70-F16AF)
 * Derani (F16B0-F16DF)
+* Latin Extended Plane-F (F16E0-F16FF)
+* Semtog (F1700-F18FF)
+* Sitelen Pona (F1900-F19FF)
+* Shidinn (F1B00-F1C3F)
+* Sitelen Pona Radicals (F1C80-F1C9F)
