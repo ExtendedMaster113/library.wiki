@@ -1,12 +1,7 @@
 ## Crossover (by TRG)
 * Juice=Juice (Intro)
-* Teh Botol
-* Pippin Productions
-* McDonald‘s
 * Vit
-* Xbox 360
-* Laporan 8
-* Nintendo GameCube
+* Nintendo Switch
 * Garuda TV
 * Kagome Japan
 * Samsung
