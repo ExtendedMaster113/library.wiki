@@ -6,17 +6,12 @@
 * Vit
 * Xbox 360
 * Laporan 8
-* Nintendo Switch
-* KONE
-* Osu!
-* Sony Channel
+* Nintendo GameCube
+* Garuda TV
 * BBC
 * Kagome Japan
 * Samsung
 * Coca-Cola
-* Garuda TV
-* Nusantara TV
 * LG Korea
 * Morning Musume
-* Nintendo GameCube
 * TRG Lifts (FINALE)
