@@ -29,12 +29,23 @@
 * 38: Magna Channel\*
 * 39: BN Channel\*
 * 45: Jawa Pos TV
-* 100: Private Use
-* 101: tvMu
 ## Youkimachi
 * 1: TVRY National
 * 2: TVRY Regional Stations
 * 3: TVRY International
 * 4: TVRY Sports
-* 5: Private Use
-* 6: TVRY Japan
+* 5: TVRY Education
+* 6: TVRY Youkinese
+* 7: TVRY Documentary
+* 8: Private Use
+* 9: TVRY Business
+* 10: TVRY Muslim
+* 11: TVRY Entertainment
+* 12: TVRY Infotainment
+* 13: TVRY News
+* 14: TVRY Kids
+* 15: TVRY Music
+* 16: TVRY Drama
+* 17: TVRY Movie
+* 22: Youkimachi TV
+* 25: Private Use
