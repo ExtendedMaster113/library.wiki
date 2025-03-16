@@ -1,4 +1,4 @@
-> Remove Language: Toaq instead of Japanese
+> Request Languages: Toaq (Replaced with Indonesian)
 ## Current
 * English
 * Bahasa Indonesia
