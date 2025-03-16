@@ -3,16 +3,18 @@
 * Netflix
 * QWER
 * Slai O'lai
-* Toshiba
+* Nintendo Switch
+* KONE
 * Osu!
 * Sony Channel
 * Chicken Crush
 * BBC
 * Kagome Japan
-* Nintendo Switch
+* Samsung
 * Garuda TV
 * LG Korea
 * Morning Musume
 * Sega Saturn
 * Nusantara TV
-* Samsung
+* Nintendo GameCube
+* PlayStation 1
