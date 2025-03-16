@@ -4,8 +4,6 @@
 * Vit
 * Xbox 360
 * Laporan 8
-* MNCTV
-* Virtua Racing
 * Netflix
 * QWER
 * Slai O'lai
@@ -16,6 +14,7 @@
 * Chicken Crush
 * BBC
 * Kagome Japan
+* Virtua Racing
 * Samsung
 * Garuda TV
 * LG Korea
