@@ -3,6 +3,7 @@
 * 2: TVRI Daerah
 * 3: TVRI World
 * 4: TVRI Sport
+* 8: ANGERME Indonesia
 * 11: Kompas TV
 * 16: MDTV
 * 17: Garuda TV
@@ -30,6 +31,5 @@
 * 39: BN Channel\*
 * 45: Jawa Pos TV
 * 88: EM113 Channel
-* 89: tvMu
 * 100: Youkimachi TV
-* 101: ANGERME TV Indonesia
+* 101: tvMu
