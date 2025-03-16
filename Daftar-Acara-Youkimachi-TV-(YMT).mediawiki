@@ -1,10 +1,14 @@
 == Acara saat ini ==
 === Berita ===
-* Youkimachi Pagi (Setiap Hari pukul 03.00-04.00 WIB)
-* Youkimachi Siang (Setiap Hari pukul 11.00-12.00 WIB)
-* Youkimachi Petang (Setiap Hari pukul 16.00-17.30 WIB)
-* Youkimachi Berbuka (Setiap Hari pukul 17.30-18.30 WIB)
-* Youkimachi Malam (Setiap Hari pukul 22.00-23.00 WIB)
+* Laporan 13 Pagi (Setiap Hari pukul 03.00-04.00 WIB)
+* Apa Indonesia Pagi (Setiap Hari pukul 07.30-08.30 WIB)
+* Laporan 13 Siang (Setiap Hari pukul 11.00-12.30 WIB)
+* Apa Indonesia Siang (Setiap Hari pukul 12.30-13.00 WIB)
+* Laporan 13 Petang (Setiap Hari pukul 16.00-17.30 WIB)
+* Laporan 13 Berbuka (Setiap Hari pukul 17.30-18.30 WIB)
+* Apa Indonesia Malam (Setiap Hari pukul 18.30-19.30 WIB)
+* Laporan 13 Malam (Setiap Hari pukul 22.00-23.00 WIB)
+* Flash 13
 * Breaking News
 
 === Gelar Wicara ===
