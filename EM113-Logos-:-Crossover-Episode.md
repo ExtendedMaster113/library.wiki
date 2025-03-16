@@ -1,5 +1,5 @@
 ## Crossover (by TRG)
-* Juice=Juice
+* Juice=Juice (Intro)
 * Teh Botol
 * Pippin Productions
 * McDonald‘s
@@ -21,4 +21,5 @@
 * Nusantara TV
 * LG Korea
 * Morning Musume
-* Daytona USA (FINALE)
+* Nintendo GameCube
+* TRG Lifts (FINALE)
