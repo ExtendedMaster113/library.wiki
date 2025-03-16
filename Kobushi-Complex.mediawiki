@@ -3,19 +3,19 @@
 * '''1''' - Lobby, Parking
 * '''2-<abbr title="No 13th floor">16</abbr>''' - Parking
 * '''17''' - Rooftop Parking
-=== Tower 4 (Syai Mechanical Letters + Office + Mall + Observation Tower) ===
+=== Tower 4 (Syai Mechanical Letters + Office + Mall + Hotel + Observation Tower) ===
 ==== Notes ====
 * TBA
 ==== Floor Names ====
 * '''B6-B1''' - Parking
 * '''BM''' - Basement Mall
 * '''LG''' - Lower Ground Mall
-* '''GF''' - Ground Floor, Main Lobby
+* '''GF''' - Ground Floor, Main Lobby, Mall, Hotel Entrance
 * '''H (1)''' - Mezzanine / Mechanical
 * '''UG (2)''' - Upper Ground Floor, Food Court
 * '''2-12 (3-13)''' - Meeting Rooms
 * '''J (14)''' - Mechanical
-* '''15-30''' - Offices
+* '''15-30''' - Hotel Rooms
 * '''W (31)''' - Mechanical
 * '''32-48''' - Offices
 * '''L (49)''' - Mechanical
