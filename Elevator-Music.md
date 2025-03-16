@@ -29,10 +29,14 @@
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
-* …
+* TULE - Fearless prt. II
 * キャッサバ（茶色、ピンク、白）
 * QWER - Discord
 * PassCode - Asterisk
 * Girls² - Chuwapane!
 * S/mileage - Uchouten Love
 * Berryz Kobo - Manatsu no Kajitsu
+* Soundtrack Fakta +62
+* Perfume - Nee
+* cYsmix - Triangles
+* PassCode - XYZ
