@@ -12,8 +12,9 @@
 * '''LL''' - Lower Lobby
 * '''GL''' - Ground Lobby
 * '''MZ''' - Mezzanine
-* '''H''' - Mechanical
-* '''3-12''' - Meeting Rooms
+* '''H (2)''' - Mechanical
+* '''IL (3)''' - International Level
+* '''4-12''' - Meeting Rooms
 * '''J (13)''' - Mechanical
 * '''14-30''' - Offices
 * '''W (31)''' - Mechanical
