@@ -3,46 +3,23 @@
 * '''1''' - Lobby, Parking
 * '''2-<abbr title="No 13th floor">16</abbr>''' - Parking
 * '''17''' - Rooftop Parking
-=== Tower 4 (Syai Mechanical Letters + Office + Mall + Hotel + Observation Tower) ===
+=== Tower 4 (Syai Image Letters for Mall + Office + Observation Tower) ===
 ==== Notes ====
 * TBA
 ==== Floor Names ====
 * '''B6-B1''' - Parking
-* '''CL''' - Concourse Lobby, Mall, Main Street Level
-* '''M1''' - Mall
-* '''M2''' - Mall
-* '''M3''' - Main Lobby, Mall, Upper Street Level
-* '''H (M4)''' - Mechanical
-* '''M5''' - Upper Mall, Food Court
-* '''6-12''' - Meeting Rooms
-* '''J''' - Mechanical
-* '''14-31''' - Hotel Rooms
-* '''W''' - Mechanical
-* '''33-48''' - Offices
-* '''L''' - Mechanical
-* '''50-63''' - Offices
-* '''R''' - Mechanical
-* '''65-75''' - Offices
-* '''M''' - Mechanical
-* '''77-83''' - Offices
-* '''N''' - Mechanical
-* '''85-104''' - Offices
-* '''S''' - Mechanical
-* '''106-116''' - Offices
-* '''P''' - Mechanical
-* '''118-136''' - Offices
-* '''F''' - Mechanical
-* '''138-158''' - Offices
-* '''K''' - Mechanical
-* '''160-176''' - Offices
-* '''T''' - Mechanical
-* '''178-197''' - Offices
-* '''198''' - Mechanical
-* '''199-214''' - Offices
-* '''215''' - Mechanical
-* '''216-238''' - Offices
-* '''239''' - Mechanical
-* '''240-270''' - Offices
-* '''271''' - Topside Mechanical
-* '''272''' - Observation Deck
+* '''H''' - Lower Mall
+* '''J''' - Main Lobby, Mall, Street Level
+* '''W''' - Mall
+* '''L''' - Mall
+* '''R''' - Mall
+* '''M''' - Mall
+* '''N''' - Mall
+* '''S''' - Mall
+* '''P''' - Mall
+* '''F''' - Mall
+* '''K''' - Mall
+* '''T''' - Upper Mall
+* '''1-62''' - Offices
+* '''63-64''' - Skydeck
 * '''RF''' - Rooftop
