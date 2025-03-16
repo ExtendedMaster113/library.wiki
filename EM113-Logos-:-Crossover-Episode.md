@@ -1,7 +1,11 @@
 ## Crossover (by TRG)
 * Vit
-* Xbox One
+* Xbox 360
+* Laporan 8
+* TRG Lifts
+* Hatari
 * Virtua Racing
+* Netflix
 * QWER
 * Slai O'lai
 * Nintendo Switch
