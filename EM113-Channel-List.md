@@ -3,7 +3,6 @@
 * 2: TVRI Regional Stations
 * 3: TVRI World
 * 4: TVRI Sport
-* 8: Private Use
 * 11: Kompas TV
 * 16: MDTV
 * 17: Garuda TV
@@ -30,5 +29,5 @@
 * 38: Magna Channel\*
 * 39: BN Channel\*
 * 45: Jawa Pos TV
-* 100: Youkimachi TV
+* 100: Private Use
 * 101: tvMu
