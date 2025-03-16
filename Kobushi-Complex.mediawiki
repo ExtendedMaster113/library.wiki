@@ -9,10 +9,10 @@
 ==== Floor Names ====
 * '''B6-B1''' - Parking
 * '''BM''' - Basement Mall
-* '''LG''' - Lower Ground Mall
-* '''GF''' - Ground Floor, Main Lobby, Mall, Hotel Entrance
-* '''H (1)''' - Mezzanine / Mechanical
-* '''1 (2)''' - Mall, Food Court
+* '''LM''' - Lower Mall
+* '''LL''' - Lobby Level, Mall
+* '''H (1)''' - Mechanical
+* '''1 (2)''' - Upper Mall, Food Court
 * '''2-12 (3-13)''' - Meeting Rooms
 * '''J (14)''' - Mechanical
 * '''15-30''' - Hotel Rooms
