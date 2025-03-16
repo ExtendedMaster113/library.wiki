@@ -4,7 +4,6 @@
 * 3: TVRI World
 * 4: TVRI Sport
 * 11: Kompas TV
-* 15: JTV
 * 16: MDTV
 * 17: Garuda TV
 * 18: CNBC Indonesia
@@ -30,5 +29,7 @@
 * 38: Magna Channel\*
 * 39: BN Channel\*
 * 45: Jawa Pos TV
+* 88: EM113 Channel
+* 89: tvMu
 * 100: Youkimachi TV
 * 101: ANGERME TV Indonesia
