@@ -3,8 +3,7 @@
 * Netflix
 * QWER
 * BBC
-* Kagome
-* TRG Lifts (Me)
+* Kagome Japan
 * LG Korea
 * Morning Musume
 * Samsung
