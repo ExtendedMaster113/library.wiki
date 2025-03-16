@@ -1,8 +1,8 @@
 == Acara saat ini ==
 === Berita ===
-* News Today (Setiap Hari pukul 11.00-12.00 WIB)
-* The Hello Project Prime (Setiap Hari pukul 17.00-18.00 WIB)
-* The World Tonight (Setiap Hari pukul 21.00-22.00 WIB)
+* YMT Today (Setiap Hari pukul 12.00-13.00 WIB)
+* YMT Malam (Setiap Hari pukul 17.00-18.00 WIB)
+* YMT Tonight (Setiap Hari pukul 21.00-22.00 WIB)
 * Breaking News
 
 === Gelar Wicara ===
