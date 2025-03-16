@@ -1,4 +1,4 @@
-## Channels
+## Channels/Indonesia
 * 1: TVRI Nasional
 * 2: TVRI Regional Stations
 * 3: TVRI World
@@ -30,6 +30,5 @@
 * 38: Magna Channel\*
 * 39: BN Channel\*
 * 45: Jawa Pos TV
-* 88: EM113 Channel
 * 100: Youkimachi TV
 * 101: tvMu
