@@ -1,11 +1,12 @@
 ## Crossover (by TRG)
-* Juice=Juice (Intro)
+* QWER (START)
 * Vit
-* Nintendo Switch
 * Garuda TV
 * Kagome Japan
 * Samsung
 * Coca-Cola
 * LG Korea
 * Morning Musume
+* Nintendo Switch
+* YouTube Originals
 * TRG Lifts (FINALE)
