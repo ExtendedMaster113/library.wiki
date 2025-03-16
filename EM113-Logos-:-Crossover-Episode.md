@@ -5,10 +5,9 @@
 * BBC
 * Kagome
 * TRG Lifts (Me)
-* Latina
+* LG Korea
 * Morning Musume
 * Samsung
-* Virtua Racing
 * Garuda TV
 * Xbox Classic
 * ANGERME
