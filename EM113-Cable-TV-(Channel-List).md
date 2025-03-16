@@ -1,6 +1,6 @@
 ## Channels
 * 1: TVRI Nasional
-* 2: TVRI Daerah
+* 2: TVRI Regional Stations
 * 3: TVRI World
 * 4: TVRI Sport
 * 8: ANGERME Indonesia
