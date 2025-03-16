@@ -1,9 +1,10 @@
 == Acara saat ini ==
 === Berita ===
-* Berita Pagi (Setiap Hari pukul 06.00-07.00 WIB)
-* Berita Siang (Setiap Hari pukul 12.00-13.00 WIB)
-* Berita Berbuka (Setiap Hari pukul 17.30-18.30 WIB)
-* Berita Malam (Setiap Hari pukul 22.00-23.00 WIB)
+* Youkimachi Pagi (Setiap Hari pukul 03.00-04.00 WIB)
+* Youkimachi Siang (Setiap Hari pukul 11.00-12.00 WIB)
+* Youkimachi Petang (Setiap Hari pukul 16.00-17.30 WIB)
+* Youkimachi Berbuka (Setiap Hari pukul 17.30-18.30 WIB)
+* Youkimachi Malam (Setiap Hari pukul 22.00-23.00 WIB)
 * Breaking News
 
 === Gelar Wicara ===
