@@ -5,9 +5,11 @@
 * Slai O'lai
 * Osu!
 * Sony Channel
+* Chicken Crush
+* BBC
 * Kagome Japan
+* Nintendo Switch
+* Garuda TV
 * LG Korea
 * Morning Musume
 * Samsung
-* Garuda TV
-* ANGERME
