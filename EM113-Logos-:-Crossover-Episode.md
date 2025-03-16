@@ -13,15 +13,16 @@
 * KONE
 * Osu!
 * Sony Channel
-* Chicken Crush
 * BBC
 * Kagome Japan
-* Virtua Racing
 * Samsung
+* Coca-Cola
 * Garuda TV
+* Nusantara TV
 * LG Korea
 * Morning Musume
-* Sega Saturn
-* Nusantara TV
+* Virtua Racing
 * Nintendo GameCube
 * PlayStation 1
+* Windows 11
+* Daytona USA (FINALE)
