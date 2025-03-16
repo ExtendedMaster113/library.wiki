@@ -1,4 +1,4 @@
-> Request Languages: Arabic (Replaced with Korean)
+> Request Languages: Tagalog, Czech and Indonesian; Not in Nintendo Switch version
 ## Languages
 * English
 * Tóaqzu
@@ -14,5 +14,4 @@
 * Русский
 * Čeština
 * Bahasa Indonesia
-* Italiano
-* 한국어 (formerly Arabic)
+* 한국어
