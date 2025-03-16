@@ -12,7 +12,7 @@
 * '''LG''' - Lower Ground Mall
 * '''GF''' - Ground Floor, Main Lobby, Mall, Hotel Entrance
 * '''H (1)''' - Mezzanine / Mechanical
-* '''UG (2)''' - Upper Ground Floor, Food Court
+* '''1 (2)''' - Mall, Food Court
 * '''2-12 (3-13)''' - Meeting Rooms
 * '''J (14)''' - Mechanical
 * '''15-30''' - Hotel Rooms
