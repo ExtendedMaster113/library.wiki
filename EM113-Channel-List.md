@@ -31,3 +31,10 @@
 * 45: Jawa Pos TV
 * 100: Private Use
 * 101: tvMu
+## Youkimachi
+* 1: TVRY National
+* 2: TVRY Regional Stations
+* 3: TVRY International
+* 4: TVRY Sports
+* 5: Private Use
+* 6: TVRY Japan
