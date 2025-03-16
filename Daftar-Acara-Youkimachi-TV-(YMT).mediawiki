@@ -1,8 +1,9 @@
 == Acara saat ini ==
 === Berita ===
 * Laporan 13 Pagi (Setiap Hari pukul 08.00-09.00 WIB)
-* CNN Indonesia News Update (Setiap Hari pukul 16.00-16.30 WIB)
+* CNN Indonesia News Update (Setiap Senin-Jumat pukul 16.00-16.30 WIB, bersama Trans TV dan CNN Indonesia)
 * Laporan 13 Malam (Setiap Hari pukul 19.00-20.00 WIB)
+* Laporan 13 Weekend (Setiap Sabtu-Minggu pukul 16.00-16.30 WIB)
 * Flash 13
 * Breaking News
 
