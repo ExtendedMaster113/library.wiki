@@ -13,4 +13,6 @@
 * Garuda TV
 * LG Korea
 * Morning Musume
+* Sega Saturn
+* Nusantara TV
 * Samsung
