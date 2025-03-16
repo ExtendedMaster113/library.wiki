@@ -1,11 +1,7 @@
 ## Channels
-* 001: EM113 Channel Nasional
-* 002: EM113 Channel Daerah
-* 003: EM113 Channel International
-* 004: EM113 Channel Sport
-* 006: Magna TV
-* 007: BN TV
-* 008: Garuda TV
-* 100: Nusantara TV
+* 32: Nusantara TV
+* 100: JITV
 * 101: ANGERME TV Indonesia
-* 102: CNN Indonesia
+* 102: UP-FRONT CHANNEL ID
+* 103: Youkimachi TV
+* 104: Garuda TV
