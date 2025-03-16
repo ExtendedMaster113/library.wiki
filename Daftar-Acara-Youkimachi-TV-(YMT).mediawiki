@@ -1,8 +1,9 @@
 == Acara saat ini ==
 === Berita ===
-* YMT Today (Setiap Hari pukul 12.00-13.00 WIB)
-* YMT Malam (Setiap Hari pukul 17.00-18.00 WIB)
-* YMT Tonight (Setiap Hari pukul 21.00-22.00 WIB)
+* Berita Pagi (Setiap Hari pukul 06.00-07.00 WIB)
+* Berita Siang (Setiap Hari pukul 12.00-13.00 WIB)
+* Berita Malam (Setiap Hari pukul 17.00-18.00 WIB)
+* Berita Hari Ini (Setiap Hari pukul 22.00-23.00 WIB)
 * Breaking News
 
 === Gelar Wicara ===
