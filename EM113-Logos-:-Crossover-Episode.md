@@ -5,4 +5,5 @@
 * Garuda TV
 * LG Korea
 * Morning Musume
-* TRG Lifts (FINALE)
+* TRG Lifts
+* PlayStation 2
