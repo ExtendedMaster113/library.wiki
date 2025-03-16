@@ -11,8 +11,8 @@
 * '''ST''' - Storage
 * '''LL''' - Lower Lobby
 * '''GL''' - Ground Lobby
-* '''MZ''' - Mezzanine
-* '''H (2)''' - Mechanical
+* '''MZ''' - Main Mezzanine
+* '''H (2)''' - Mechanical Mezzanine
 * '''IL (3)''' - International Level
 * '''4-12''' - Meeting Rooms
 * '''J (13)''' - Mechanical
