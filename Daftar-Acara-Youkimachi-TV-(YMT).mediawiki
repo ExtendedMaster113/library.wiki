@@ -1,8 +1,7 @@
 == Acara saat ini ==
 === Berita ===
-* Indonesia Pagi (Setiap Hari pukul 04.00-05.00 WIB)
-* Indonesia Siang (Setiap Hari pukul 11.00-12.00 WIB)
-* Indonesia Malam (Setiap Hari pukul 17.00-18.00 WIB)
+* News Today (Setiap Hari pukul 11.00-12.00 WIB)
+* The Hello Project Prime (Setiap Hari pukul 17.00-18.00 WIB)
 * The World Tonight (Setiap Hari pukul 21.00-22.00 WIB)
 * Breaking News
 
