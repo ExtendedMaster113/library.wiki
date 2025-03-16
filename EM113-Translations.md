@@ -1,7 +1,7 @@
-> Request Languages: Toaq (Replaced with Indonesian)
+> Request Languages: Arabic (Replaced with Korean)
 ## Languages
 * English
-* Bahasa Indonesia (formerly Tóaqzu)
+* Tóaqzu
 * la .lojban.
 * toki pona
 * 日本語
@@ -13,4 +13,6 @@
 * Deutsch
 * Русский
 * Čeština
-* 한국어
+* Bahasa Indonesia
+* Italiano
+* 한국어 (formerly Arabic)
