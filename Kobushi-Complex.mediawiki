@@ -14,33 +14,34 @@
 * '''MZ''' - Mezzanine
 * '''H''' - Mechanical
 * '''3-12''' - Meeting Rooms
-* '''J''' - Mechanical
+* '''J (13)''' - Mechanical
 * '''14-30''' - Offices
-* '''W''' - Mechanical
+* '''W (31)''' - Mechanical
 * '''32-48''' - Offices
-* '''L''' - Mechanical
+* '''L (49)''' - Mechanical
 * '''50-63''' - Offices
-* '''R''' - Mechanical
+* '''R (64)''' - Mechanical
 * '''65-75''' - Offices
-* '''M''' - Mechanical
-* '''77-90''' - Offices
-* '''N''' - Mechanical
-* '''92-104''' - Offices
-* '''S''' - Mechanical
+* '''M (76)''' - Mechanical
+* '''77-91''' - Offices
+* '''N (92)''' - Mechanical
+* '''92-93 (93-94)''' - Offices
+* '''95-104''' - Offices
+* '''S (105)''' - Mechanical
 * '''106-116''' - Offices
-* '''P''' - Mechanical
+* '''P (117)''' - Mechanical
 * '''118-136''' - Offices
-* '''F''' - Mechanical
+* '''F (137)''' - Mechanical
 * '''138-158''' - Offices
-* '''K''' - Mechanical
+* '''K (159)''' - Mechanical
 * '''160-176''' - Offices
-* '''T''' - Mechanical
+* '''T (177)''' - Mechanical
 * '''178-197''' - Offices
-* '''M1''' - Mechanical
+* '''M1 (198)''' - Mechanical
 * '''199-214''' - Offices
-* '''M2''' - Mechanical
+* '''M2 (215)''' - Mechanical
 * '''216-238''' - Offices
-* '''M3''' - Mechanical
+* '''M3 (239)''' - Mechanical
 * '''240-270''' - Offices
 * '''271''' - Topside Mechanical
 * '''272''' - Observation Deck
