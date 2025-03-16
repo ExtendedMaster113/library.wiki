@@ -2,7 +2,9 @@
 * Vit
 * Netflix
 * QWER
-* BBC
+* Slai O'lai
+* Osu!
+* Sony Channel
 * Kagome Japan
 * LG Korea
 * Morning Musume
