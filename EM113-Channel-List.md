@@ -1,4 +1,4 @@
-## Channels/Indonesia
+## Indonesia
 * 1: TVRI Nasional
 * 2: TVRI Regional Stations
 * 3: TVRI World
