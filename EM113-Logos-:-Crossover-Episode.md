@@ -6,6 +6,7 @@
 * Kagome
 * TRG Lifts (Me)
 * Latina
+* Morning Musume
 * Samsung
 * Virtua Racing
 * Garuda TV
