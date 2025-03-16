@@ -3,6 +3,7 @@
 * Netflix
 * QWER
 * Slai O'lai
+* Toshiba
 * Osu!
 * Sony Channel
 * Chicken Crush
