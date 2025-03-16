@@ -3,23 +3,17 @@
 * '''1''' - Lobby, Parking
 * '''2-<abbr title="No 13th floor">16</abbr>''' - Parking
 * '''17''' - Rooftop Parking
-=== Tower 4 (Syai Image Letters for Mall + Office + Observation Tower) ===
+=== Tower 4 ===
 ==== Notes ====
 * TBA
 ==== Floor Names ====
-* '''B6-B1''' - Parking
-* '''H''' - Lower Mall
-* '''J''' - Main Lobby, Mall, Street Level
-* '''W''' - Mall
-* '''L''' - Mall
-* '''R''' - Mall
-* '''M''' - Mall
-* '''N''' - Mall
-* '''S''' - Mall
-* '''P''' - Mall
-* '''F''' - Mall
-* '''K''' - Mall
-* '''T''' - Upper Mall
-* '''1-62''' - Offices
+* '''B2-B1''' - Basement Mall
+* '''1''' - Main Lobby
+* '''2-<abbr title="No 13th floor">16</abbr>''' - Mall
+* '''17''' - Office Skylobby
+* '''18-19''' - Mechanical
+* '''20-60''' - Offices
+* '''61''' - Sky Kitchen
+* '''62''' - Sky Restaurant
 * '''63-64''' - Skydeck
 * '''RF''' - Rooftop
