@@ -14,9 +14,9 @@
 * '''MZ''' - Main Mezzanine
 * '''H (2)''' - Mechanical Mezzanine
 * '''IL (3)''' - International Level
-* '''4-12''' - Meeting Rooms
-* '''J (13)''' - Mechanical
-* '''14-30''' - Offices
+* '''3-12 (4-13)''' - Meeting Rooms
+* '''J (14)''' - Mechanical
+* '''15-30''' - Offices
 * '''W (31)''' - Mechanical
 * '''32-48''' - Offices
 * '''L (49)''' - Mechanical
