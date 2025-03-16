@@ -2,10 +2,9 @@
 === Berita ===
 * Laporan 13
 ** Laporan 13 Pagi (Setiap Hari pukul 07.30-08.30 WIB)
-** Laporan 13 Siang (Setiap Hari pukul 12.45-14.00 WIB)
+** Laporan 13 Siang (Setiap Hari pukul 12.45-13.30 WIB)
 ** Laporan 13 Petang (Setiap Hari pukul 17.00-18.00 WIB)
 ** Laporan 13 Malam (Setiap Hari pukul 22.00-23.00 WIB)
-* Redaksi Siang (Setiap Hari pukul 12.15-12.45 WIB)
 * Flash 13
 * Sport 13
 * Breaking News
@@ -15,6 +14,7 @@
 === Hobi & Gaya Hidup ===
 
 === Infotainment ===
+* Selebriti 13 (Setiap Hari pukul 12.00-12.45 WIB)
 
 === Majalah Berita ===
 
