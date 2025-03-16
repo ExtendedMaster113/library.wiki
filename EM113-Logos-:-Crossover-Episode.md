@@ -10,5 +10,4 @@
 * Morning Musume
 * Samsung
 * Garuda TV
-* Xbox Classic
 * ANGERME
