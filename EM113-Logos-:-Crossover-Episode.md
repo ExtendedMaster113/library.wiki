@@ -21,8 +21,4 @@
 * Nusantara TV
 * LG Korea
 * Morning Musume
-* Virtua Racing
-* Nintendo GameCube
-* PlayStation 1
-* Windows 11
 * Daytona USA (FINALE)
