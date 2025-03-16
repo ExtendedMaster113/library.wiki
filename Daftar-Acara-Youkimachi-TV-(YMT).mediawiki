@@ -1,9 +1,8 @@
 == Acara saat ini ==
 === Berita ===
-* Laporan 13 Sahur (Setiap Hari pukul 02.00-03.00 WIB)
-* Laporan 13 Siang (Setiap Hari pukul 11.00-12.00 WIB)
-* Laporan 13 Petang (Setiap Hari pukul 16.30-17.30 WIB)
-* Laporan 13 Malam (Setiap Hari pukul 22.00-23.00 WIB)
+* Laporan 13 Sahur (Setiap Hari pukul 04.00-05.00 WIB)
+* Laporan 13 Pagi (Setiap Hari pukul 09.00-10.00 WIB)
+* Laporan 13 Malam (Setiap Hari pukul 20.00-21.00 WIB)
 * Flash 13
 * Breaking News
 
