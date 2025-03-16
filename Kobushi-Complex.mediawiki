@@ -8,39 +8,40 @@
 * TBA
 ==== Floor Names ====
 * '''B6-B1''' - Parking
-* '''M1''' - Arcade
-* '''M2''' - Lower Mall
-* '''M3''' - Main Lobby and Mall
-* '''H (1)''' - Mechanical
-* '''M5 (2)''' - Upper Mall, Food Court
-* '''6-15 (3-13)''' - Meeting Rooms
-* '''J (14)''' - Mechanical
-* '''16-31 (15-30)''' - Hotel Rooms
-* '''W (31)''' - Mechanical
-* '''32-48''' - Offices
-* '''L (49)''' - Mechanical
+* '''CL''' - Concourse Lobby, Mall, Main Street Level
+* '''M1''' - Mall
+* '''M2''' - Mall
+* '''M3''' - Main Lobby, Mall, Upper Street Level
+* '''H (M4)''' - Mechanical
+* '''M5''' - Upper Mall, Food Court
+* '''6-12''' - Meeting Rooms
+* '''J''' - Mechanical
+* '''14-31''' - Hotel Rooms
+* '''W''' - Mechanical
+* '''33-48''' - Offices
+* '''L''' - Mechanical
 * '''50-63''' - Offices
-* '''R (64)''' - Mechanical
+* '''R''' - Mechanical
 * '''65-75''' - Offices
-* '''M (76)''' - Mechanical
+* '''M''' - Mechanical
 * '''77-83''' - Offices
-* '''N (84)''' - Mechanical
+* '''N''' - Mechanical
 * '''85-104''' - Offices
-* '''S (105)''' - Mechanical
+* '''S''' - Mechanical
 * '''106-116''' - Offices
-* '''P (117)''' - Mechanical
+* '''P''' - Mechanical
 * '''118-136''' - Offices
-* '''F (137)''' - Mechanical
+* '''F''' - Mechanical
 * '''138-158''' - Offices
-* '''K (159)''' - Mechanical
+* '''K''' - Mechanical
 * '''160-176''' - Offices
-* '''T (177)''' - Mechanical
+* '''T''' - Mechanical
 * '''178-197''' - Offices
-* '''M1 (198)''' - Mechanical
+* '''198''' - Mechanical
 * '''199-214''' - Offices
-* '''M2 (215)''' - Mechanical
+* '''215''' - Mechanical
 * '''216-238''' - Offices
-* '''M3 (239)''' - Mechanical
+* '''239''' - Mechanical
 * '''240-270''' - Offices
 * '''271''' - Topside Mechanical
 * '''272''' - Observation Deck
