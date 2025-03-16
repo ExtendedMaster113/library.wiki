@@ -8,7 +8,6 @@
 * Laporan 8
 * Nintendo GameCube
 * Garuda TV
-* BBC
 * Kagome Japan
 * Samsung
 * Coca-Cola
