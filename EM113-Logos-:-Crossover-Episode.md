@@ -8,3 +8,8 @@
 * Latina
 * Samsung
 * Virtua Racing
+* Xbox 360
+* Nickelodeon
+* ANGERME
+* Sega Saturn
+* Garuda TV
