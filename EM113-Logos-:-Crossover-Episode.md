@@ -1,6 +1,7 @@
 ## Crossover (by TRG)
 * Vit
-* Netflix
+* Xbox One
+* Virtua Racing
 * QWER
 * Slai O'lai
 * Nintendo Switch
