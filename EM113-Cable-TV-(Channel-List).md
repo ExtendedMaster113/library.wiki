@@ -3,7 +3,7 @@
 * 2: TVRI Regional Stations
 * 3: TVRI World
 * 4: TVRI Sport
-* 8: ANGERME Indonesia
+* 8: Private Use
 * 11: Kompas TV
 * 16: MDTV
 * 17: Garuda TV
