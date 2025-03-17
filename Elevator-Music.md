@@ -40,3 +40,8 @@
 * Perfume - Nee
 * cYsmix - Triangles
 * PassCode - XYZ
+* Tobu - ^^®
+* Perfume - Pick Me Up
+* Elektronomia - Sky High
+* 傘の女
+* ONEEVA - Platform 9
