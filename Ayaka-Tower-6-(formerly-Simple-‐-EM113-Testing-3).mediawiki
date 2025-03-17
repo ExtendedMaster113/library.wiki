@@ -2,14 +2,15 @@
 * '''B2''' - Lower Level
 * '''B1''' - Semut Level
 * '''CG''' - Concourse and Ground Floor
-* '''P1-P9''' - Parking
-* '''R''' - Restaurant
-* '''10''' - Lower Observation Deck
-* '''11-46''' - Empty
-* '''47''' - Lower Roof
-* '''48-100''' - Empty
-* '''101''' - Sahur Restaurant
-* '''102-104''' - Upper Observation Deck
-* '''105''' - Empty
-* '''106-107''' - Communications
+* '''1-17''' - Parking
+* '''18-19''' - Mechanical
+* '''20-63''' - Offices
+* '''64''' - Skylobby
+* '''65-90''' - Offices
+* '''91''' - Rocket Chicken
+* '''92-93''' - Mechanical
+* '''100''' - Lower Observation Deck
+* '''101''' - Sky Restaurant
+* '''102''' - Upper Observation Deck
+* '''103-104''' - Mechanical
 * '''Roof''' - Roof
