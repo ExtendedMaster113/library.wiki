@@ -21,8 +21,6 @@
 * '''R''' - Rooftop and Outdoor Skydeck
 === Parking Garage ===
 * '''B4''' - Mechanical
-* '''B3-B1''' - Basement Parking
-* '''LP''' - Lower Parking
-* '''P1-P7''' - Aboveground Parking, Street Level (on floor P1)
-* '''8''' - Mechanical
-* '''R''' - Rooftop Parking
+* '''P1-P3''' - Basement Parking
+* '''P4''' - Ground Parking, Street Level
+* '''P5''' - Rooftop Parking
