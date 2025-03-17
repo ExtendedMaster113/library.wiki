@@ -1,5 +1,5 @@
 ## Songs
-### Random Music Playlist version
+### Random Music Playlist (Extended Version)
 * fripSide - Trust in You
 * fripSide - Distant Moon
 * fripSide - True Eternity -Album Version-
