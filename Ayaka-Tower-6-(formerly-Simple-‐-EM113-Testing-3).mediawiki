@@ -7,8 +7,7 @@
 * '''2-7''' - Mall
 * '''8''' - Mechanical
 * '''9-18''' - Hotel Rooms
-* '''19-21''' - Mechanical
-* '''22''' - Sonic Chicken
+* '''19-22''' - Mechanical
 * '''23-37''' - Offices
 * '''38''' - Mechanical
 * '''39-54''' - Offices
@@ -17,7 +16,7 @@
 * '''71''' - Rocket Chicken
 * '''72''' - Mechanical
 * '''73''' - Mechanical/Restaurant Kitchen
-* '''74''' - The Lookout Restaurant
+* '''74''' - Restaurant
 * '''75-76''' - Indoor Skydeck
 * '''R''' - Rooftop and Outdoor Skydeck
 === Parking Garage ===
