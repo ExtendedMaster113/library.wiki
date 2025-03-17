@@ -3,9 +3,16 @@
 * '''B1''' - Semut Level
 * '''CG''' - Concourse and Ground Floor
 * '''1-17''' - Parking
-* '''18-19''' - Mechanical
-* '''20-70''' - Offices
+* '''18-21''' - Mechanical
+* '''22''' - Sonic Chicken
+* '''23-37''' - Offices
+* '''38''' - Mechanical
+* '''39-54''' - Offices
+* '''55-56''' - Mechanical
+* '''57-70''' - Offices
 * '''71''' - Rocket Chicken
-* '''72''' - Sky Restaurant
-* '''73-74''' - Observation Deck
-* '''Roof''' - Roof
+* '''72''' - Mechanical
+* '''73''' - Mechanical/Restaurant Kitchen
+* '''74''' - Sky Restaurant
+* '''75-76''' - Observation Deck
+* '''R''' - Roof
