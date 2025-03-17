@@ -1,9 +1,11 @@
 ## Crossover (by TRG)
-* Kagome Japan
+* Vit
 * Samsung
-* Coca-Cola
+* CBS
+* Google Stadia
+* SinemArt
+* Xbox Classic
 * Garuda TV
 * LG Korea
 * Morning Musume
 * TRG Lifts
-* PlayStation 2
