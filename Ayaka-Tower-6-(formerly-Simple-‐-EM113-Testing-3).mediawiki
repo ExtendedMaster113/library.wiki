@@ -1,6 +1,6 @@
 == Floors ==
 === Tower ===
-* '''B3''' - Basement Arcade
+* '''P4-P1''' - Parking
 * '''B2-B1''' - Basement Mall
 * '''C''' - Concourse, Main Street Level
 * '''L''' - Main Lobby, Upper Street Level
@@ -15,7 +15,7 @@
 * '''57-70''' - Residential
 * '''71''' - Mechanical
 * '''72''' - Rocket Chicken
-* '''73''' - Restaurant Kitchen
+* '''73''' - Restaurant Kitchens
 * '''74''' - Sky Restaurant
 * '''75-76''' - Indoor Skydeck
 * '''R''' - Rooftop and Outdoor Skydeck
