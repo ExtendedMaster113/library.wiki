@@ -4,13 +4,8 @@
 * '''CG''' - Concourse and Ground Floor
 * '''1-17''' - Parking
 * '''18-19''' - Mechanical
-* '''20-63''' - Offices
-* '''64''' - Skylobby
-* '''65-90''' - Offices
-* '''91''' - Rocket Chicken
-* '''92-93''' - Mechanical
-* '''100''' - Observation Deck Exit
-* '''101''' - Sky Restaurant
-* '''102''' - Observation Deck
-* '''103-104''' - Mechanical
+* '''20-70''' - Offices
+* '''71''' - Rocket Chicken
+* '''72''' - Sky Restaurant
+* '''73-74''' - Observation Deck
 * '''Roof''' - Roof
