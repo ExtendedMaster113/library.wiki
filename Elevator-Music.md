@@ -1,15 +1,4 @@
 ## Songs
-### Roblox Songs
-* fripSide - Trust in You
-* fripSide - Distant Moon
-* fripSide - True Eternity -Album Version-
-* fripSide - Love To Sing
-* fripSide - An Evening Calm
-* fripSide - Snow Blind
-* fripSide - Transient Wind
-* fripSide - Grand Blue
-* fripSide - ひだまりバスケット
-* IKU - Kanashii Seiza
 ### Roblox Songs (Extended)
 * fripSide - Trust in You
 * fripSide - Distant Moon
@@ -40,7 +29,7 @@
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
-* TULE - Fearless prt. II
+* TULE - Fearless pt. II
 * キャッサバ（茶色、ピンク、白）
 * QWER - Discord
 * PassCode - Asterisk
