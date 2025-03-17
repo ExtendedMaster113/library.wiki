@@ -14,8 +14,8 @@
 * '''55-56''' - Mechanical
 * '''57-70''' - Offices
 * '''71''' - Rocket Chicken
-* '''72''' - Mechanical
-* '''73''' - Mechanical/Restaurant Kitchen
+* '''72''' - Upper Service
+* '''73''' - Restaurant Kitchen
 * '''74''' - Restaurant
 * '''75-76''' - Indoor Skydeck
 * '''R''' - Rooftop and Outdoor Skydeck
