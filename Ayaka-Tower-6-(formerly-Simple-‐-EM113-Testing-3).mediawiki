@@ -9,8 +9,8 @@
 * '''65-90''' - Offices
 * '''91''' - Rocket Chicken
 * '''92-93''' - Mechanical
-* '''100''' - Lower Observation Deck
+* '''100''' - Observation Deck Exit
 * '''101''' - Sky Restaurant
-* '''102''' - Upper Observation Deck
+* '''102''' - Observation Deck
 * '''103-104''' - Mechanical
 * '''Roof''' - Roof
