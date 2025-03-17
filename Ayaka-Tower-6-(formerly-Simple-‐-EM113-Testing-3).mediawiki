@@ -19,8 +19,7 @@
 * '''74''' - Restaurant
 * '''75-76''' - Indoor Skydeck
 * '''R''' - Rooftop and Outdoor Skydeck
-=== Parking Garage ===
+=== Parking Garage (Basement) ===
 * '''B3''' - Mechanical
-* '''P1-P2''' - Basement Parking
-* '''P3''' - Ground Parking, Street Level
-* '''P4''' - Rooftop Parking
+* '''B2-B1''' - Parking
+* '''ST''' - Street Level
