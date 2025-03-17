@@ -1,9 +1,13 @@
 == Floors ==
-* '''B3''' - BasementArcade
+=== Tower ===
+* '''B3''' - Basement Arcade
 * '''B2-B1''' - Basement Mall
 * '''CG''' - Concourse and Ground Floor
-* '''1-17''' - Parking
-* '''18-21''' - Mechanical
+* '''L''' - Main Lobby
+* '''2-7''' - Mall
+* '''8''' - Mechanical
+* '''9-18''' - Hotel Rooms
+* '''19-21''' - Mechanical
 * '''22''' - Sonic Chicken
 * '''23-37''' - Offices
 * '''38''' - Mechanical
@@ -16,3 +20,10 @@
 * '''74''' - The Lookout Restaurant
 * '''75-76''' - Indoor Skydeck
 * '''R''' - Rooftop and Outdoor Skydeck
+=== Parking Garage ===
+* '''B4''' - Mechanical
+* '''B3-B1''' - Basement Parking
+* '''GP''' - Ground Parking
+* '''P1-P7''' - Aboveground Parking
+* '''8''' - Mechanical
+* '''R''' - Rooftop Parking
