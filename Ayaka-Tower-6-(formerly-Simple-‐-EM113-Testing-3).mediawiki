@@ -1,6 +1,6 @@
 == Floors ==
-* '''B2''' - Lower Level
-* '''B1''' - Semut Level
+* '''B3''' - BasementArcade
+* '''B2-B1''' - Basement Mall
 * '''CG''' - Concourse and Ground Floor
 * '''1-17''' - Parking
 * '''18-21''' - Mechanical
@@ -13,6 +13,6 @@
 * '''71''' - Rocket Chicken
 * '''72''' - Mechanical
 * '''73''' - Mechanical/Restaurant Kitchen
-* '''74''' - Sky Restaurant
-* '''75-76''' - Observation Deck
-* '''R''' - Roof
+* '''74''' - The Lookout Restaurant
+* '''75-76''' - Indoor Skydeck
+* '''R''' - Rooftop and Outdoor Skydeck
