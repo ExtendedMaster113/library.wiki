@@ -8,7 +8,6 @@
 * fripSide - Snow Blind
 * fripSide - Transient Wind
 * fripSide - Grand Blue
-* fripSide - ひだまりバスケット
 * IKU - Kanashii Seiza
 * Tobu - Roots
 * Tobu - Mesmerize FULL
