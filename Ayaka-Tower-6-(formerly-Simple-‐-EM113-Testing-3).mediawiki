@@ -8,15 +8,15 @@
 * '''8''' - Mechanical
 * '''9-18''' - Hotel Rooms
 * '''19-22''' - Mechanical
-* '''23-37''' - Offices
+* '''23-37''' - Residential
 * '''38''' - Mechanical
-* '''39-54''' - Offices
+* '''39-54''' - Residential
 * '''55-56''' - Mechanical
-* '''57-70''' - Offices
-* '''71''' - Rocket Chicken
-* '''72''' - Upper Service
+* '''57-70''' - Residential
+* '''71''' - Mechanical
+* '''72''' - Rocket Chicken
 * '''73''' - Restaurant Kitchen
-* '''74''' - Restaurant
+* '''74''' - Sky Restaurant
 * '''75-76''' - Indoor Skydeck
 * '''R''' - Rooftop and Outdoor Skydeck
 === Parking Garage (Basement) ===
