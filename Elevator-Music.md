@@ -10,10 +10,12 @@
 * fripSide - Grand Blue
 * fripSide - ひだまりバスケット
 * IKU - Kanashii Seiza
+* Lensko - Let‘s Go
 * Tobu - Roots
 * Tobu - Mesmerize FULL
 * TheFatRat - Rise Up 
 * Tobu - Infectious <!--OG-->(Original Mix)
+* BABYMONSTER - FOREVER
 * Dragostea din tei (Remix)
 * You Know I'll Go Get
 * Jim Yosef - Link [NCS Release] 
@@ -43,5 +45,6 @@
 * Tobu - ^^®
 * Perfume - Pick Me Up
 * Elektronomia - Sky High
-* 傘の女
+* Lensko - Circles
 * ONEEVA - Platform 9
+* cubesato - April Showers
