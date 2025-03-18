@@ -3,6 +3,7 @@
 * Aoka
 * Morning Musume
 * Nintendo GameCube
+* Nusantara TV
 * BN Channel
 * Vit
 * Coca-Cola
