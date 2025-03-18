@@ -1,13 +1,11 @@
-== Floors (V1) ==
-* '''1''' - Main Lobby
-* '''2-19''' - Kyassaba Offices
-* '''20-39''' - Kasa Offices
-* '''40-59''' - Koromo Offices
-* '''60-79''' - Makura Offices
-* '''80-99''' - Nuno Offices
-* '''100''' - Observation Deck
-* '''R''' - Roof
 == Floors (V2) ==
+=== Yuzuha Building ===
+* '''GF''' - Ground Floor
+* '''P1''' - Mentimun Floor
+* '''P2''' - First Floor
+* '''P3''' - Second Floor
+* '''R''' - Roof
+=== Main Tower ===
 * '''S''' - Service Basement
 * '''P6-P1''' - Parking
 * '''LL''' - Lower Lobby
