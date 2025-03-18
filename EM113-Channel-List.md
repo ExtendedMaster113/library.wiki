@@ -4,6 +4,7 @@
 * 3: TVRI World
 * 4: TVRI Sport
 * 11: Kompas TV
+* 13: TV13
 * 16: MDTV
 * 17: Garuda TV
 * 18: CNBC Indonesia
