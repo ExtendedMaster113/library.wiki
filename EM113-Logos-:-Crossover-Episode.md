@@ -2,6 +2,8 @@
 * Slai O'lai
 * TRG Lifts
 * Girls²
+* Love Live!
+* OMAKE CHANNEL
 * Nintendo GameCube
 * Laporan 8
 ## \#003
