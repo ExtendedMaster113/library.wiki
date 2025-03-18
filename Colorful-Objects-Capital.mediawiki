@@ -1,19 +1,28 @@
 == Floors (V2) ==
-=== Yuzuha Building ===
-* '''LL (B1)''' - Tunnel to Main Tower
-* '''18 (17)''' - Girls² Control
-* '''18A (18)''' - Lucky² Control
-=== Main Tower ===
+=== Tower 1 ===
 * '''S''' - Service Basement
-* '''P6-P1''' - Parking
+* '''B5-B1''' - Parking
 * '''C''' - Concourse
-* '''LL''' - Lower Lobby, Tunnel to Yuzuha Building
+* '''LL''' - Lower Lobby, Tunnel to Buildings
 * '''L''' - Main Lobby, Street Level
 * '''1-16''' - Offices
-* '''17-18''' - Mechanical
+* '''17-18''' - Mechanical; Service Connector to Yuzuha Building
 * '''19-29''' - Offices
 * '''30''' - Mechanical
 * '''31-55''' - Offices
 * '''56''' - Mechanical
 * '''OD''' - Observation Deck
 * '''R''' - Pyramid Roof
+=== Metro Station ===
+* '''P2''' - Platform B
+* '''M''' - Maintenance
+* '''P1''' - Platform A
+* '''S''' - Service Basement
+* '''B5-B1''' - Express Zone
+* '''C''' - Concourse
+* '''T (LL)''' - Tunnel to Towers
+* '''S (L)''' - Street Level
+=== Yuzuha Building ===
+* '''T (LL)''' - Tunnel to Towers
+* '''18 (17)''' - Girls² Control Center; Service Connector to Tower 1
+* '''18A (18)''' - Lucky² Control Center; Service Connector to Tower 1
