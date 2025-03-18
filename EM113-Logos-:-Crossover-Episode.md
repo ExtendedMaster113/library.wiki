@@ -1,6 +1,7 @@
 ## \#017
 * Garuda TV
-* AMD Turion 64-Bit
+* Nusantara TV
+* YTV
 * Kagome Japan
 * Decode Entertainment
 * Coca-Cola
