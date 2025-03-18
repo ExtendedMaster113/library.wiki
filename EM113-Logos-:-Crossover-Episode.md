@@ -1,12 +1,8 @@
 ## \#002
 * Slai O'lai
-* Google Stadia
+* TRG Lifts
+* Girls²
 * Nintendo GameCube
-* Xbox Series X
-* LG Korea
-* Morning Musume
-* BBC
-* Kagome Japan
 * Laporan 8
 ## \#003
 * Vit
