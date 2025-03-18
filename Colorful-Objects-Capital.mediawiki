@@ -16,7 +16,7 @@
 * '''M''' - Mezzanine
 * '''3-24''' - Lower Offices
 * '''25''' - Mechanical
-* '''26-54''' - Upper Offices
-* '''55-56''' - Mechanical
-* '''57''' - Observation Deck
+* '''26-55''' - Upper Offices
+* '''56''' - Mechanical
+* '''OD''' - Observation Deck
 * '''R''' - Pyramid Roof
