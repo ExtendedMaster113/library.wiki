@@ -1,10 +1,12 @@
 == Acara saat ini ==
-* Laporan 13
-** Laporan 13 Petang (Setiap Hari pukul 19.00-20.00 WIB)
-** Laporan 13 Malam (Setiap Hari pukul 01.00-02.00 WIB)
+* Berita 13
+** Berita 13 Petang (Setiap Hari pukul 19.00-20.00 WIB)
+** Berita 13 Sports (Setiap Hari pukul 22.30-23.00 WIB)
+** Flash 13
 ** Breaking News
 * Kriminal +62 (Setiap Hari 18.30-19.00 WIB)
 * Selebriti 13 (Setiap Hari pukul 09.30-10.00 WIB)
 == Acara yang pernah ditayangkan ==
-* Laporan 13 Pagi
-* Laporan 13 Siang
+* Berita 13 Pagi
+* Berita 13 Siang
+* Berita 13 Malam
