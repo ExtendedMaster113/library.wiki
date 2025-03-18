@@ -3,6 +3,8 @@
 * Aoka
 * Morning Musume
 * Nintendo GameCube
-* Vit
 * BN Channel
+* Vit
+* Coca-Cola
+* PlayStation 5
 * & Back To Garuda TV
