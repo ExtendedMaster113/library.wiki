@@ -1,19 +1,13 @@
 ## \#002
 * Slai O'lai
 * Google Stadia
-* Morning Musume
-* Nintendo Wii
-* Xbox Classic
-* PlayStation 2
-* Samsung Korea
-* Sony
-* Sony Channel
-* PlayStation 1
 * Nintendo GameCube
-* Nintendo Switch
-* Vit
+* Xbox Series X
+* LG Korea
+* Morning Musume
+* BBC
+* Kagome Japan
 * Laporan 8
-* Decode Entertainment
 ## \#003
 * Vit
 * ElasticRights
