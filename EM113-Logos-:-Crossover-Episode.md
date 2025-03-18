@@ -1,10 +1,8 @@
 ## \#017
 * Teh Botol
 * Kagome Japan
-* Nusantara TV
 * Xbox 360
 * CNN Indonesia
-* Windows 10
 * AMD Turion 64-Bit
 * Garuda TV (2025-)
 * Coca-Cola
