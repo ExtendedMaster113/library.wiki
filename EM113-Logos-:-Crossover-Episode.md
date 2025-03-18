@@ -31,8 +31,8 @@
 * Windows 7
 * PlayStation 1
 * Nintendo 64
-* Morning Musume
 * Garuda TV
+* Kirin Japan
 * Nintendo Wii
 * Intel
 * Intel Pentium 4
