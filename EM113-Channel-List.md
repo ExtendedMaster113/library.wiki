@@ -3,8 +3,13 @@
 * 2: TVRI Regional Stations
 * 3: TVRI World
 * 4: TVRI Sport
-* 8: Sin Po TV
+* 5: DAAI TV
+* 6: Sin Po TV
+* 7: Inspira TV
+* 10: Elshinta TV
 * 11: Kompas TV
+* 13: Badar TV
+* 15: JTV
 * 16: MDTV
 * 17: Garuda TV
 * 18: CNBC Indonesia
@@ -32,6 +37,9 @@
 * 45: Jawa Pos TV
 * 100: TV13 (formerly Youkimachi TV)
 * 101: TVMu
+* 104 (or 105): Smile TV
+* 115: Jak TV
+* 127: KTV
 * 128: BTV
 * 130: Republika TV
 ## Youkimachi
