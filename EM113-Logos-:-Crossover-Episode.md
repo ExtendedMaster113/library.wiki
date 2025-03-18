@@ -1,12 +1,14 @@
 ## \#017
 * Garuda TV
-* Nusantara TV
-* Slai O'lai
-* Boomerang
-* Vit
-* Sega Saturn
-* BEYOOOOONDS
+* AMD Turion 64-Bit
+* Kagome Japan
+* Decode Entertainment
 * Coca-Cola
+* Boomerang
+* BeritaSatu
+* Xbox Series X
+* IS:SUE
+* PlayStation 2
 * LG Korea
 * Morning Musume
 * Virtua Racing
