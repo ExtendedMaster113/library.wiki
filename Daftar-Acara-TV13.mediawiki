@@ -1,6 +1,6 @@
 == Acara saat ini ==
 * Berita 13
-** Berita 13 Pagi (Setiap Hari pukul 08.30-09.30 WIB)
+** Berita 13 Pagi (Setiap Hari pukul 08.00-09.30 WIB)
 ** Berita 13 Petang (Setiap Hari pukul 19.00-20.00 WIB)
 ** Berita 13 Malam (Setiap Hari pukul 22.00-23.00 WIB)
 ** Berita 13 Daerah (Setiap Hari pukul 05.00-05.30 WIB)
