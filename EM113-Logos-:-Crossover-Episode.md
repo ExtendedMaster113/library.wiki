@@ -18,7 +18,6 @@
 * Nintendo Switch
 * Vit
 * Laporan 8
-* Hulu Originals
 * Girls²
 * Samsung
 * Xbox One X
