@@ -6,6 +6,7 @@
 * Nusantara TV
 * BN Channel
 * Vit
+* Sega Saturn
+* ME:I
 * Coca-Cola
-* PlayStation 5
-* & Back To Garuda TV
+* Nintendo Switch
