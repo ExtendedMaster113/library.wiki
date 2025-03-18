@@ -4,36 +4,36 @@
 * Berita 13
 ** Berita 13 Pagi (Setiap Hari pukul 06.00-07.00 WIB)
 ** Berita 13 Siang (Setiap Hari pukul 11.00-12.00 WIB)
-** Berita 13 Petang (Setiap Hari pukul 19.00-20.00 WIB)
-** Berita 13 Malam (Setiap Hari pukul 01.00-02.00 WIB) '''(dihentikan sementara selama bulan Ramadan)'''
-** Berita 13 Daerah (Setiap Hari pukul 15.00-15.30 WIB)
+** Berita 13 Petang (Setiap Hari pukul 16.30-17.30 WIB)
+** Berita 13 Malam (Setiap Hari pukul 19.00-20.00 WIB)
 ** Breaking News
 * Reportase Weekend (Setiap Sabtu-Minggu pukul 17.30-18.00 WIB)
+* Bisnis 13
+** Bisnis 13 Opening (Setiap Hari 08.00-09.00 WIB)
+** Bisnis 13 Closing (Setiap Hari 15.30-16.30 WIB)
+* Tech News (Setiap Sabtu pukul 10.00-10.30 WIB)
 * Makan 13
 ** Makan 13 Pagi (Setiap Hari 04.00-04.30 WIB)
 ** Makan 13 Siang (Setiap Hari 09.00-09.30 WIB)
-** Makan 13 Petang (Setiap Hari 16.30-17.00 WIB)
+** Makan 13 Sore (Setiap Hari 15.00-15.30 WIB)
 * Jelajah Masjid Nusantara (bersama Inspira TV, Garuda TV, dan Jawa Pos TV)
 * Live Taraweh Dari Mekah (hanya tayang saat bulan Ramadan)
 * Islamic Zone
 ** Islamic Zone Pagi (Setiap Setiap Hari pukul 04.30-05.00 WIB)
 ** Islamic Zone Petang (Setiap Setiap Hari pukul 18.00-18.30 WIB)
-* Kriminal +62
-** Kriminal +62 Siang (Setiap Hari 10.30-11.00 WIB)
-** Kriminal +62 Petang (Setiap Hari 18.30-19.00 WIB)
+* Kriminal +62 (Setiap Hari 10.30-11.00 WIB)
 * Selebriti 13 (Setiap Hari pukul 09.30-10.00 WIB)
 * Lifts 13
-** Lifts 13 Siang (Setiap Senin-Jumat pukul 10.00-10.30 WIB)
-** Lifts 13 Petang (Setiap Hari pukul 17.00-17.30 WIB)
-* QWER Project (Setiap Sabtu-Minggu pukul 10.00-10.30 WIB)
+** Lifts 13 Siang (Setiap Selasa-Jumat pukul 10.00-10.30 WIB)
+** Lifts 13 Petang (Setiap Setiap Hari pukul 18.30-19.00 WIB)
+* QWER Project (Setiap Minggu-Senin pukul 10.00-10.30 WIB)
 * Love Live! (Setiap Hari pukul 14.00-15.00 WIB)
 * Oggy and the Cockcoaches (Setiap Hari pukul 05.00-05.30 WIB)
 * Cocomelon (Setiap Setiap Hari pukul 05.30-06.00 WIB)
 * Channel Japan (Setiap Hari pukul 07.00-08.00 WIB)
 * Hello! Project World (Setiap Hari pukul 08.00-08.30 WIB)
-* ANGERME TV (Setiap Hari 15.30-16.00 WIB)
+* ANGERME TV
 * UF Goods Land (Advertising)
-* Inori Minase (Setiap Hari pukul 16.00-16.30 WIB)
 * OMAKE CHANNEL (Setiap Senin-Jumat pukul 17.30-18.00 WIB)
 * BRI Liga 1
 * osu!
