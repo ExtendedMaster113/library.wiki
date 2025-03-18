@@ -3,5 +3,7 @@
 * Vit
 * Sega Saturn
 * Coca-Cola
+* Virtua Racing
 * Nintendo Switch
+* Nintendo DS
 * Morning Musume
