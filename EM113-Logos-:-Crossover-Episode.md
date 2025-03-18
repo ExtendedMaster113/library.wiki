@@ -1,9 +1,13 @@
 ## \#017
 * Garuda TV
+* MTC Video
+* Ryurey House
+* Boomerang
 * Vit
 * Sega Saturn
+* Xbox Classic
 * Coca-Cola
 * Virtua Racing
 * Nintendo Switch
-* Nintendo DS
-* Morning Musume
+* Windows 11
+* ANGERME
