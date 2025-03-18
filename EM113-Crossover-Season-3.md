@@ -7,7 +7,8 @@
 * Nintendo GameCube
 * Laporan 8
 * Nintendo Wii
-* OMAKE CHANNEL
+* PlayStation 2
+* Nintendo 3DS
 ## \#003
 * Vit
 * ElasticRights
