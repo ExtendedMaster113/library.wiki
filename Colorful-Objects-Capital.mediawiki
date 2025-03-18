@@ -21,7 +21,7 @@
 * '''B5-B1''' - Express Zone
 * '''C''' - Concourse
 * '''T (LL)''' - Tunnel to Towers
-* '''S (L)''' - Street Level
+* '''ST (L)''' - Street Level
 === Yuzuha Building ===
 * '''T (LL)''' - Tunnel to Towers
 * '''18 (17)''' - Girls² Control Center; Service Connector to Tower 1
