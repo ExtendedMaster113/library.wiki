@@ -6,6 +6,7 @@
 * OMAKE CHANNEL
 * Nintendo GameCube
 * Laporan 8
+* Windows 11 (Shutdown)
 ## \#003
 * Vit
 * ElasticRights
