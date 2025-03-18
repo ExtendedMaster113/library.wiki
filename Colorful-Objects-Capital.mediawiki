@@ -8,9 +8,13 @@
 * '''100''' - Observation Deck
 * '''R''' - Roof
 == Floors (V2) ==
+* '''S''' - Service Basement
+* '''P6-P1''' - Parking
+* '''LL''' - Lower Lobby
 * '''C''' - Concourse, Main Street Level
 * '''L''' - Main Lobby, Upper Street Level
-* '''2-24''' - Lower Offices
+* '''M''' - Mezzanine
+* '''3-24''' - Lower Offices
 * '''25''' - Mechanical
 * '''26-54''' - Upper Offices
 * '''55-56''' - Mechanical
