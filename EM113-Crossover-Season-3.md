@@ -4,11 +4,10 @@
 * Girls²
 * Love Live!
 * Kagome Japan
-* Nintendo GameCube
 * Laporan 8
 * Nintendo Wii
-* PlayStation 2
-* Nintendo 3DS
+* TV3 Malaysia
+* Xbox Classic
 ## \#003
 * Vit
 * ElasticRights
