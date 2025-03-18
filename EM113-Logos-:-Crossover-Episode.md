@@ -3,9 +3,7 @@
 * Kagome Japan
 * Nusantara TV
 * Xbox 360
-* Netflix
-* TPI (2002-2006)
-* Windows 8
+* CNN Indonesia
 * Windows 10
 * AMD Turion 64-Bit
 * Garuda TV (2025-)
