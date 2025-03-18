@@ -8,15 +8,13 @@
 * Laporan 8
 * Nintendo Wii
 * Nusantara TV
+* Nintendo GameCube
 ## \#003
 * Vit
-* ElasticRights
-* Google Stadia
 * SinemArt
+* Sega Dreamcast
 * Xbox Classic
 * Windows 7
 * PlayStation 1
 * Nintendo 64
 * Garuda TV
-* Xbox 360
-* Netflix
