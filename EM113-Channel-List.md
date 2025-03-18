@@ -35,7 +35,6 @@
 * 38: Magna Channel\*
 * 39: BN Channel\*
 * 45: Jawa Pos TV
-* 100: TV13 (formerly Youkimachi TV)
 * 101: TVMu
 * 104 (or 105): Smile TV
 * 115: Jak TV
