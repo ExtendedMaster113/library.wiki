@@ -1,12 +1,12 @@
 == Floors (V2) ==
 === Yuzuha Building ===
-* '''GF''' - Ground Floor
-* '''P1''' - Mentimun Floor
-* '''P2''' - First Floor
-* '''P3''' - Second Floor
-* '''P4''' - Third Floor
-* '''4M''' - Fourth Floor
-* '''RF''' - Rooftop Floor
+* '''14''' - Thirteen Floor
+* '''15''' - Fourteen Floor
+* '''16''' - Fifteen Floor
+* '''17''' - Sixteen Floor
+* '''18''' - Seventeen Floor
+* '''18A''' - Eighteen Floor
+* '''FB''' - Footbridge
 === Main Tower ===
 * '''S''' - Service Basement
 * '''P6-P1''' - Parking
