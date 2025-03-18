@@ -30,11 +30,4 @@
 * 39: BN Channel\*
 * 45: Jawa Pos TV
 ## Youkimachi
-* 1: TVRY National
-* 2: TVRY Regional Stations
-* 3: TVRY International
-* 4: TVRY Sports
-* 5: TVRY Education
-* 7: TVRY Documentary
-* 22: Youkimachi TV
-* 25: Private Use
+* 2: Private Use
