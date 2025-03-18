@@ -1,18 +1,12 @@
 == Acara saat ini ==
-* Relay TVc Nasional (Advertising)
-* Relay TVc Japan (Advertising)
-* Berita 13
-** Berita 13 Pagi (Setiap Hari pukul 05.00-07.00 WIB)
-** Berita 13 Petang (Setiap Hari pukul 22.00-23.00 WIB)
-** Breaking News
-* Corporate Action (Setiap Hari pukul 08.30-09.00 WIB)
-* Reportase Weekend (Setiap Sabtu-Minggu pukul 17.30-18.00 WIB)
+* Berita 13 Pagi (Setiap Hari pukul 06.00-07.00 WIB)
+* Reportase Weekend (Setiap Sabtu-Minggu pukul 08.30-09.00 WIB)
 * UF Goods Land (Advertising)
 * Channel Japan (Setiap Hari pukul 07.00-08.00 WIB)
 * Hello! Project World (Setiap Hari pukul 08.00-08.30 WIB)
-* OMAKE CHANNEL (Setiap Senin-Jumat pukul 17.30-18.00 WIB)
-* Program relai Garuda TV (Setiap Hari pukul 09.00-22.00 WIB)
-* Osu! (Setiap Hari pukul 23.00 WIB sebelum Berita 13 Pagi)
+* OMAKE CHANNEL (Setiap Senin-Jumat pukul 08.30-09.00 WIB)
+* Program relay Garuda TV (Setiap Hari pukul 09.00-06.00 WIB)
 == Acara yang pernah ditayangkan ==
 * Berita 13 Siang (dileburkan ke dalam program Laporan 8 Siang)
 * Berita 13 Petang (dileburkan ke dalam program Laporan 8 Petang)
+* Berita 13 Malam (dileburkan ke dalam program Laporan 8 Malam)
