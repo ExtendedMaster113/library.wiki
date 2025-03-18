@@ -1,4 +1,4 @@
-== Floors (V1) ===
+== Floors (V1) ==
 * '''1''' - Main Lobby
 * '''2-19''' - Kyassaba Offices
 * '''20-39''' - Kasa Offices
@@ -7,7 +7,7 @@
 * '''80-99''' - Nuno Offices
 * '''100''' - Observation Deck
 * '''R''' - Roof
-== Floors (V2) ===
+== Floors (V2) ==
 * '''C''' - Concourse, Main Street Level
 * '''L''' - Main Lobby, Upper Street Level
 * '''2-24''' - Lower Offices
