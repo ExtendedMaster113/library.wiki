@@ -1,17 +1,16 @@
 ## \#017
-* Garuda TV
-* Nusantara TV
-* YTV
 * Kagome Japan
 * Decode Entertainment
 * Coca-Cola
 * Boomerang
 * BeritaSatu
+* Garuda TV
+* YTV
+* Nintendo Switch
+* ME:I
 * Xbox Series X
 * IS:SUE
 * PlayStation 2
 * LG Korea
 * Morning Musume
 * Virtua Racing
-* Nintendo Switch
-* Windows 11
