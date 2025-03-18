@@ -1,8 +1,8 @@
-## Pidi Project/Garuda TV Logo but it's a Crossover Episode
+## \#017
+* Garuda TV
 * Aoka
 * Morning Musume
-* TRG Lifts
-* Xbox Classic
-* SinemArt
-* Nintendo Switch
-* KONE
+* Nintendo GameCube
+* Vit
+* BN Channel
+* & Back To Garuda TV
