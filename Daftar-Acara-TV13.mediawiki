@@ -2,7 +2,7 @@
 * Relay TVc Nasional (Advertising)
 * Relay TVc Japan (Advertising)
 * Berita 13
-** Berita 13 Pagi (Setiap Hari pukul 06.00-07.00 WIB) '''(dihentikan sementara selama bulan Ramadan)'''
+** Berita 13 Pagi (Setiap Hari pukul 06.00-07.00 WIB)
 ** Berita 13 Siang (Setiap Hari pukul 11.00-12.00 WIB)
 ** Berita 13 Petang (Setiap Hari pukul 19.00-20.00 WIB)
 ** Berita 13 Malam (Setiap Hari pukul 01.00-02.00 WIB) '''(dihentikan sementara selama bulan Ramadan)'''
@@ -19,7 +19,6 @@
 ** Islamic Zone Pagi (Setiap Setiap Hari pukul 04.30-05.00 WIB)
 ** Islamic Zone Petang (Setiap Setiap Hari pukul 18.00-18.30 WIB)
 * Kriminal +62
-** Kriminal +62 Pagi (Setiap Hari pukul 06.00-07.00 WIB, hanya tayang saat bulan Ramadan)
 ** Kriminal +62 Siang (Setiap Hari 10.30-11.00 WIB)
 ** Kriminal +62 Petang (Setiap Hari 18.30-19.00 WIB)
 * Selebriti 13 (Setiap Hari pukul 09.30-10.00 WIB)
