@@ -1,27 +1,16 @@
 ## \#017
 * Teh Botol
 * Kagome Japan
-* Xbox 360
-* CNN Indonesia
-* AMD Turion 64-Bit
-* Garuda TV (2025-)
-* Coca-Cola
-* Boomerang
-* Garuda TV (2023-2025)
-* YTV
-* Slai O'lai
 * Morning Musume
+* Garuda TV
+* Nintendo Wii
+* Xbox Classic
+* PlayStation 2
+* Samsung
+* Sony
+* Sony Channel
+* PlayStation 1
+* Nintendo GameCube
 * Nintendo Switch
 * Vit
-* Laporan 8
-* Girls²
-* Samsung
-* Xbox One X
-* TPI (2006-2010)
-* TVN Siedem
-* Sega Dreamcast
-* LG Korea
-* EA Games
-* Xbox Classic
-* PlayStation Portable
-* Fakta +62 (FINALE)
+* Laporan 8 (FINALE)
