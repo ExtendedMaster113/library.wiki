@@ -3,6 +3,7 @@
 * 2: TVRI Regional Stations
 * 3: TVRI World
 * 4: TVRI Sport
+* 8: Sin Po TV
 * 11: Kompas TV
 * 13: TV13
 * 16: MDTV
