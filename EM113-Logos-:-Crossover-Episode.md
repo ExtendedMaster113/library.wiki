@@ -1,8 +1,8 @@
 ## \#017
 * Kagome Japan
-* LG
+* Windows 8
 * Windows 10
-* Sega Saturn
+* AMD Turion 64-Bit
 * Garuda TV (2025-)
 * Coca-Cola
 * Boomerang
