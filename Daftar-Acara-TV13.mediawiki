@@ -3,7 +3,7 @@
 ** Berita 13 Pagi (Setiap Hari pukul 08.00-09.30 WIB)
 ** Berita 13 Petang (Setiap Hari pukul 19.00-20.00 WIB)
 ** Berita 13 Malam (Setiap Hari pukul 22.00-23.00 WIB)
-** Berita 13 Daerah (Setiap Hari pukul 04.00-05.00 WIB)
+** Berita 13 Sahur (Setiap Hari pukul 02.00-03.00 WIB, hanya tayang saat bulan Ramadan)
 ** Breaking News
 * Jelajah Masjid Nusantara (bersama Inspira TV, Garuda TV, dan Jawa Pos TV)
 * Kriminal +62 (Setiap Hari 18.30-19.00 WIB)
