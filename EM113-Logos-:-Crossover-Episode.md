@@ -1,8 +1,7 @@
 ## \#002
 * Slai O'lai
 * Google Stadia
-* Sega Dreamcast
-* Garuda TV
+* Morning Musume
 * Nintendo Wii
 * Xbox Classic
 * PlayStation 2
@@ -15,12 +14,6 @@
 * Vit
 * Laporan 8
 * Decode Entertainment
-* TBS Japan
-* Porn Hub Community
-* Nintendo Wii U
-* Morning Musume
-* Angry Birds
-* & Back To Slai O'lai
 ## \#003
 * Vit
 * ElasticRights
@@ -32,15 +25,5 @@
 * PlayStation 1
 * Nintendo 64
 * Garuda TV
-* Kirin Japan
-* Nintendo Wii
-* Intel
-* Intel Pentium 4
-* AMD
-* Sega Dreamcast
-* LG Korea
-* Sony Channel
-* EA Games
 * Xbox 360
 * Netflix
-* & Back To Vit
