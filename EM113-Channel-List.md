@@ -48,3 +48,7 @@
 ![youkimachi-virtual-television-channels-52bdfd](https://github.com/user-attachments/assets/465c7270-a763-42e1-a7e3-faf8a68336a6)
 
 * 2: Private Use
+* 100: Youkimachi Channel
+* 101: LIVR
+* 102: Lilea TV
+* 103: Garuda TV Youkimachi
