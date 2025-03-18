@@ -8,6 +8,10 @@
 * YTV
 * Nintendo Switch
 * ME:I
+* Sony Channel
+* Netflix
+* QWER
+* Slai O'lai
 * Xbox Series X
 * IS:SUE
 * PlayStation 2
