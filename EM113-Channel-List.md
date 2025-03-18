@@ -5,7 +5,6 @@
 * 4: TVRI Sport
 * 8: Sin Po TV
 * 11: Kompas TV
-* 13: TV13
 * 16: MDTV
 * 17: Garuda TV
 * 18: CNBC Indonesia
@@ -31,7 +30,7 @@
 * 38: Magna Channel\*
 * 39: BN Channel\*
 * 45: Jawa Pos TV
-* 100: Duta TV
+* 100: TV13 (formerly Youkimachi TV)
 * 101: TVMu
 * 128: BTV
 * 130: Republika TV
