@@ -22,8 +22,9 @@
 * Girls²
 * Nintendo GameCube
 * KONE
+* Nelvana
 * PlayStation 2
-* Virtua Racing
+* Samsung
 * Xbox One X
 * TPI (2006-2010)
 * TVN Siedem
