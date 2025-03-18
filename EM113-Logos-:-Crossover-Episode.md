@@ -1,12 +1,14 @@
 ## \#017
 * Garuda TV
-* Morning Musume
+* Nusantara TV
 * Slai O'lai
 * Boomerang
 * Vit
 * Sega Saturn
 * BEYOOOOONDS
 * Coca-Cola
+* LG Korea
+* Morning Musume
 * Virtua Racing
 * Nintendo Switch
 * Windows 11
