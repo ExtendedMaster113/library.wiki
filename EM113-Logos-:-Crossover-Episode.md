@@ -20,10 +20,6 @@
 * Laporan 8
 * Hulu Originals
 * Girls²
-* Nintendo GameCube
-* KONE
-* Nelvana
-* PlayStation 2
 * Samsung
 * Xbox One X
 * TPI (2006-2010)
@@ -32,4 +28,10 @@
 * MD Entertainment
 * Xbox Series X
 * IS:SUE
-* Windows 11 (FINALE)
+* Windows 11
+* ME:I
+* LG Korea
+* EA Games
+* Xbox Classic
+* PlayStation Portable
+* Fakta +62 (FINALE)
