@@ -1,9 +1,9 @@
 == Acara saat ini ==
 * Berita 13
+** Berita 13 Pagi '''(dihentikan sementara selama bulan Ramadan)'''
 ** Berita 13 Bisnis (Setiap Senin-Jumat pukul 10.00-10.30 WIB)
 ** Berita 13 Siang (Setiap Hari pukul 12.00-13.00 WIB)
 ** Berita 13 Petang (Setiap Hari pukul 19.00-20.00 WIB)
-** Berita 13 Malam '''(dihentikan sementara selama bulan Ramadan)'''
 ** Breaking News
 * Reportase Weekend (Setiap Sabtu-Minggu pukul 15.00-15.30 WIB dan pukul 18.00-18.30 WIB)
 * Enah Bikin Enak (Setiap Hari pukul 11.15-12.00 WIB)
@@ -27,5 +27,5 @@
 * Spontan (tayangan ulang) (mutasi dari SCTV, Trans TV, antv, MNC Comedy, dan Garuda TV)
 * Hello! Project World (Setiap Hari pukul 08.00-08.30 WIB)
 == Acara yang pernah ditayangkan ==
-* Berita 13 Pagi
+* Berita 13 Malam
 * Adit Sopo Jarwo (dipindahkan ke MDTV)
