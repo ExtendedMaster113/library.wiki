@@ -1,6 +1,7 @@
 ## \#017
 * Teh Botol
 * Kagome Japan
+* Nusantara TV
 * Xbox 360
 * Netflix
 * TPI (2002-2006)
@@ -17,6 +18,10 @@
 * Nintendo Switch
 * Vit
 * Laporan 8
+* Hulu Originals
+* Girls²
+* Nintendo GameCube
+* KONE
 * PlayStation 2
 * Virtua Racing
 * Xbox One X
