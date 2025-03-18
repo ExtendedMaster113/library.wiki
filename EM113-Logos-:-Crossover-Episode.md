@@ -1,7 +1,8 @@
-## Part 3
-* Vit
+## Pidi Project/Garuda TV Logo but it's a Crossover Episode
 * Aoka
-* ???
-* Garuda TV
-* Samsung
 * Morning Musume
+* TRG Lifts
+* Xbox Classic
+* SinemArt
+* Nintendo Switch
+* KONE
