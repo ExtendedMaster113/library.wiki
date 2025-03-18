@@ -1,7 +1,6 @@
 ## \#002
 * Slai O'lai
-* TRG Lifts
-* Rocket Chicken
+* MNCTV
 * PlayStation 2
 * Girls²
 * Love Live!
