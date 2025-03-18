@@ -1,22 +1,19 @@
 == Floors (V2) ==
 === Yuzuha Building ===
-* '''14''' - Thirteen Floor
-* '''15''' - Fourteen Floor
-* '''16''' - Fifteen Floor
-* '''17''' - Sixteen Floor
-* '''18''' - Seventeen Floor
-* '''18A''' - Eighteen Floor
-* '''FB''' - Footbridge
+* '''LL (B1)''' - Tunnel to Main Tower
+* '''18 (17)''' - Girls² Control
+* '''18A (18)''' - Lucky² Control
 === Main Tower ===
 * '''S''' - Service Basement
 * '''P6-P1''' - Parking
-* '''LL''' - Lower Lobby
-* '''C''' - Concourse, Main Street Level
-* '''L''' - Main Lobby, Upper Street Level
-* '''M''' - Mezzanine
-* '''3-24''' - Lower Offices
-* '''25''' - Mechanical
-* '''26-55''' - Upper Offices
+* '''C''' - Concourse
+* '''LL''' - Lower Lobby, Tunnel to Yuzuha Building
+* '''L''' - Main Lobby, Street Level
+* '''1-16''' - Offices
+* '''17-18''' - Mechanical
+* '''19-29''' - Offices
+* '''30''' - Mechanical
+* '''31-55''' - Offices
 * '''56''' - Mechanical
 * '''OD''' - Observation Deck
 * '''R''' - Pyramid Roof
