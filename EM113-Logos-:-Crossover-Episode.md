@@ -20,11 +20,6 @@
 * TPI (2006-2010)
 * TVN Siedem
 * Sega Dreamcast
-* MD Entertainment
-* Xbox Series X
-* IS:SUE
-* Windows 11
-* ME:I
 * LG Korea
 * EA Games
 * Xbox Classic
