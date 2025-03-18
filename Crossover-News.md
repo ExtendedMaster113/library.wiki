@@ -1,4 +1,3 @@
 ## Indonesian News
-* Laporan 8 (Garuda TV)
 * Laporan 13 (Youkimachi TV now TV13)
-* Liputan 6 (SCTV & Moji)
+* Laporan 8 (Garuda TV)
