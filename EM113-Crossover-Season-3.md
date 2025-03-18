@@ -1,18 +1,6 @@
 ## \#002
 * Slai O'lai
-* Girls²
-* Love Live!
-* MNCTV
-* PlayStation 2
-* Windows XP
-* Kagome Japan
+* Girls² (2019-2020)
+* MNCTV (Endcap 2015)
+* Nintendo Switch
 * Laporan 8
-* Nintendo Wii
-* Garuda TV
-## \#003
-* Vit
-* SinemArt
-* Sega Dreamcast
-* Xbox Classic
-* Windows 7
-* Nusantara TV
