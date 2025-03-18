@@ -4,7 +4,8 @@
 * '''P1''' - Mentimun Floor
 * '''P2''' - First Floor
 * '''P3''' - Second Floor
-* '''R''' - Roof
+* '''P4''' - Third Floor
+* '''RF''' - Rooftop Floor
 === Main Tower ===
 * '''S''' - Service Basement
 * '''P6-P1''' - Parking
