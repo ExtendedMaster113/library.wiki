@@ -10,7 +10,7 @@
 * fripSide - Grand Blue
 * fripSide - ひだまりバスケット
 * IKU - Kanashii Seiza
-* Lensko - Let‘s Go
+* Lensko - Let\'s Go\!
 * Tobu - Roots
 * Tobu - Mesmerize FULL
 * TheFatRat - Rise Up 
