@@ -3,10 +3,11 @@
 * TRG Lifts
 * Girls²
 * Love Live!
-* OMAKE CHANNEL
+* Kagome Japan
 * Nintendo GameCube
 * Laporan 8
-* Windows 11 (Shutdown)
+* Nintendo Wii
+* OMAKE CHANNEL
 ## \#003
 * Vit
 * ElasticRights
