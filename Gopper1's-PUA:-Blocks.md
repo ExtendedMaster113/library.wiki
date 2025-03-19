@@ -63,6 +63,7 @@
 * Zese (EDE0-EDEF)
 * Grawlixes (EDF0-EDFF)
 * Kamakawi (F000-F1FF)
+* Knock Code (F4B0-F4BF)
 * Ath (F4C0-F4EF)
 * Kreative Software Private Use-F6 (F600-F61F)
 * Tamanegi (F620-F64F)
@@ -96,3 +97,7 @@
 * Kreative Software Private Use-FF0 (FF000-FF02F)
 * Domino Tiles Extended (FF030-FF09F)
 * Kreative Software Private Use-FF1 (FF100-FF1FF)
+# Plane 10
+* ??? (100000-10011F)
+* Singkong (100120-10015F)
+* Latin Extended Plane-10 (100160-10017F)
