@@ -78,14 +78,15 @@
 * Latin Extended Plane-F (F16E0-F16FF)
 * Semtog (F1700-F18FF)
 * Sitelen Pona (F1900-F19FF)
-* Sitelen Pona Extended-A (F1A00-F1AFF)
+* Aneruwik (F1A00-F1A6F)
+* _Sitelen Pona Extended-A (F1A70-F1AFF)_
 * Shidinn (F1B00-F1C3F)
 * Titi Pula (F1C40-F1C7F)
 * Sitelen Pona Radicals (F1C80-F1C9F)
 * Tengwar-Ex (F1CA0-F1CFF)
 * Rumilian Sarati (F1D00-F1DFF)
 * Valmaric and Pre-Feanorian (F1E00-F1E9F)
-* Sitelen Pona Extended-B (F1F00-F1FFF)
+* _Sitelen Pona Extended-B (F1F00-F1FFF)_
 * Sadalian (F2000-F267F)
 * Quikscript (F2680-F26AF)
 * Hacm (F2700-F27FF)
