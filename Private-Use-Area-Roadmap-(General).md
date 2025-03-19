@@ -64,7 +64,6 @@
 * Zese (EDE0-EDEF)
 * Grawlixes (EDF0-EDFF)
 * Kamakawi (F000-F1FF)
-* Knock Code (F4B0-F4BF)
 * Ath (F4C0-F4EF)
 * Perfumese Supplement (F4F0-F4FF)
 * Kreative Software Private Use-F6 (F600-F61F)
