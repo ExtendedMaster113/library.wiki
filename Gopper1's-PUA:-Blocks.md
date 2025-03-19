@@ -64,7 +64,10 @@
 * Grawlixes (EDF0-EDFF)
 * Kamakawi (F000-F1FF)
 * Ath (F4C0-F4EF)
+* Kreative Software Private Use-F6 (F600-F61F)
 * Tamanegi (F620-F64F)
+* Kreative Software Private Use-F7 (F700-F7FF)
+* Kreative Software Private Use-F8 (F800-F89F)
 * Aiha (F8A0-F8CF)
 * Klingon (F8D0-F8FF)
 # Plane F
@@ -90,3 +93,6 @@
 * Zbalermorna (F28A0-F28DF)
 * Visible Speech Extended (F2900-F295F)
 * New English Alphabet (F2960-F2A2F)
+* Kreative Software Private Use-FF0 (FF000-FF02F)
+* Domino Tiles Extended (FF030-FF09F)
+* Kreative Software Private Use-FF1 (FF100-FF1FF)
