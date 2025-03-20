@@ -2,14 +2,13 @@
 ## Acara terkait
 ### Berita
 * Laporan 8 (untuk Indonesia Pagi dan Indonesia Malam)
+* Jelang Siang (untuk Indonesia Siang)
 * Nusantara Petang (untuk Indonesia Petang) **\[sekarang NTV Prime\]**
-### Hello! Project
-* Hello! Project Station (untuk Indonesia Siang)
 ## Jam tayang
 ### Indonesia Pagi
 * Setiap Hari Pkl 06:00 - 07:00 WIB
 ### Indonesia Siang
-* Setiap Hari Pkl 11:30 - 12:30 WIB
+* Setiap Hari Pkl 10:30 - 11:30 WIB
 ### Indonesia Petang
 * Setiap Hari Pkl 17:30 - 18:30 WIB
 ### Indonesia Malam
