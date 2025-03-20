@@ -1,8 +1,8 @@
 ## Acara terkait
 * Seputar iNews Pagi (untuk RFS5471 Indonesia Pagi)
 * Buletin Indonesia Siang (untuk RFS5471 Indonesia Siang)
-* OMAKE CHANNEL (untuk RFS5471 Indonesia Berbuka)
 * Laporan 8 Malam (untuk RFS5471 Indonesia Malam)
+* OMAKE CHANNEL (untuk RFS5471 Indonesia Berbuka)
 ## Jam tayang
 ### RFS5471 Indonesia Pagi
 * Setiap Hari Pkl 04:30 - 05:45 WIB
