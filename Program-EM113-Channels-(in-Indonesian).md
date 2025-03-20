@@ -1,4 +1,4 @@
-# Indonesia (di EM113 Channel 1 dan EM113 Channel 2)
+# Indonesia (di EM113 Channel 1)
 ## Acara terkait
 ### Berita
 * Laporan 8 (untuk Indonesia Pagi dan Indonesia Malam)
@@ -17,3 +17,6 @@
 * Setiap hari
 ### Breaking News
 * Setiap Hari, hanya ditayangkan saat terjadi peristiwa penting
+# EM113 Channel 1
+## EM113 Lift Tour
+* Setiap hari pukul 17.00-17.30 WIB
