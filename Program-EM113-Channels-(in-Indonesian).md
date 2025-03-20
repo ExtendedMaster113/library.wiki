@@ -2,7 +2,7 @@
 ## Acara terkait
 ### Berita
 * Laporan 8 Pagi (untuk Indonesia Pagi)
-* Nusantara Petang (untuk Indonesia Petang) [sekarang NTV Prime]
+* Nusantara Petang (untuk Indonesia Petang) **\[sekarang NTV Prime\]**
 * Buletin iNews Malam (untuk Indonesia Malam)
 ### Hello! Project
 * Hello! Project Station (untuk Indonesia Siang)
