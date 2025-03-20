@@ -30,3 +30,13 @@
 * Senin-Jumat pukul 18:00 - 18:30 WIB
 ## ANGERME Indonesia
 * Setiap Hari pukul 15:30 - 16:00 WIB
+## Upcoming Channel Indonesia
+* Setiap Hari pukul 10:00 - 10:30 WIB
+## H!PS
+* Setiap Hari pukul 11:30 - 12:30 WIB
+## EM113 Celebrities
+* Setiap Hari pukul 10:30 - 11:30 WIB
+## EM113 Updates
+* Setiap Hari pukul 08:00 - 10:00 WIB
+## Sign-Off
+* Setiap Hari pukul 21:00 - 07:00 WIB
