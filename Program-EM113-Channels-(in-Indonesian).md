@@ -2,10 +2,10 @@
 ## Acara terkait
 * Laporan 8 Pagi (untuk Indonesia Pagi)
 * Buletin Indonesia Siang (untuk Indonesia Siang)
-* OMAKE CHANNEL (untuk Indonesia Berbuka)
+* Buletin iNews Malam (untuk Indonesia Malam)
 * CNN Indonesia Newsroom (untuk Indonesia Petang)
 * Asmara Gen Z (untuk Indonesia Petang selama bulan Ramadan)
-* Buletin iNews Malam (untuk Indonesia Malam)
+* OMAKE CHANNEL (untuk Indonesia Berbuka)
 ## Jam tayang
 ### Indonesia Pagi
 * Setiap Hari Pkl 06:00 - 07:00 WIB
