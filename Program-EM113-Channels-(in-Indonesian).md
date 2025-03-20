@@ -4,6 +4,8 @@
 ## Jam tayang
 ### Indonesia Pagi
 * Setiap Hari pukul 07:00 - 08:00 WIB
+### Indonesia Siang
+* Untuk saat ini masih dibungkus
 ### Indonesia Malam
 * Setiap Hari pukul 20:00 - 21:00 WIB
 ### Indonesia Terkini
