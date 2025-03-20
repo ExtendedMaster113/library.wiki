@@ -4,17 +4,17 @@
 * Laporan 8 Malam (untuk RFS5471 Indonesia Malam)
 * OMAKE CHANNEL (untuk RFS5471 Indonesia Berbuka)
 ## Jam tayang
-### RFS5471 Indonesia Pagi
+### Seputar EM113 Pagi
 * Setiap Hari Pkl 04:30 - 05:45 WIB
 * Tidak tayang (Khusus Selama Bulan Ramadhan)
-### RFS5471 Indonesia Siang
-* Setiap Hari Pkl 11:00 - 12:00 WIB
-### RFS5471 Indonesia Berbuka
+### Seputar EM113 Siang
+* Setiap Hari Pkl 11:00 - 11:30 WIB
+### Seputar EM113 Berbuka
 * Untuk saat ini masih dibungkus
 * Setiap Hari Pkl 18:00 - 18:30 WIB (Khusus Selama Bulan Ramadhan)
-### RFS5471 Indonesia Malam
+### Seputar EM113 Malam
 * Setiap Hari Pkl 22:00 - 23:00 WIB
-### RFS5471 Indonesia Terkini
+### Sekilas EM113
 * Setiap hari
 ### Breaking News
 * Setiap Hari, hanya ditayangkan saat terjadi peristiwa penting
