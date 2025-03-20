@@ -1,2 +1,2 @@
 ## Acara saat ini
-* News 13
+* Berita 13 (bersama Garuda TV di Cilacap)
