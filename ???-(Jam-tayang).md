@@ -8,6 +8,5 @@
 * Setiap hari pukul 16.00-16.30 WIB di EM113 Channel
 * Setiap hari pukul 21.30-22.00 WIB di BN Channel
 ## EM113 Momusu
-* Setiap hari pukul 05.30-06.00 WIB di EM113 Channel
-* Setiap hari pukul 06.00-06.30 WIB (Khusus Selama Bulan Ramadhan) di EM113 Channel
+* Setiap hari pukul 06.00-07.00 WIB di EM113 Channel
 * Tidak tayang di BN Channel
