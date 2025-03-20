@@ -10,6 +10,8 @@
 * Setiap hari
 ### Breaking News
 * Setiap Hari, hanya ditayangkan saat terjadi peristiwa penting
-# EM113 Channel 1
+# Other Programs (EM113 Channel 1)
 ## EM113 Lift Tour
-* Setiap Hari pukul 19.00-19.30 WIB
+* Setiap Hari pukul 19:00 - 19:30 WIB
+## EM113 Font Creator
+* Setiap Hari pukul 19:30 - 20:00 WIB
