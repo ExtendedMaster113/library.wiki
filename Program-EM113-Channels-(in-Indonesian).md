@@ -1,12 +1,14 @@
 # Acara terkait
-* Laporan 8 (untuk Indonesia Siang dan Indonesia Malam)
 * Fakta+ 62 (untuk Indonesia Pagi)
+* Laporan 8 (untuk Indonesia Malam)
+* Jelas Siang (untuk Indonesia Siang)
+* Klik Indonesia (untuk Indonesia Petang)
 # Indonesia (di EM113 Channel 1)
 ## Jam tayang
 ### Indonesia Pagi
 * Setiap Hari pukul 08:00 - 09:00 WIB
 ### Indonesia Siang
-* Setiap Hari pukul 12:00 - 13:00 WIB
+* Setiap Hari pukul 10:30 - 11:30 WIB
 ### Indonesia Petang
 * Setiap Hari pukul 18:00 - 19:00 WIB
 ### Indonesia Malam
