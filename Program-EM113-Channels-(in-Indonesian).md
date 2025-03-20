@@ -1,7 +1,7 @@
 # Berita Indonesia (di EM113 Channel 1)
 ## Jam tayang
 ### Indonesia Pagi
-* Setiap Hari pukul 06:00 - 07:00 WIB
+* Setiap Hari pukul 05:00 - 07:00 WIB
 ### Indonesia Siang
 * Setiap Hari pukul 11:30 - 13:00 WIB
 ### Indonesia Petang
@@ -30,4 +30,4 @@
 ## Sign-Off
 * Setiap Hari pukul 14:00 - 17:00 WIB
 ## Osu!
-* Setiap Hari pukul 23:00 WIB sampai setelah Indonesia Pagi
+* Setiap Hari pukul 23:00 WIB sampai sebelum Indonesia Pagi
