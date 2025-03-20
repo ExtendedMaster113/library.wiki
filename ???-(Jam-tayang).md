@@ -1,7 +1,7 @@
-## Crossover Channels
+## Crossover Channels (Nusantara TV & Garuda TV)
 ### UP-FRONT CHANNEL INDONESIA
-* Setiap hari pukul 18.00-18.30 WIB di EM113 Channel
-* Tidak tayang di Trans 7
+* Setiap hari pukul 15.30-16.00 WIB di Nusantara TV
+* Tidak tayang di Garuda TV
 ## EM113 Channel saja
 ### EM113 Lift Tour
 * Setiap hari pukul 16.00-16.30 WIB
