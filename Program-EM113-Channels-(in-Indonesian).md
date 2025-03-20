@@ -1,17 +1,16 @@
+# Acara terkait
+* Laporan 8 (untuk Indonesia Pagi dan Indonesia Siang)
+* Buletin iNews Malam (untuk Indonesia Malam)
 # Indonesia (di EM113 Channel 1)
-## Acara terkait
-* Laporan 8 (untuk Indonesia Pagi dan Indonesia Malam)
-* Jelang Siang (untuk Indonesia Siang)
-* Rest Area (untuk Indonesia Petang)
 ## Jam tayang
 ### Indonesia Pagi
 * Setiap Hari Pkl 06:00 - 07:00 WIB
 ### Indonesia Siang
-* Setiap Hari Pkl 10:30 - 11:30 WIB
+* Setiap Hari Pkl 12:00 - 13:00 WIB
 ### Indonesia Petang
-* Setiap Hari Pkl 16:00 - 17:00 WIB
+* Setiap Hari Pkl 19:00 - 20:00 WIB
 ### Indonesia Malam
-* Setiap Hari Pkl 22:00 - 23:00 WIB
+* Setiap Hari Pkl 00:30 - 01:30 WIB
 ### Indonesia Terkini
 * Setiap hari
 ### Breaking News
