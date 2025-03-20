@@ -1,18 +1,18 @@
 # Indonesia (di EM113 Channel 1 dan EM113 Channel 2)
 ## Acara terkait
+### Berita
 * Laporan 8 Pagi (untuk Indonesia Pagi)
-* Buletin Indonesia Siang (untuk Indonesia Siang)
+* Nusantara Petang (untuk Indonesia Petang) [sekarang NTV Prime]
 * Buletin iNews Malam (untuk Indonesia Malam)
-* OMAKE CHANNEL (untuk Indonesia Ekstra)
+### Hello! Project
+* Hello! Project Station (untuk Indonesia Siang)
 ## Jam tayang
 ### Indonesia Pagi
 * Setiap Hari Pkl 06:00 - 07:00 WIB
 ### Indonesia Siang
-* Setiap Hari Pkl 11:00 - 11:30 WIB
+* Setiap Hari Pkl 11:30 - 12:30 WIB
 ### Indonesia Petang
-* Setiap Hari Pkl 17:00 - 18:00 WIB
-### Indonesia Ekstra (Indonesia Berbuka selama bulan Ramadhan)
-* Setiap Hari Pkl 18:00 - 18:30 WIB (Khusus Selama Bulan Ramadhan)
+* Setiap Hari Pkl 17:30 - 18:30 WIB
 ### Indonesia Malam
 * Setiap Hari Pkl 00:30 - 01:30 WIB
 ### Indonesia Terkini
