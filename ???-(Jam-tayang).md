@@ -4,8 +4,8 @@
 * Setiap hari pukul 21.30-22.00 WIB di BN Channel
 * Tidak tayang di Garuda TV
 ## Osu!
-* Setiap hari pukul 23.00-02.00 WIB di Nusantara TV dan BN Channel
-* Tidak tayang di Garuda TV
+* Setiap hari pukul 23.00-02.00 WIB di BN Channel
+* Tidak tayang di Garuda TV dan Nusantara TV
 ## Laporan 8 Malam
 * Setiap hari pukul 22.00-23.00 WIB di Garuda TV dan BN Channel
 * Tidak tayang di Nusantara TV
