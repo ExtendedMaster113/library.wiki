@@ -5,6 +5,8 @@
 ### Indonesia Siang
 * Untuk saat ini masih dibungkus
 * Tayang pada 17 Agustus (Spesial Kemerdekaan)
+### Indonesia Petang
+* Setiap Hari pukul 17:00 - 18:00 WIB
 ### Indonesia Malam
 * Setiap Hari pukul 20:00 - 21:00 WIB
 ### Indonesia Terkini
@@ -16,9 +18,15 @@
 * Setiap Hari pukul 19:00 - 19:30 WIB
 ## EM113 Font Creator
 * Setiap Hari pukul 19:30 - 20:00 WIB
-## OMAKE CHANNEL
-* Senin-Jumat pukul 18:00 - 18:30 WIB
+## EM113 International Trip
+* Setiap Hari pukul 16:00 - 17:00 WIB
+## EM113 Drama
+* Setiap Hari pukul 14:30 - 15:30 WIB
 ## EM113 Error
 * Setiap Hari pukul 18:30 - 19:00 WIB
 ## VOA Reportase Weekend
 * Sabtu-Minggu pukul 18:00 - 18:30 WIB
+## OMAKE CHANNEL
+* Senin-Jumat pukul 18:00 - 18:30 WIB
+## ANGERME Indonesia
+* Setiap Hari pukul 15:30 - 16:00 WIB
