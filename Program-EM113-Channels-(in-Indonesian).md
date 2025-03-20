@@ -1,4 +1,4 @@
-# Indonesia
+# Indonesia (di EM113 Channel 1/2)
 ## Acara terkait
 * Seputar iNews Pagi (untuk Indonesia Pagi)
 * Buletin Indonesia Siang (untuk Indonesia Siang)
