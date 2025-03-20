@@ -1,5 +1,5 @@
 ## Crossover Channels (Nusantara TV & Garuda TV)
-### UP-FRONT CHANNEL INDONESIA
+### ANGERME TV INDONESIA
 * Setiap hari pukul 15.30-16.00 WIB di Nusantara TV
 * Tidak tayang di Garuda TV
 ## EM113 Channel saja
