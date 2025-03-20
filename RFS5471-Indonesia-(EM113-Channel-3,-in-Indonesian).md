@@ -4,10 +4,15 @@
 * OMAKE CHANNEL (untuk RFS5471 Indonesia Berbuka)
 ## Jam tayang
 ### RFS5471 Indonesia Pagi
-* Setiap hari jam 06:00 - 07:00 WIB
+* Setiap hari Pkl 06:00 - 07:00 WIB
 ### RFS5471 Indonesia Siang
-* Setiap hari jam 11:00 - 12:00 WIB
+* Setiap hari Pkl 11:00 - 12:00 WIB
 ### RFS5471 Indonesia Berbuka
-* Setiap hari jam 18:00 - 18:30 WIB
+* Untuk saat ini masih dibungkus
+* Setiap hari Pkl 18:00 - 18:30 WIB (Khusus Selama Bulan Ramadhan)
 ### RFS5471 Indonesia Malam
-* Setiap hari jam 22:00 - 23:00 WIB
+* Setiap hari Pkl 22:00 - 23:00 WIB
+### RFS5471 Indonesia Terkini
+* Setiap hari
+### Breaking News
+* Setiap Hari, hanya ditayangkan saat terjadi peristiwa penting
