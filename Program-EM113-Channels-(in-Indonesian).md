@@ -30,4 +30,4 @@
 ## Sign-Off
 * Setiap Hari pukul 14:00 - 17:00 WIB
 ## Osu!
-* Setiap Hari pukul 23:00 WIB sampai setelah [siaran simultan](https://id.m.wikipedia.org/wiki/Siaran_simultan) Indonesia Pagi berakhir, yakni pukul 07:00 WIB.
+* Setiap Hari pukul 23:00 WIB sampai setelah Indonesia Pagi
