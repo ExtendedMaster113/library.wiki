@@ -1,4 +1,4 @@
-# Indonesia (di EM113 Channel 1/2)
+# Indonesia (di EM113 Channel 1 dan EM113 Channel 2)
 ## Acara terkait
 * Seputar iNews Pagi (untuk Indonesia Pagi)
 * Buletin Indonesia Siang (untuk Indonesia Siang)
@@ -11,10 +11,10 @@
 ### Indonesia Siang
 * Setiap Hari Pkl 11:00 - 11:30 WIB
 ### Indonesia Petang
-* Setiap Hari Pkl 17:00 - 19:00 WIB
+* Setiap Hari Pkl 17:00 - 18:30 WIB
 ### Indonesia Malam
 * Setiap Hari Pkl 22:00 - 23:00 WIB
-### Sekilas EM113
+### Indonesia Terkini
 * Setiap hari
 ### Breaking News
 * Setiap Hari, hanya ditayangkan saat terjadi peristiwa penting
