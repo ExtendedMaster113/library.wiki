@@ -1,7 +1,7 @@
 # Acara terkait
 * Fakta+ 62 (untuk Indonesia Pagi)
 * Laporan 8 (untuk Indonesia Malam)
-* Jelas Siang (untuk Indonesia Siang)
+* Jelang Siang (untuk Indonesia Siang)
 * Klik Indonesia (untuk Indonesia Petang)
 # Indonesia (di EM113 Channel 1)
 ## Jam tayang
