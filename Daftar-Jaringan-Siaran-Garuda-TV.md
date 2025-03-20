@@ -1,7 +1,2 @@
-## Televisi terestrial
-### Garuda TV Banyumas
-* Jeruklegi (Main)
-* Purwokerto
-* Banyumas
-* Purbalingga
-* Cilacap
+## Televisi Terestrial
+## Televisi Satelit
