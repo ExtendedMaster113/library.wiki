@@ -10,7 +10,7 @@
 ### Indonesia Malam
 * Setiap Hari pukul 20:00 - 21:00 WIB
 ### Indonesia Terkini
-* Setiap hari
+* Setiap Hari pukul 09:00,10:00,11:00,14:00,15:00 WIB
 ### Breaking News
 * Setiap Hari, hanya ditayangkan saat terjadi peristiwa penting
 # Other Programs (EM113 Channel 1)
