@@ -1,10 +1,9 @@
 # Acara terkait
-* Nusantara Kini Pagi (untuk Indonesia Pagi)
-* Laporan 8 Malam (untuk Indonesia Malam)
+* Laporan 8 (untuk Indonesia Pagi dan Indonesia Malam)
 # Indonesia (di EM113 Channel 1)
 ## Jam tayang
 ### Indonesia Pagi
-* Setiap Hari pukul 07:00 - 08:00 WIB
+* Setiap Hari pukul 06:00 - 07:00 WIB
 ### Indonesia Siang
 * Untuk saat ini masih dibungkus
 * Tayang pada 17 Agustus (Spesial Kemerdekaan)
