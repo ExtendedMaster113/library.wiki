@@ -1,5 +1,8 @@
 ## Songs
-### Roblox Songs (Extended)
+### Zone 1
+* Tobu - Candyland (Kajacks Remix)
+* Syn Cole - Feel Good
+### fripSide Zone
 * fripSide - Trust in You
 * fripSide - Distant Moon
 * fripSide - True Eternity -Album Version-
@@ -10,6 +13,7 @@
 * fripSide - Grand Blue
 * fripSide - ひだまりバスケット
 * IKU - Kanashii Seiza
+### Zone 2
 * Lensko - Let\'s Go\!
 * Tobu - Roots
 * Tobu - Mesmerize FULL
@@ -31,6 +35,7 @@
 * Tobu - Candyland
 * ANGERME - Hakkiri Shiyou Ze
 * Morning Musume - Nanchatte Renai
+### Zone 3
 * TULE - Fearless pt. II
 * キャッサバ（茶色、ピンク、白）
 * QWER - Discord
@@ -48,6 +53,7 @@
 * Lensko - Circles
 * ONEEVA - Platform 9
 * cubesato - April Showers
+### Zone 4
 * Vexento - Tevo
 * Tobu - Candyland (DR.L & JWoof Remix)
 * Morning Musume '24 - Yūkan'na Dance
