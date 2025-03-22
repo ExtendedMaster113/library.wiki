@@ -48,3 +48,6 @@
 * Lensko - Circles
 * ONEEVA - Platform 9
 * cubesato - April Showers
+* Vexento - Tevo
+* Morning Musume '24 - Yūkan'na Dance
+* MDK - Button Masher
