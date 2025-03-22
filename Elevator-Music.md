@@ -49,5 +49,6 @@
 * ONEEVA - Platform 9
 * cubesato - April Showers
 * Vexento - Tevo
+* Tobu - Candyland (DR.L & JWoof Remix)
 * Morning Musume '24 - Yūkan'na Dance
 * MDK - Button Masher
