@@ -45,6 +45,9 @@
 * 5: Fuji TV
 * 6: TV Asahi
 * 7: TV Tokyo
+* 16: TVRI World
+* 17: TVRI Sport
+* 20: Trans TV Youkimachi
 * 21: Trans 7 Youkimachi
 * 22: Metro TV Youkimachi
 * 23: SCTV Youkimachi
@@ -60,9 +63,7 @@
 * 37: VTV Youkimachi
 * 38: Garuda TV Youkimachi (melalui Magna Channel)
 * 39: MDTV Youkimachi (melalui BN Channel)
-* 48: TV48 Youkimachi
-* 100: TVRI World
-* 101: TVRI Sport
-* 102: Youkimachi Channel
-* 103: LIVR
-* 104: Lilea TV
+* 100: TV48 Youkimachi
+* 101: Youkimachi Channel
+* 102: LIVR
+* 103: Lilea TV
