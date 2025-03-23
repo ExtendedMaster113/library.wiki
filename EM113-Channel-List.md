@@ -36,13 +36,15 @@
 
 * 1: TVRI Nasional
 * 2: TVRI Youkimachi
-* 3: NHK General
-* 4: NHK Educational
-* 5: Nippon TV
-* 6: TBS
-* 7: Fuji TV
-* 8: TV Asahi
-* 9: TV Tokyo
+* 3: NHK General Youkimachi
+* 4: NHK Educational Youkimachi
+* 5: Nippon TV Youkimachi
+* 6: TBS Youkimachi
+* 7: Fuji TV Youkimachi
+* 8: TV Asahi Youkimachi
+* 9: TV Tokyo Youkimachi
+* 10: Tokyo MX Youkimachi
+* 11: Kompas TV Youkimachi
 * 16: TVRI World
 * 17: TVRI Sport
 * 20: Trans TV Youkimachi
