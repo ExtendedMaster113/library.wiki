@@ -15,13 +15,13 @@
 1. Private Use
 1. Private Use
 1. Private Use
-1. Kompas TV
+1. Kompas TV (or Private Use)
 1. Private Use
 1. Private Use
 1. Private Use
 1. Private Use
-1. MDTV
-1. Garuda TV
+1. MDTV (or Private Use)
+1. Garuda TV (or Private Use)
 1. CNBC Indonesia
 1. CNN Indonesia
 1. Trans TV
