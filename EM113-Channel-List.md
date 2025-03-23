@@ -38,8 +38,16 @@
 ![1ff93435-c85a-46ee-8a0f-438ca8debb8f](https://github.com/user-attachments/assets/54c35dbc-0a71-4cd7-b227-402b360da02b)
 ![youkimachi-virtual-television-channels-52bdfd](https://github.com/user-attachments/assets/465c7270-a763-42e1-a7e3-faf8a68336a6)
 
-* 2: Private Use
+* 1: TVRI Nasional
+* 2: TVRI Yamaguchi
+* 3: Nippon TV
+* 4: TBS
+* 5: Fuji TV
+* 6: TV Asahi
+* 7: TV Tokyo
 * 48: TV48 Youkimachi
-* 100: Youkimachi Channel
-* 101: LIVR
-* 102: Lilea TV
+* 100: TVRI World
+* 101: TVRI Sport
+* 102: Youkimachi Channel
+* 103: LIVR
+* 104: Lilea TV
