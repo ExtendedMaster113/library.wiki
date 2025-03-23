@@ -8,7 +8,7 @@
 ## EM113 Lift Tour
 * Setiap Hari pukul 19:00 - 22:00 WIB
 ## EM113 Animation Channel
-### Aikatsu
+### Aikatsu!
 * Setiap Hari pukul 05:30 - 06:00 WIB
 ### Love Live!
 * Setiap Hari pukul 06:00 - 07:00 WIB di pagi hari
@@ -28,4 +28,4 @@
 ## Sign-Off
 * Setiap Hari pukul 10:00 - 14:00 WIB
 * Setiap Hari pukul 18:00 - 19:00 WIB
-* Setiap Hari pukul 23:00 WIB sampai sebelum EM113 News Morning
+* Setiap Hari pukul 23:00 WIB sampai sebelum Aikatsu!
