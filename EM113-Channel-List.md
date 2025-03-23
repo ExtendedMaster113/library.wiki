@@ -5,9 +5,9 @@
 * 4: TVRI Sport
 * 5: DAAI TV
 * 6: Sin Po TV
-* 7: Inspira TV
+* 7: TVMu
 * 10: Elshinta TV
-* 11: Kompas TV
+* 11: Inspira TV
 * 13: Badar TV
 * 15: JTV
 * 16: MDTV
@@ -35,13 +35,11 @@
 * 38: Magna Channel\*
 * 39: BN Channel\*
 * 45: Jawa Pos TV
-* 100: Duta TV
-* 101: TVMu
-* 102: MQTV
-* 103: AKTV
+* 101: 전국 엘베자랑
 * 104 (or 105): Smile TV
 * 106: Nusantara TV (Again)
 * 115: Jak TV
+* 125: Kompas TV
 * 127: KTV
 * 128: BTV
 * 130: Republika TV
