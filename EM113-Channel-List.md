@@ -30,9 +30,9 @@
 * 39: BN Channel\*
 * 45: Jawa Pos TV
 ## Youkimachi
-![c34a4901-6d96-4486-ab76-d4e6bfeebaa5](https://github.com/user-attachments/assets/c5c2f1e6-0288-4e4f-8d00-00b2dedd0652)
-![1ff93435-c85a-46ee-8a0f-438ca8debb8f](https://github.com/user-attachments/assets/54c35dbc-0a71-4cd7-b227-402b360da02b)
-![youkimachi-virtual-television-channels-52bdfd](https://github.com/user-attachments/assets/465c7270-a763-42e1-a7e3-faf8a68336a6)
+<!--![c34a4901-6d96-4486-ab76-d4e6bfeebaa5](https://github.com/user-attachments/assets/c5c2f1e6-0288-4e4f-8d00-00b2dedd0652)-->
+<!--![1ff93435-c85a-46ee-8a0f-438ca8debb8f](https://github.com/user-attachments/assets/54c35dbc-0a71-4cd7-b227-402b360da02b)-->
+<!--![youkimachi-virtual-television-channels-52bdfd](https://github.com/user-attachments/assets/465c7270-a763-42e1-a7e3-faf8a68336a6)-->
 
 * 1: TVRI Nasional
 * 2: TVRI Youkimachi
@@ -64,6 +64,11 @@
 * 38: Garuda TV Youkimachi (melalui Magna Channel)
 * 39: MDTV Youkimachi (melalui BN Channel)
 * 100: TV48 Youkimachi
-* 101: Youkimachi Channel
-* 102: LIVR
-* 103: Lilea TV
+* 200: Youkimachi Broadcasting Network
+* 201: Youkimachi Kids Channel
+* 202: Youkimachi News Channel
+* 203: Youkimachi Sports Network
+* 204: Youkimachi Entertainment Channel
+* 205: Youkimachi Culture Channel
+* 206: Youkimachi Reality Channel
+* 207: Youkimachi Documentaries Channel
