@@ -32,10 +32,7 @@
 * 101: 전국 엘베자랑 (or TVMu)
 * 104 (or 105): Smile TV
 * 106: Nusantara TV (Again)
-* 115: Jak TV
 * 116: Sin Po TV
-* 125: Kompas TV
-* 127: KTV
 * 128: BTV
 * 130: Republika TV
 ## Youkimachi
