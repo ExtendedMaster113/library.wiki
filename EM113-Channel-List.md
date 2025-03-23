@@ -35,8 +35,12 @@
 * 38: Magna Channel\*
 * 39: BN Channel\*
 * 45: Jawa Pos TV
+* 100: Duta TV
 * 101: TVMu
+* 102: MQTV
+* 103: AKTV
 * 104 (or 105): Smile TV
+* 106: Nusantara TV (Again)
 * 115: Jak TV
 * 127: KTV
 * 128: BTV
