@@ -1,15 +1,20 @@
 ## Cable TV Channels
 1. NHK General
 1. NHK Educational
+1. Magna Channel
+1. BN Channel
 1. Nippon TV
 1. TBS
 1. Fuji TV
 1. TV Asahi
+1. WOWOW
+1. BS Fuji
 1. TV Tokyo
 1. Tokyo MX
 1. BS Japan
 1. Animax
 1. Toei Animation Channel
+1. Metro TV
 ## Virtual Channels (in Indonesia)
 * 1: TVRI Nasional
 * 2: TVRI Regional Stations
