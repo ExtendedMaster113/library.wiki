@@ -1,15 +1,9 @@
-## Indonesia
+## Indonesia (Extended)
 * 1: TVRI Nasional
 * 2: TVRI Regional Stations
 * 3: TVRI World
 * 4: TVRI Sport
-* 5: DAAI TV
-* 6: Sin Po TV
-* 7: TVMu
-* 10: Elshinta TV
-* 11: Inspira TV
-* 13: Badar TV
-* 15: JTV
+* 11: Kompas  TV
 * 16: MDTV
 * 17: Garuda TV
 * 18: CNBC Indonesia
@@ -35,10 +29,11 @@
 * 38: Magna Channel\*
 * 39: BN Channel\*
 * 45: Jawa Pos TV
-* 101: 전국 엘베자랑
+* 101: 전국 엘베자랑 (or TVMu)
 * 104 (or 105): Smile TV
 * 106: Nusantara TV (Again)
 * 115: Jak TV
+* 116: Sin Po TV
 * 125: Kompas TV
 * 127: KTV
 * 128: BTV
