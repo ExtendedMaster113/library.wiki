@@ -1,20 +1,16 @@
-## Youkimachi (Virtual)
-<!--![c34a4901-6d96-4486-ab76-d4e6bfeebaa5](https://github.com/user-attachments/assets/c5c2f1e6-0288-4e4f-8d00-00b2dedd0652)-->
-<!--![1ff93435-c85a-46ee-8a0f-438ca8debb8f](https://github.com/user-attachments/assets/54c35dbc-0a71-4cd7-b227-402b360da02b)-->
-<!--![youkimachi-virtual-television-channels-52bdfd](https://github.com/user-attachments/assets/465c7270-a763-42e1-a7e3-faf8a68336a6)-->
-
-* 3: NHK General
-* 4: NHK Educational
-* 5: Nippon TV
-* 6: TBS
-* 7: Fuji TV
-* 8: TV Asahi
-* 9: TV Tokyo
-* 10: Tokyo MX
-* 11: BS Japan
-* 100: Animax
-* 101: Toei Animation Channel
-## Indonesia (Virtual)
+## Cable TV Channels
+1. NHK General
+1. NHK Educational
+1. Nippon TV
+1. TBS
+1. Fuji TV
+1. TV Asahi
+1. TV Tokyo
+1. Tokyo MX
+1. BS Japan
+1. Animax
+1. Toei Animation Channel
+## Virtual Channels (in Indonesia)
 * 1: TVRI Nasional
 * 2: TVRI Regional Stations
 * 3: TVRI World
