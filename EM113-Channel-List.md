@@ -3,7 +3,7 @@
 * 2: TVRI Regional Stations
 * 3: TVRI World
 * 4: TVRI Sport
-* 11: Kompas  TV
+* 11: Kompas TV
 * 16: MDTV
 * 17: Garuda TV
 * 18: CNBC Indonesia
@@ -39,12 +39,27 @@
 ![youkimachi-virtual-television-channels-52bdfd](https://github.com/user-attachments/assets/465c7270-a763-42e1-a7e3-faf8a68336a6)
 
 * 1: TVRI Nasional
-* 2: TVRI Yamaguchi
+* 2: TVRI Youkimachi
 * 3: Nippon TV
 * 4: TBS
 * 5: Fuji TV
 * 6: TV Asahi
 * 7: TV Tokyo
+* 21: Trans 7 Youkimachi
+* 22: Metro TV Youkimachi
+* 23: SCTV Youkimachi
+* 24: Indosiar Youkimachi
+* 26: ANTV Youkimachi
+* 27: tvOne Youkimachi
+* 28: RCTI Youkimachi
+* 29: MNCTV Youkimachi
+* 30: GTV Youkimachi
+* 31: iNews Youkimachi
+* 35: Moji Youkimachi
+* 36: Mentari TV Youkimachi
+* 37: VTV Youkimachi
+* 38: Garuda TV Youkimachi (melalui Magna Channel)
+* 39: MDTV Youkimachi (melalui BN Channel)
 * 48: TV48 Youkimachi
 * 100: TVRI World
 * 101: TVRI Sport
