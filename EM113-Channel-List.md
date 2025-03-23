@@ -11,7 +11,7 @@
 * 6: TBS Youkimachi
 * 7: Fuji TV Youkimachi
 * 8: TV Asahi Youkimachi
-* 9: TV Tokyo Youkimachi
+* 9: BS Japan Youkimachi
 * 10: Tokyo MX Youkimachi
 * 11: Kompas TV Youkimachi
 * 16: TVRI World
@@ -34,7 +34,10 @@
 * 37: VTV Youkimachi
 * 38: Garuda TV Youkimachi
 * 39: MDTV Youkimachi
-* 100: TV48 Youkimachi
+* 45: Jawa Pos TV Youkimachi
+* 100: Animax Youkimachi
+* 101: Toei Animation Channel Youkimachi
+* 102: TV48 Youkimachi
 * 200: Youkimachi Broadcasting Network
 * 201: Youkimachi Kids Channel
 * 202: Youkimachi News Channel
