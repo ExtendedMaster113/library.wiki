@@ -30,8 +30,6 @@
 * 39: BN Channel\*
 * 45: Jawa Pos TV
 * 101: 전국 엘베자랑 (or TVMu)
-* 104 (or 105): Smile TV
-* 106: Nusantara TV (Again)
 * 116: Sin Po TV
 * 128: BTV
 * 130: Republika TV
