@@ -1,4 +1,4 @@
-## Indonesia (Extended)
+## Indonesia
 * 1: TVRI Nasional
 * 2: TVRI Regional Stations
 * 3: TVRI World
@@ -29,10 +29,6 @@
 * 38: Magna Channel\*
 * 39: BN Channel\*
 * 45: Jawa Pos TV
-* 101: 전국 엘베자랑 (or TVMu)
-* 116: Sin Po TV
-* 128: BTV
-* 130: Republika TV
 ## Youkimachi
 ![c34a4901-6d96-4486-ab76-d4e6bfeebaa5](https://github.com/user-attachments/assets/c5c2f1e6-0288-4e4f-8d00-00b2dedd0652)
 ![1ff93435-c85a-46ee-8a0f-438ca8debb8f](https://github.com/user-attachments/assets/54c35dbc-0a71-4cd7-b227-402b360da02b)
@@ -40,11 +36,13 @@
 
 * 1: TVRI Nasional
 * 2: TVRI Youkimachi
-* 3: Nippon TV
-* 4: TBS
-* 5: Fuji TV
-* 6: TV Asahi
-* 7: TV Tokyo
+* 3: NHK General
+* 4: NHK Educational
+* 5: Nippon TV
+* 6: TBS
+* 7: Fuji TV
+* 8: TV Asahi
+* 9: TV Tokyo
 * 16: TVRI World
 * 17: TVRI Sport
 * 20: Trans TV Youkimachi
