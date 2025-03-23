@@ -5,15 +5,15 @@
 
 * 1: TVRI Nasional
 * 2: TVRI Youkimachi
-* 3: NHK General Youkimachi
-* 4: NHK Educational Youkimachi
-* 5: Nippon TV Youkimachi
-* 6: TBS Youkimachi
-* 7: Fuji TV Youkimachi
-* 8: TV Asahi Youkimachi
-* 9: BS Japan Youkimachi
-* 10: Tokyo MX Youkimachi
-* 11: Kompas TV Youkimachi
+* 3: NHK General
+* 4: NHK Educational
+* 5: Nippon TV
+* 6: TBS
+* 7: Fuji TV
+* 8: TV Asahi
+* 9: TV Tokyo
+* 10: Tokyo MX
+* 11: BS Japan
 * 16: TVRI World
 * 17: TVRI Sport
 * 20: Trans TV Youkimachi
@@ -35,17 +35,9 @@
 * 38: Garuda TV Youkimachi
 * 39: MDTV Youkimachi
 * 45: Jawa Pos TV Youkimachi
-* 100: Animax Youkimachi
-* 101: Toei Animation Channel Youkimachi
-* 102: TV48 Youkimachi
-* 200: Youkimachi Broadcasting Network
-* 201: Youkimachi Kids Channel
-* 202: Youkimachi News Channel
-* 203: Youkimachi Sports Network
-* 204: Youkimachi Entertainment Channel
-* 205: Youkimachi Culture Channel
-* 206: Youkimachi Reality Channel
-* 207: Youkimachi Documentaries Channel
+* 100: Animax
+* 101: Toei Animation Channel
+* 125: Kompas TV Youkimachi
 ## Indonesia (Virtual)
 * 1: TVRI Nasional
 * 2: TVRI Regional Stations
