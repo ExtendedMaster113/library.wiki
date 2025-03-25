@@ -1,61 +1,32 @@
 ## Songs
-### Zone 1
-* Tobu - Candyland (Kajacks Remix)
-* Syn Cole - Feel Good
-### fripSide Zone
-* fripSide - Trust in You
-* fripSide - Distant Moon
-* fripSide - True Eternity -Album Version-
-* fripSide - Love To Sing
-* fripSide - An Evening Calm
-* fripSide - Snow Blind
-* fripSide - Transient Wind
-* fripSide - Grand Blue
-* fripSide - ひだまりバスケット
-* IKU - Kanashii Seiza
-### Zone 2
-* Lensko - Let\'s Go\!
-* Tobu - Roots
-* Tobu - Mesmerize FULL
-* TheFatRat - Rise Up 
-* Tobu - Infectious <!--OG-->(Original Mix)
-* BABYMONSTER - FOREVER
-* Dragostea din tei (Remix)
-* You Know I'll Go Get
-* Jim Yosef - Link [NCS Release] 
-* Jim Yosef - Linked
-* <!--Cat Bell Island Wii U-->ANGERME - Umaku Ienai
-* Furret Walk Remix
-* <!--Jim Yosef Firefly-->Jim Yosef - Firefly
-* Haxhaigeazy One Night Stand (RAGE Book the rental wit it)
-* O-Zone - Dragostea Din Tei (Shockspears Hardstyle)
-* Dj THT Feat. Auzern - Here We Are
-* frad - first date
-* さくらんぼ　Full Version-Sakuranbo
-* Tobu - Candyland
-* ANGERME - Hakkiri Shiyou Ze
-* Morning Musume - Nanchatte Renai
-### Zone 3
-* TULE - Fearless pt. II
-* キャッサバ（茶色、ピンク、白）
-* QWER - Discord
-* PassCode - Asterisk
-* Girls² - Chuwapane!
-* S/mileage - Uchouten Love
-* Berryz Kobo - Manatsu no Kajitsu
-* Soundtrack Fakta +62
-* Perfume - Nee
-* cYsmix - Triangles
-* PassCode - XYZ
-* Tobu - ^^®
-* Perfume - Pick Me Up
-* Elektronomia - Sky High
-* Lensko - Circles
-* ONEEVA - Platform 9
-* cubesato - April Showers
-### Zone 4
-* Vexento - Tevo
-* Tobu - Candyland (DR.L & JWoods Remix)
-* Morning Musume '24 - Yūkan'na Dance
-* MDK - Button Masher
-* Padi - Sahabat Selamanya
+### Zone 1 (fripSide and IKU)
+1. **Trust in You**
+1. **Distant Moon**
+1. **True Eternity**
+1. **Love To Sing**
+1. **An Evening Calm**
+1. **Snow Blind**
+1. **Transient Wind**
+1. **Grand Blue**
+1. **Kanashii Seiza**
+### Zone 2 (Morning Musume only)
+1. **Love Machine**
+2. **I Wish**
+3. **Koko ni Iru yo** 
+4. **Shining Butterfly**
+5. **One Two Three**
+6. **Wagamama Ki no Mama Ai no Joke**
+7. **Pyoko Pyoko Ultra**
+8. **Tokimeku Tokimeku**
+9. **Kimi wa Melody**
+10. **Ren'ai Hunter**
+11. **One and Only**
+12. **Kono Sekai wa Sōgen na no**
+13. **What is Love?**
+14. **Mikan**
+15. **Otome no Gyakushū**
+16. **Nando ga Kawaii**
+17. **100 no N amino**
+18. **Yūjin**
+19. **Jamaika**
+20. **Memory Seishun no Hikari**
