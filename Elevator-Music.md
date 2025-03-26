@@ -49,3 +49,10 @@
 1. Lensko - Cetus
 1. ANGERME - Hakkiri Shiyou Ze
 1. Morning Musume - Nanchatte Renai
+1. Girls² - Chuwapane!
+1. OLWIK - Villain
+1. Different Heaven - Nekozilla
+1. Girls² - Chuwapane!
+1. ...
+1. キャッサバ（茶色、ピンク、白）
+1. nekodex - circles!
