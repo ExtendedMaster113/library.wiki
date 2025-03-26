@@ -1,5 +1,5 @@
 ## Songs
-### Random Music Playlist (Recommended)
+### Recommended
 0. Syn Cole - Feel Good
 1. fripSide - Trust in You
 1. fripSide - Distant Moon
@@ -25,7 +25,7 @@
 1. O-Zone - Dragostea Din Tei (Shockspears Hardstyle)
 1. Dj THT Feat. Auzern - Here We Are
 1. frad - first date
-1. さくらんぼ　Full Version-Sakuranbo
+1. <!--さくらんぼ　Full Version--> Ai Otsuka - Sakuranbo
 1. Tobu - Candyland
 1. Lensko - Cetus
 1. ANGERME - Hakkiri Shiyou Ze
@@ -41,24 +41,26 @@
 1. \<reserved\>
 1. cYsmix - Triangles
 1. nekodex - welcome to osu!
-### Random Music Playlist (Morning Musume only)
-1. Morning Musume - Love Machine
-1. Morning Musume - I Wish
-1. Morning Musume - Koko ni Iru yo
-1. Morning Musume - Shining Butterfly
-1. Morning Musume - One Two Three
-1. Morning Musume - Wagamama Ki no Mama Ai no Joke
-1. Morning Musume - Pyoko Pyoko Ultra
-1. Morning Musume - Tokimeku Tokimeku
-1. Morning Musume - Kimi wa Melody
-1. Morning Musume - Ren'ai Hunter
-1. Morning Musume - One and Only
-1. Morning Musume - Kono Sekai wa Sōgen na no
-1. Morning Musume - What is Love?
-1. Morning Musume - Mikan
-1. Morning Musume - Otome no Gyakushū
-1. Morning Musume - Nando ga Kawaii
-1. Morning Musume - 100 no N amino
-1. Morning Musume - Yūjin
-1. Morning Musume - Jamaika
-1. Morning Musume - Memory Seishun no Hikari
+### Tutorial
+113. Skyscrapersim - intro.ogg
+### Morning Musume
+357. Morning Musume - Love Machine
+357. Morning Musume - I Wish
+357. Morning Musume - Koko ni Iru yo
+357. Morning Musume - Shining Butterfly
+357. Morning Musume - One Two Three
+357. Morning Musume - Wagamama Ki no Mama Ai no Joke
+357. Morning Musume - Pyoko Pyoko Ultra
+357. Morning Musume - Tokimeku Tokimeku
+357. Morning Musume - Kimi wa Melody
+357. Morning Musume - Ren'ai Hunter
+357. Morning Musume - One and Only
+357. Morning Musume - Kono Sekai wa Sōgen na no
+357. Morning Musume - What is Love?
+357. Morning Musume - Mikan
+357. Morning Musume - Otome no Gyakushū
+357. Morning Musume - Nando ga Kawaii
+357. Morning Musume - 100 no N amino
+357. Morning Musume - Yūjin
+357. Morning Musume - Jamaika
+357. Morning Musume - Memory Seishun no Hikari
