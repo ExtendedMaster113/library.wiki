@@ -1,7 +1,7 @@
 ## Acara saat ini
 * Laporan 13
   * Laporan 13 Pagi (Setiap hari pkl 06.00-07.00 WIB)
-  * Laporan 13 Nihongo (Setiap hari pkl 10.00-11.00 WIB)
+  * Laporan 13 Nihongo (Setiap hari pkl 09.00-10.00 WIB)
   * Laporan 13 Siang (Setiap hari pkl 12.00-13.00 WIB)
   * Laporan 13 Petang (Setiap hari pkl 17.00-18.00 WIB)
   * Laporan 13 English (Setiap hari pkl 18.00-19.00 WIB)
