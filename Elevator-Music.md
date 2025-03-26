@@ -36,9 +36,11 @@
 1. Yorushika - Spring Theif
 1. Morning Musume - Pepper Keibou
 1. Rosy Chronicle - Ubu to Zuru
-1. キャッサバ（茶色、ピンク、白）
+1. \<reserved\>
 1. nekodex - circles!
 1. \<reserved\>
+1. cYsmix - Triangles
+1. nekodex - welcome to osu!
 ### Random Music Playlist (Morning Musume only)
 1. Morning Musume - Love Machine
 1. Morning Musume - I Wish
