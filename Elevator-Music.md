@@ -1,5 +1,6 @@
 ## Songs
 ### Random Music Playlist (Extended)
+0. Syn Cole - Feel Good
 1. fripSide - Trust in You
 1. fripSide - Distant Moon
 1. fripSide - True Eternity
