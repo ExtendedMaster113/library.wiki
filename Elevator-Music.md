@@ -39,8 +39,6 @@
 114. \<reserved\>
 114. nekodex - circles!
 114. \<reserved\>
-### Tobu
-300. Tobu - Candyland
 ### Morning Musume
 357. Morning Musume - Love Machine
 357. Morning Musume - I Wish
