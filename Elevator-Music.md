@@ -1,32 +1,36 @@
 ## Songs
-### Zone 1 (fripSide and IKU)
-1. **Trust in You**
-1. **Distant Moon**
-1. **True Eternity**
-1. **Love To Sing**
-1. **An Evening Calm**
-1. **Snow Blind**
-1. **Transient Wind**
-1. **Grand Blue**
-1. **Kanashii Seiza**
+### Zone 1
+1. fripSide - Trust in You
+1. fripSide - Distant Moon
+1. fripSide - True Eternity
+1. fripSide - Love To Sing
+1. fripSide - An Evening Calm
+1. fripSide - Snow Blind
+1. fripSide - Transient Wind
+1. fripSide - Grand Blue
+1. IKU - Kanashii Seiza
 ### Zone 2 (Morning Musume only)
-1. **Love Machine**
-2. **I Wish**
-3. **Koko ni Iru yo** 
-4. **Shining Butterfly**
-5. **One Two Three**
-6. **Wagamama Ki no Mama Ai no Joke**
-7. **Pyoko Pyoko Ultra**
-8. **Tokimeku Tokimeku**
-9. **Kimi wa Melody**
-10. **Ren'ai Hunter**
-11. **One and Only**
-12. **Kono Sekai wa Sōgen na no**
-13. **What is Love?**
-14. **Mikan**
-15. **Otome no Gyakushū**
-16. **Nando ga Kawaii**
-17. **100 no N amino**
-18. **Yūjin**
-19. **Jamaika**
-20. **Memory Seishun no Hikari**
+1. Morning Musume - Love Machine
+2. Morning Musume - I Wish
+3. Morning Musume - Koko ni Iru yo
+4. Morning Musume - Shining Butterfly
+5. Morning Musume - One Two Three
+6. Morning Musume - Wagamama Ki no Mama Ai no Joke
+7. Morning Musume - Pyoko Pyoko Ultra
+8. Morning Musume - Tokimeku Tokimeku
+9. Morning Musume - Kimi wa Melody
+10. Morning Musume - Ren'ai Hunter
+11. Morning Musume - One and Only
+12. Morning Musume - Kono Sekai wa Sōgen na no
+13. Morning Musume - What is Love?
+14. Morning Musume - Mikan
+15. Morning Musume - Otome no Gyakushū
+16. Morning Musume - Nando ga Kawaii
+17. Morning Musume - 100 no N amino
+18. Morning Musume - Yūjin
+19. Morning Musume - Jamaika
+20. Morning Musume - Memory Seishun no Hikari
+### Zone 3
+1. Lensko - Cetus
+1. ANGERME - Hakkiri Shiyou Ze
+1. Morning Musume - Nanchatte Renai
