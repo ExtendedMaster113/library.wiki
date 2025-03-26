@@ -5,6 +5,7 @@
   * Laporan 13 Siang (Setiap hari pkl 12.00-13.00 WIB)
   * Laporan 13 Hello! Project (Senin-Jumat pkl 15.00-16.00 WIB)
   * Laporan 13 Petang (Setiap hari pkl 16.00-17.30 WIB)
+  * Laporan 13 Sepekan (Sabtu-Minggu pkl 17.30-18.00 WIB)
   * Laporan 13 English (Everyday at 18.00-19.00 WIB)
   * Laporan 13 Malam (Setiap hari pkl 22.00-23.00 WIB)
 * Indonesia 13
@@ -14,7 +15,6 @@
 * Flash 13
 * Sport 13
   * Sport 13 Pagi (Setiap hari pkl 07.00-07.30 WIB)
-  * Sport 13 Akhir Pekan (Sabtu-Minggu pkl 17.30-18.00 WIB)
   * Sport 13 Malam (Setiap hari pkl 23.00-23.30 WIB)
 * Breaking News
 * OMAKE CHANNEL (Senin-Jumat pkl 17.30-18.00 WIB)
