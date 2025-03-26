@@ -1,16 +1,17 @@
 ## Acara saat ini
 * Laporan 13
   * Laporan 13 Pagi (Setiap hari pkl 04.30-07.00 WIB)
+  * Laporan 13 Nihongo (program berita berbahasa Jepang, Senin-Jumat pkl 08.30-09.00 WIB)
   * Laporan 13 Dunia (Senin-Jumat pkl 10.30-11.00 WIB)
   * Laporan 13 Siang (Setiap hari pkl 12.00-13.00 WIB)
-  * Laporan 13 Hello! Project (Senin-Jumat pkl 15.00-16.00 WIB)
   * Laporan 13 Petang (Minggu-Jumat pkl 16.00-17.30 WIB, Sabtu pkl 16.00-18.00 WIB)
-  * Laporan 13 English (program berita berbahasa Inggris yang ditayangkan Senin-Jumat pkl 17.30-18.00 WIB)
+  * Laporan 13 English (program berita berbahasa Inggris, Senin-Jumat pkl 17.30-18.00 WIB)
   * Laporan 13 Sepekan (Minggu pkl 17.30-18.00 WIB)
   * Laporan 13 Malam (Setiap hari pkl 22.00-23.00 WIB)
+  * Laporan 13 Sahur (hanya tayang selama bulan Ramadan, setiap hari pkl 03.30-04.30 WIB)
 * Indonesia 13
-  * Indonesia Kita 13 Pagi (Setiap Hari pkl 07.30-09.00 WIB)
-  * Indonesia Kita 13 Akhir Pekan (Sabtu-Minggu pkl 15.00-16.00 WIB)
+  * Indonesia Kita 13 Pagi (Senin-Jumat pkl 07.30-08.30 WIB)
+  * Indonesia Kita 13 Pagi Akhir Pekan (Sabtu-Minggu pkl 07.30-09.00 WIB)
   * Indonesia Kita 13 Malam (Setiap Hari pkl 19.00-20.00 WIB)
 * Flash 13
 * Sport 13
