@@ -2,7 +2,7 @@
 * Laporan 13
   * Laporan 13 Pagi (Setiap hari pkl 04.30-07.00 WIB)
   * Laporan 13 Siang (Setiap hari pkl 12.00-13.00 WIB)
-  * Laporan 13 Merah Putih (Senin-Jumat pkl 15.00-16.00 WIB)
+  * Laporan 13 Hello! Project (Senin-Jumat pkl 15.00-16.00 WIB)
   * Laporan 13 Petang (Setiap hari pkl 16.00-17.00 WIB)
   * Laporan 13 English (Everyday at 18.00-19.00 WIB)
   * Laporan 13 Malam (Setiap hari pkl 22.00-23.00 WIB)
