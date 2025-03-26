@@ -1,7 +1,7 @@
 ## Songs
 ### Local
 113. Current Music
-### fripSide
+### fripSide+ IKU
 1. fripSide - Trust in You
 1. fripSide - Distant Moon
 1. fripSide - True Eternity
@@ -10,7 +10,6 @@
 1. fripSide - Snow Blind
 1. fripSide - Transient Wind
 1. fripSide - Grand Blue
-### IKU
 88. IKU - Kanashii Seiza
 ### REMEN0726
 97. Tobu - Roots
