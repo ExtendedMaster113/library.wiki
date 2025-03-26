@@ -10,25 +10,23 @@
 1. fripSide - Grand Blue
 1. IKU - Kanashii Seiza
 ### REMEN0726
-80. Tobu - Roots
-80. Tobu - Mesmerize <!--FULL-->
-80. TheFatRat - Rise Up 
-80. Tobu - Infectious <!--OG-->(Original Mix)
-80. O-Zone - Dragostea <!--d-->Din <!--t-->Tei (Remix)
-80. DJ Haning & Rizky Ayuba - You Know I'll Go Get
-80. Jim Yosef - Link [NCS Release]
-80. Jim Yosef - Linked
-80. \<reserved\> <!--Cat Bell Island Wii U-->
-80. \<reserved\> <!--Furret Walk Remix-->
-80. <!--Jim Yosef Firefly-->Jim Yosef - Firefly
-80. Haxhaigeazy - One Night Stand (RAGE Book the rental wit it)
-80. O-Zone - Dragostea Din Tei (Shockspears Hardstyle)
-80. Dj THT Feat. Auzern - Here We Are
-80. frad - first date
-80. <!--さくらんぼ　Full Version--> Ai Otsuka - Sakuranbo
-### Tutorial
-113. cYsmix - Triangles
-### EM113
+97. Tobu - Roots
+97. Tobu - Mesmerize <!--FULL-->
+97. TheFatRat - Rise Up 
+97. Tobu - Infectious <!--OG-->(Original Mix)
+97. O-Zone - Dragostea <!--d-->Din <!--t-->Tei (Remix)
+97. DJ Haning & Rizky Ayuba - You Know I'll Go Get
+97. Jim Yosef - Link [NCS Release]
+97. Jim Yosef - Linked
+97. \<reserved\> <!--Cat Bell Island Wii U-->
+97. \<reserved\> <!--Furret Walk Remix-->
+97. <!--Jim Yosef Firefly-->Jim Yosef - Firefly
+97. Haxhaigeazy - One Night Stand (RAGE Book the rental wit it)
+97. O-Zone - Dragostea Din Tei (Shockspears Hardstyle)
+97. Dj THT Feat. Auzern - Here We Are
+97. frad - first date
+97. <!--さくらんぼ　Full Version--> Ai Otsuka - Sakuranbo
+### Terrestrial
 114. Lensko - Cetus
 114. ANGERME - Hakkiri Shiyou Ze
 114. Morning Musume - Nanchatte Renai
