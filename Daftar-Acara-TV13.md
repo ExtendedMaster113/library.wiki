@@ -1,7 +1,7 @@
 ## Acara saat ini
 * Laporan 13
   * Laporan 13 Pagi
-  * Laporan 13 Bisnis
+  * Laporan 13 Heits
   * Laporan 13 Siang
   * Laporan 13 CNN Indonesia
   * Laporan 13 Petang
