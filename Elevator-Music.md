@@ -1,4 +1,6 @@
 ## Songs
+### Local
+113. Current Music
 ### fripSide
 1. fripSide - Trust in You
 1. fripSide - Distant Moon
