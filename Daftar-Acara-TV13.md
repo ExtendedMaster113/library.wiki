@@ -8,7 +8,10 @@
   * Laporan 13 Malam (Setiap hari pkl 22.00-23.00 WIB)
 * Indonesia 13
   * Indonesia Kita 13 Pagi (Setiap Hari pkl 07.30-09.00 WIB)
+  * Indonesia Kita 13 Akhir Pekan (Sabtu-Minggu pkl 15.00-16.00 WIB)
   * Indonesia Kita 13 Malam (Setiap Hari pkl 17.00-18.00 WIB)
 * Flash 13
 * Sport 13
+  * Sport 13 Pagi (Setiap hari pkl 07.00-07.30 WIB)
+  * Sport 13 Malam (Setiap hari pkl 23.00-23.30 WIB)
 * Breaking News
