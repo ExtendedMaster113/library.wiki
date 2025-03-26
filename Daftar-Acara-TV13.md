@@ -3,7 +3,7 @@
   * Laporan 13 Pagi
   * Laporan 13 Heits
   * Laporan 13 Siang
-  * Laporan 13 CNN Indonesia
+  * Laporan 13 Daerah
   * Laporan 13 Petang
   * Laporan 13 Nihongo
   * Laporan 13 Malam
