@@ -1,5 +1,5 @@
 ## Songs
-### Zone 1
+### Random Music Playlist (Roblox)
 1. fripSide - Trust in You
 1. fripSide - Distant Moon
 1. fripSide - True Eternity
@@ -26,7 +26,8 @@
 1. Dj THT Feat. Auzern - Here We Are
 1. frad - first date
 1. さくらんぼ　Full Version-Sakuranbo
-### Zone 2 (Morning Musume only)
+1. Tobu - Candyland
+### Random Music Playlist (Morning Musume only)
 1. Morning Musume - Love Machine
 2. Morning Musume - I Wish
 3. Morning Musume - Koko ni Iru yo
@@ -47,7 +48,7 @@
 18. Morning Musume - Yūjin
 19. Morning Musume - Jamaika
 20. Morning Musume - Memory Seishun no Hikari
-### Zone 3
+### Random Music Playlist (EM113)
 1. Lensko - Cetus
 1. ANGERME - Hakkiri Shiyou Ze
 1. Morning Musume - Nanchatte Renai
