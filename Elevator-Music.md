@@ -1,5 +1,5 @@
 ## Songs
-### Random Music Playlist (Extended)
+### Random Music Playlist (Recommended)
 0. Syn Cole - Feel Good
 1. fripSide - Trust in You
 1. fripSide - Distant Moon
@@ -10,6 +10,36 @@
 1. fripSide - Transient Wind
 1. fripSide - Grand Blue
 1. IKU - Kanashii Seiza
+1. Tobu - Roots
+1. Tobu - Mesmerize <!--FULL-->
+1. TheFatRat - Rise Up 
+1. Tobu - Infectious <!--OG-->(Original Mix)
+1. O-Zone - Dragostea <!--d-->Din <!--t-->Tei (Remix)
+1. DJ Haning & Rizky Ayuba - You Know I'll Go Get
+1. Jim Yosef - Link [NCS Release]
+1. Jim Yosef - Linked
+1. \<reserved\> <!--Cat Bell Island Wii U-->
+1. \<reserved\> <!--Furret Walk Remix-->
+1. <!--Jim Yosef Firefly-->Jim Yosef - Firefly
+1. Haxhaigeazy - One Night Stand (RAGE Book the rental wit it)
+1. O-Zone - Dragostea Din Tei (Shockspears Hardstyle)
+1. Dj THT Feat. Auzern - Here We Are
+1. frad - first date
+1. さくらんぼ　Full Version-Sakuranbo
+1. Tobu - Candyland
+1. Lensko - Cetus
+1. ANGERME - Hakkiri Shiyou Ze
+1. Morning Musume - Nanchatte Renai
+1. OLWIK - Villain
+1. Different Heaven - Nekozilla
+1. Girls² - Chuwapane!
+1. Yorushika - Spring Theif
+1. Morning Musume - Pepper Keibou
+1. Rosy Chronicle - Ubu to Zuru
+1. キャッサバ（茶色、ピンク、白）
+1. nekodex - circles!
+1. \<reserved\>
+### Random Music Playlist (Morning Musume only)
 1. Morning Musume - Love Machine
 1. Morning Musume - I Wish
 1. Morning Musume - Koko ni Iru yo
@@ -30,32 +60,3 @@
 1. Morning Musume - Yūjin
 1. Morning Musume - Jamaika
 1. Morning Musume - Memory Seishun no Hikari
-1. Tobu - Roots
-1. Tobu - Mesmerize <!--FULL-->
-1. TheFatRat - Rise Up 
-1. Tobu - Infectious <!--OG-->(Original Mix)
-1. O-Zone - Dragostea <!--d-->Din <!--t-->Tei (Remix)
-1. DJ Haning & Rizky Ayuba - You Know I'll Go Get
-1. Jim Yosef - Link [NCS Release]
-1. Jim Yosef - Linked
-1. \<private use\> <!--Cat Bell Island Wii U-->
-1. \<private use\> <!--Furret Walk Remix-->
-1. <!--Jim Yosef Firefly-->Jim Yosef - Firefly
-1. Haxhaigeazy - One Night Stand (RAGE Book the rental wit it)
-1. O-Zone - Dragostea Din Tei (Shockspears Hardstyle)
-1. Dj THT Feat. Auzern - Here We Are
-1. frad - first date
-1. さくらんぼ　Full Version-Sakuranbo
-1. Tobu - Candyland
-1. Lensko - Cetus
-1. ANGERME - Hakkiri Shiyou Ze
-1. Morning Musume - Nanchatte Renai
-1. OLWIK - Villain
-1. Different Heaven - Nekozilla
-1. Girls² - Chuwapane!
-1. Yorushika - Spring Theif
-1. Morning Musume - Pepper Keibou
-1. Rosy Chronicle - Ubu to Zuru
-1. キャッサバ（茶色、ピンク、白）
-1. nekodex - circles!
-1. \<reserved\>
