@@ -8,7 +8,8 @@
 1. fripSide - Snow Blind
 1. fripSide - Transient Wind
 1. fripSide - Grand Blue
-1. IKU - Kanashii Seiza
+### IKU
+88. IKU - Kanashii Seiza
 ### REMEN0726
 97. Tobu - Roots
 97. Tobu - Mesmerize <!--FULL-->
