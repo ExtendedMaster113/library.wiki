@@ -18,6 +18,6 @@
 * South Korean Elevator Channel
 * OMAKE CHANNEL
 ## Program terdahulu
-* Laporan 13 Pagi (digantikan oleh program Laporan 13 Sahur)
+* Laporan 13 Pagi
 * Laporan 13 Petang (digantikan oleh program Laporan 13 Utama)
 * Laporan 13 Malam (dileburkan ke dalam program Laporan 13 Utama)
