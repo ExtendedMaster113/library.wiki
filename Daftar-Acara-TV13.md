@@ -3,11 +3,9 @@
 * Berita Terkini
 * Breaking News
 * [Spontan](https://id.m.wikipedia.org/wiki/Spontan_(acara_televisi)) (tayangan ulang) (mutasi dari [SCTV](https://id.m.wikipedia.org/wiki/SCTV), [Trans TV](https://id.m.wikipedia.org/wiki/Trans_TV), [antv](https://id.m.wikipedia.org/wiki/Antv), [MNC Comedy](https://id.m.wikipedia.org/wiki/MNC_Comedy), dan [Garuda TV](https://id.m.wikipedia.org/wiki/Garuda_TV))
-* Where's Chincky
-* [Oggy and the Cockroaches](https://id.m.wikipedia.org/wiki/Oggy_and_the_Cockroaches)
 * Love Live!
-* Sinetron Pagi
-* Sinetron Sore
+* Sonic Underground
+* FTV Pagi
 * Jelajah Masjid Nusantara (tayang bersama Jawa Pos TV dan [Garuda TV](https://id.m.wikipedia.org/wiki/Garuda_TV))
 * [DW Indonesia](https://id.m.wikipedia.org/wiki/Deutsche_Welle)
   * Inovator (Setiap Hari pukul 18.30-19.00 WIB)
