@@ -1,7 +1,7 @@
 ## Acara saat ini
 * Buletin TV13
   * Buletin Pagi (Setiap Hari pukul 08.00-09.00 WIB)
-  * Buletin Cilacap (Setiap Hari pukul 13.00-14.00 WIB)
+  * Buletin 13 (Setiap Hari pukul 13.00-14.00 WIB)
   * Buletin Utama (Setiap Hari pukul 19.00-20.00 WIB)
   * The World Tonight (Setiap Hari pukul 22.00-23.00 WIB)
   * Berita Terkini
