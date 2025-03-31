@@ -1,5 +1,8 @@
 # Inorin VS Kokoro Chats
-## Languages
+## Served Languages
+* OSD Languages: English, Spanish, French, German, Italian, Dutch, Portuguese, Russian, Polish, Indonesian, Japanese
+* OSD Languages (Nintendo Switch version): English, Spanish, French, German, Italian, Dutch, Portuguese, Russian, Polish, Japanese
+## Music Languages
 * English
 * Spanish (Español)
 * French (Français)
@@ -9,5 +12,6 @@
 * Portuguese (Português)
 * Russian (Русский)
 * Polish (Polski)
-* Indonesian (Not in Nintendo Switch Version)
+* Indonesian (Bahasa)
 * Japanese (日本語)
+* Instrumental
