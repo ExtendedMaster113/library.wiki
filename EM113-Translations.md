@@ -1,10 +1,13 @@
-## Notes
-> Request Languages: German, Italian and Japanese; Not in Infinix version<br>
+# Inorin VS Kokoro Chats
 ## Languages
 * English
-* Español
-* Français
-* Deutsch
-* Italiano
-* 日本語
-* Português
+* Spanish (Español)
+* French (Français)
+* German (Deutsch)
+* Italian (Italiano)
+* Dutch (Nederlands)
+* Portuguese (Português)
+* Russian (Русский)
+* Polish (Polski)
+* Indonesian (Not in Nintendo Switch Version)
+* Japanese (日本語)
