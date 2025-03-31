@@ -1,6 +1,6 @@
 > Request Languages: Tagalog, Czech and Indonesian; Not in Nintendo Switch version<br>
 > Request Languages: Japanese, Tagalog, German, Czech and Korean; Not in Infinix version<br>
-> Request Languages: Chinese, Polish, Spanish, Tagalog, French, German, Russian, Czech, Indonesian and Korean; Not in Hello! Project version
+> Request Languages: Japanese, Chinese, Polish, Spanish, Tagalog, French, German, Russian, Czech and Korean; Not in IndiHome version
 ## Languages
 * English
 * 日本語
