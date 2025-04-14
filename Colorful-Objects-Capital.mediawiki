@@ -11,10 +11,10 @@
 * '''16-17''' - Mechanical
 * '''18-29''' - Offices
 * '''30''' - Mechanical
-* '''31-54''' - Offices
-* '''55''' - Mechanical
-* '''56''' - Observation Deck
-* '''57''' - Mechanical
+* '''31-55''' - Offices
+* '''56''' - Mechanical
+* '''57''' - Observation Deck
+* '''58''' - Mechanical
 * '''PH''' - Mechanical Penthouse
 * '''R''' - Roof
 === Metro Station ===
