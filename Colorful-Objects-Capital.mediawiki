@@ -1,16 +1,18 @@
 == Floors (V2) ==
 === Tower 1 ===
-* '''P4-P1''' - Parking
+* '''B4-B1''' - Parking
 * '''C''' - Concourse
 * '''LL''' - Lower Lobby, Mall, Grand Ballroom
 * '''L''' - Main Lobby, Mall, Outdoor Parking
 * '''M''' - Rocket Chicken
-* '''2''' - Atrium Lobby, Mall, Skydeck Entrance
+* '''2''' - Atrium Lobby, Mall, Skydeck Lobby
 * '''3-8''' - Mall
-* '''9''' - Upper Lobby, Mall, Skydeck Exit
-* '''10-14''' - Mall
-* '''15''' - Mechanical
-* '''16-29''' - Offices
+* '''9''' - Upper Lobby, Mall, Food Court
+* '''10-12''' - Food Court
+* '''13''' - Cinema
+* '''13M''' - Cinema Theater
+* '''14''' - Mechanical
+* '''15-29''' - Offices
 * '''30''' - Mechanical
 * '''31-55''' - Offices
 * '''56''' - Mechanical
@@ -19,8 +21,8 @@
 * '''PH''' - Mechanical Penthouse
 * '''R''' - Roof
 === Metro Station ===
+* '''C''' - Concourse
+* '''1 (LL)''' - Platform A
 * '''G (L)''' - Ground Floor
-* '''M''' - Mechanical
-* '''C (2)''' - Concourse
-* '''P (3)''' - Platform
-* '''R (4)''' - Roof
+* '''2 (M)''' - Platform B
+* '''R (2)''' - Roof
