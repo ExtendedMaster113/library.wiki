@@ -1,7 +1,7 @@
 == Floors (V2) ==
 === Tower 1 ===
 * '''P4-P1''' - Parking
-* '''C''' - Concourse, Arcade
+* '''C''' - Concourse
 * '''LL''' - Lower Lobby, Mall, Food Court
 * '''L''' - Main Lobby, Mall, Outdoor Parking
 * '''1''' - Rocket Chicken
