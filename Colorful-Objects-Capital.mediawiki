@@ -1,10 +1,10 @@
 == Floors (V2) ==
 === Tower 1 ===
-* '''S''' - Service Basement
-* '''C''' - Concourse
-* '''LL''' - Lower Lobby, Tunnel to Buildings
+* '''P4-P1''' - Parking
+* '''C''' - Concourse, Arcade
+* '''LL''' - Lower Lobby, Mall, Food Court
 * '''L''' - Main Lobby, Mall, Outdoor Parking
-* '''1''' - Supermarket (Abandoned)
+* '''1''' - Rocket Chicken
 * '''2''' - Upper Lobby, Mall, Cinema
 * '''3-5''' - Mechanical
 * '''6-15''' - Offices
@@ -18,10 +18,10 @@
 * '''PH''' - Mechanical Penthouse
 * '''R''' - Roof
 === Metro Station ===
-* '''P2''' - Platform B
+* '''B2''' - Platform B
 * '''M''' - Maintenance
-* '''P1''' - Platform A
-* '''S''' - Service Basement
+* '''B1''' - Platform A
+* '''P4-P1''' - Express Zone
 * '''C''' - Concourse
-* '''T (LL)''' - Tunnel to Towers
+* '''LL''' - Express Zone
 * '''ST (L)''' - Street Level
