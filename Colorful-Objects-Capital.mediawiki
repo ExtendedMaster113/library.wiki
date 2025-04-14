@@ -2,14 +2,15 @@
 === Tower 1 ===
 * '''P4-P1''' - Parking
 * '''C''' - Concourse
-* '''LL''' - Lower Lobby, Mall, Food Court
+* '''LL''' - Lower Lobby, Mall, Grand Ballroom
 * '''L''' - Main Lobby, Mall, Outdoor Parking
-* '''1''' - Rocket Chicken
-* '''2''' - Upper Lobby, Mall, Cinema
-* '''3-5''' - Mechanical
-* '''6-15''' - Offices
-* '''16-17''' - Mechanical
-* '''18-29''' - Offices
+* '''M''' - Rocket Chicken
+* '''2''' - Atrium Lobby, Mall, Skydeck Entrance
+* '''3-8''' - Mall
+* '''9''' - Upper Lobby, Mall, Skydeck Exit
+* '''10-14''' - Mall
+* '''15''' - Mechanical
+* '''16-29''' - Offices
 * '''30''' - Mechanical
 * '''31-55''' - Offices
 * '''56''' - Mechanical
@@ -18,10 +19,11 @@
 * '''PH''' - Mechanical Penthouse
 * '''R''' - Roof
 === Metro Station ===
-* '''B2''' - Platform B
-* '''M''' - Maintenance
-* '''B1''' - Platform A
+* '''L3''' - Platform B
+* '''L2''' - Platform A
 * '''P4-P1''' - Express Zone
-* '''C''' - Concourse
-* '''LL''' - Express Zone
-* '''ST (L)''' - Street Level
+* '''L1 (C)''' - Concourse
+* '''SL (LL)''' - Storage Level
+* '''GF (L)''' - Ground Floor
+* '''1 (M)''' - Lift Motor Room
+* '''2''' - Roof
