@@ -23,6 +23,6 @@
 === Metro Station ===
 * '''C''' - Concourse
 * '''1 (LL)''' - Platform A
-* '''G (L)''' - Ground Floor
+* '''1M (L)''' - Ground Floor
 * '''2 (M)''' - Platform B
-* '''R (2)''' - Roof
+* '''2M (2)''' - Roof
