@@ -19,11 +19,8 @@
 * '''PH''' - Mechanical Penthouse
 * '''R''' - Roof
 === Metro Station ===
-* '''L3''' - Platform B
-* '''L2''' - Platform A
-* '''P4-P1''' - Express Zone
-* '''L1 (C)''' - Concourse
-* '''SL (LL)''' - Storage Level
-* '''GF (L)''' - Ground Floor
-* '''1 (M)''' - Lift Motor Room
-* '''2''' - Roof
+* '''G (L)''' - Ground Floor
+* '''M''' - Mechanical
+* '''C (2)''' - Concourse
+* '''P (3)''' - Platform
+* '''R (4)''' - Roof
