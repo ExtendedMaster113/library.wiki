@@ -2,12 +2,15 @@
 == Floors ==
 * '''GL''' - Ground Lobby
 * '''P1-P9''' - Parking
-* '''ML''' - Morning Musume Lobby
+* '''ML''' - Main Lobby
 * '''1-40''' - Offices
-* '''41''' - Sahur Restaurant
+* '''41''' - Apartment Skylobby
 * '''42-43''' - Mechanical
-* '''44''' - Observation Deck
-* '''45''' - Sky Restaurant
-* '''46-48''' - Communications
+* '''44''' - Condominium Skylobby
+* '''45''' - Executive Offices
+* '''46-79''' - Apartments
+* '''80-99''' - Condominiums
+* '''100-102''' - Skydeck and Restaurant (on floor 101)
+* '''103-107''' - Communications
 * '''PH''' - Mechanical Penthouse
-* '''Roof''' - Roof
+* '''R''' - Roof
