@@ -1,25 +1,6 @@
 == Floors ==
-=== Tower ===
-* '''P4-P1''' - Parking
-* '''B2-B1''' - Basement Mall
-* '''C''' - Concourse, Main Street Level
-* '''L''' - Main Lobby, Upper Street Level
-* '''2-7''' - Mall
-* '''8''' - Mechanical
-* '''9-18''' - Hotel Rooms
-* '''19-22''' - Mechanical
-* '''23-37''' - Residential
-* '''38''' - Mechanical
-* '''39-54''' - Residential
-* '''55-56''' - Mechanical
-* '''57-70''' - Residential
-* '''71''' - Mechanical
-* '''72''' - Rocket Chicken
-* '''73''' - Restaurant Kitchens
-* '''74''' - Sky Restaurant
-* '''75-76''' - Indoor Skydeck
-* '''R''' - Rooftop and Outdoor Skydeck
-=== Parking Garage (Basement) ===
-* '''B3''' - Mechanical
-* '''B2-B1''' - Parking
-* '''ST''' - Street Level
+=== ??? ===
+* '''LG (B1)''' - Lower Ground Floor
+* '''GF (0)''' - Ground Floor
+* '''UG (1)''' - Upper Ground Floor
+* '''RF''' - Rooftop
