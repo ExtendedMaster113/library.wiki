@@ -1,2 +1,0 @@
-## Televisi Terestrial
-## Televisi Satelit
