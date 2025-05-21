@@ -4,19 +4,29 @@
 * Inspira TV
 * tvOne
 * Hape Simpan TV
-* Metro TV
+* Mandi TV
 * Kompas TV
+* BTV
+* BeritaSatu
+* Metro TV
+* Salin TV
+* KONE
 * TVRI
+* Potong TV
+* Kana Hanazawa
 * ANTV
 * GTV
 * NET./MDTV
 * Magna TV
 * Morning Musume
 * Rabu TV
+* Sekolah TV
 * Nusantara TV
 * BMS TV
 * Berita Nasional TV/NET.
 * Elshinta TV
+* Imase
 * ANGERME
 * DAAI TV
+* MYTV
 * Moeka Yahagi
