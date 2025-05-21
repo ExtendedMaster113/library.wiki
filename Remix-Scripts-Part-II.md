@@ -1,5 +1,4 @@
 # Oberi Okaime
-* Dek and Upin And Tamanegi (2021)
 * Medefaidrin (2022)
 # Japanese
 * Hiragana (2025)
