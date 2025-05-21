@@ -1,16 +1,3 @@
-'''Ayaka Tower 5''' is 59-floors tower building that was edited by HPEoI
+'''Ayaka Tower 5''' is ?-floors tower building that was edited by ?
 == Floors ==
-* '''GL''' - Ground Lobby
-* '''P1-P9''' - Parking
-* '''ML''' - Main Lobby
-* '''1-40''' - Offices
-* '''41''' - Apartment Skylobby
-* '''42-43''' - Mechanical
-* '''44''' - Condominium Skylobby
-* '''45''' - Executive Offices
-* '''46-79''' - Apartments
-* '''80-99''' - Condominiums
-* '''100-102''' - Skydeck and Restaurant (on floor 101)
-* '''103-107''' - Communications
-* '''PH''' - Mechanical Penthouse
-* '''R''' - Roof
+Will be added soon
