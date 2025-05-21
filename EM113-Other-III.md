@@ -10,10 +10,10 @@
 * [NTCC](https://wiki.skyscrapersim.net/index.php?title=NTCC)
 * [Twin Towers](https://wiki.skyscrapersim.net/index.php?title=Twin_Towers)
 * [The Palace Tower](https://wiki.skyscrapersim.net/index.php?title=The_Palace_Tower)
-* [Dellerton Plaza](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Dellerton-Plaza)
+* Dellerton Plaza
 * [Eternity Plaza](https://wiki.skyscrapersim.net/index.php?title=Eternity_Plaza_(V2))
 * [Westin Tranquility City](https://wiki.skyscrapersim.net/index.php?title=Westin_Tranquility_City)
-* [One Mantis Center](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/One-Mantis-Center)
+* One Mantis Center
 * [Terrace](https://wiki.skyscrapersim.net/index.php?title=Terrace_V3)
 * [Apex Beach Hotel](https://wiki.skyscrapersim.net/index.php?title=Apex_Beach_Hotel)
 * [Triton Center III](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Triton-Center-III)
