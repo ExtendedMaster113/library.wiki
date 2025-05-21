@@ -1,1 +1,1 @@
-Welcome to the Extended Master wiki!
+Welcome to the ExtendedMaster113 wiki!
