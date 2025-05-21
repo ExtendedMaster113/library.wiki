@@ -8,4 +8,4 @@
 * [Tsubaki Factory](https://en.wikipedia.org/wiki/Tsubaki_Factory)
 * [BEYOOOOONDS](https://en.wikipedia.org/wiki/BEYOOOOONDS)
 * [OCHA NORMA](https://en.wikipedia.org/wiki/OCHA_NORMA)
-* _Rosy Chronicle_
+* [Rosy Chronicle](https://en.wikipedia.org/wiki/Rosy_Chronicle)
