@@ -3,12 +3,18 @@
 * Tamanegi TV
 * Inspira TV
 * tvOne
+* Hape Simpan TV
 * Metro TV
+* Kompas TV
+* TVRI
 * ANTV
+* GTV
 * NET./MDTV
 * Magna TV
 * Morning Musume
+* Rabu TV
 * Nusantara TV
+* BMS TV
 * Berita Nasional TV/NET.
 * Elshinta TV
 * ANGERME
