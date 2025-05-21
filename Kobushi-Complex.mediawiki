@@ -3,20 +3,3 @@
 * '''1''' - Lobby, Parking
 * '''2-<abbr title="No 13th floor">16</abbr>''' - Parking
 * '''17''' - Rooftop Parking
-=== Tower 4 ===
-==== Notes ====
-* TBA
-==== Floor Names ====
-* '''B2-B1''' - Basement Mall
-* '''1''' - Main Lobby
-* '''2-<abbr title="No 13th floor">16</abbr>''' - Mall
-* '''17-33''' - Offices
-* '''34''' - Mechanical
-* '''35-67''' - Offices
-* '''68''' - Mechanical
-* '''69''' - Restaurant
-* '''70''' - Indoor Skydeck
-* '''71''' - Indoor Skydeck Mezzanine
-* '''72''' - Mechanical
-* '''72A''' - Outdoor Skydeck
-* '''73''' - Roof
