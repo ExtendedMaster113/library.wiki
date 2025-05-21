@@ -1,6 +1,1 @@
-## Versi Pagi
-* Today's Kanji
-## Versi Siang
-* Private Use Area
-## Versi Malam
-* Unicode
+NOPE
