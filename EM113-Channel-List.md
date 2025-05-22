@@ -5,72 +5,84 @@
 * Dens Food Channel
 * Bandung TV
 * Gurih TV
-* Tamanegi TV
 * Inspira TV
 * RCTI
 * tvOne
-* Hape Simpan TV
+* Batam TV
 * Mandi TV
 * Kompas TV
+* Arek TV/BTV Surabaya
+* Bali TV
 * DW TV English
 * Semarang TV
 * Madu TV
-* IDTV/BeritaSatu
+* BeritaSatu
 * Metro TV
-* Salin TV
-* Kamis TV
+* Balipapan TV
+* Krayu TV
 * iNews
 * Garuda TV
 * Kagome
 * Arirang TV
 * Banjar TV
 * Juice=Juice
-* TVRI4/TVRI Sport HD/TVRI Sport
+* BEYOOOOONDS
+* Duta TV
+* PonTV
+* TV Tabalong
+* Zoomoo
+* QWER
+* TVRI Sport
 * TVRI1
-* Jawa Pos TV/JPM TV/jawaposTV
-* BeritaSatu/BTV
+* jawaposTV
+* RTV
+* BTV
 * Nick Jr.
 * MNCTV
+* KIX
+* Crema TV
 * Trans TV
 * Ryukent TV
 * Surabaya TV
-* Potong TV
+* Dance TV
+* Radar Lampung TV
 * Kana Hanazawa
+* Rock Entertainment
 * CNA
-* Jeruklegi TV
 * Serangga TV
 * Bloomberg TV
-* Jurnal TV
-* Tempel TV
-* Batik TV
 * Trans7
 * Nickelodeon
+* W-Sport
 * Inori Minase
 * ANTV
-* Cabai TV
+* Jurnal TV
 * SCTV
 * GTV
 * Indosiar
 * Jak TV
 * JTV
+* Rock Action
+* Sakti TV
+* Jogja TV
 * PKTV
 * Kanran Channel
 * Tougan Channel
 * Girls²
-* FOX Life/RTV
-* NET./MDTV
-* RTV/Magna TV
-* CTV Banten/Cahaya TV
-* Morning Musume
-* O Channel/Moji
-* Rabu TV
+* Batik TV
 * Sekolah TV
-* Kebumen TV
+* PNV Channel
+* MDTV
+* Magna TV
+* Cahaya TV
+* Morning Musume
+* Moji
+* Sekolah TV
 * Nusantara TV
-* BMS TV
-* TV Tempo/Berita Nasional TV/NET.
+* BMSTV
+* Berita Nasional TV/NET.
 * Elshinta TV
-* Senin TV
+* Riau TV
 * Imase
 * ANGERME
 * DAAI TV
@@ -79,6 +91,8 @@
 * JITV
 * Rodja TV
 * MQTV
+* Al Quran Al Kareem
+* EM113 TV
 * SEA Today
 * Moeka Yahagi
 * Lucky²
