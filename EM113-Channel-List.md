@@ -7,7 +7,7 @@
 * Gurih TV
 * Inspira TV
 * RCTI
-* tvOne
+* SCTV
 * FREEDOM
 * Batam TV
 * Mandi TV
@@ -23,7 +23,7 @@
 * IDTV/BeritaSatu
 * Metro TV
 * Balipapan TV
-* Krayu TV
+* Indosiar
 * iNews
 * Garuda TV
 * Kagome
@@ -67,10 +67,10 @@
 * W-Sport
 * Inori Minase
 * ANTV
-* Qwest TV
-* SCTV
+* Es Teh TV
+* tvOne
 * GTV
-* Indosiar
+* Qwest TV
 * Jak TV
 * JTV
 * Rock Action
@@ -87,14 +87,22 @@
 * Zhejiang TV
 * Celestial Movies
 * PNV Channel
-* MDTV
+* NET./MDTV
 * Magna TV
 * Cahaya TV
+* AXN
+* Animax
+* Belatung TV
+* ONE
+* SPOTV
+* SPOTV 2
+* PassCode
 * Morning Musume
 * Moji
 * Fight Sports
 * Nusantara TV
 * BMSTV
+* GEM (closed)
 * Berita Nasional TV/NET.
 * Thrill
 * FOX News
