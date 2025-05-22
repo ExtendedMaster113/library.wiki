@@ -8,15 +8,19 @@
 * Inspira TV
 * RCTI
 * tvOne
+* FREEDOM
 * Batam TV
 * Mandi TV
 * Kompas TV
 * Arek TV/BTV Surabaya
 * Bali TV
+* Al Jazeera English
 * DW TV English
+* CCTV 4
 * Semarang TV
 * Madu TV
-* BeritaSatu
+* NHK World Japan
+* IDTV/BeritaSatu
 * Metro TV
 * Balipapan TV
 * Krayu TV
@@ -26,6 +30,7 @@
 * Arirang TV
 * Banjar TV
 * Juice=Juice
+* AIM
 * BEYOOOOONDS
 * Duta TV
 * PonTV
@@ -35,11 +40,13 @@
 * TVRI Sport
 * TVRI1
 * jawaposTV
+* TV5Monde
 * RTV
 * BTV
 * Nick Jr.
 * MNCTV
 * KIX
+* TBN Asia
 * Crema TV
 * Trans TV
 * Ryukent TV
@@ -48,15 +55,19 @@
 * Radar Lampung TV
 * Kana Hanazawa
 * Rock Entertainment
+* KBS Korea
+* KBS World
+* France 24
 * CNA
-* Serangga TV
+* Uyut TV
+* Shenzhen TV
 * Bloomberg TV
 * Trans7
 * Nickelodeon
 * W-Sport
 * Inori Minase
 * ANTV
-* Jurnal TV
+* Qwest TV
 * SCTV
 * GTV
 * Indosiar
@@ -66,29 +77,38 @@
 * Sakti TV
 * Jogja TV
 * PKTV
+* TVN
+* TVN Movies
 * Kanran Channel
 * Tougan Channel
 * Girls²
 * Batik TV
 * Sekolah TV
+* Zhejiang TV
+* Celestial Movies
 * PNV Channel
 * MDTV
 * Magna TV
 * Cahaya TV
 * Morning Musume
 * Moji
-* Sekolah TV
+* Fight Sports
 * Nusantara TV
 * BMSTV
 * Berita Nasional TV/NET.
+* Thrill
+* FOX News
 * Elshinta TV
 * Riau TV
+* Motor Vision+
+* K+
 * Imase
 * ANGERME
 * DAAI TV
 * MYTV (closed)
 * Spacetoon (closed)
 * JITV
+* TV5Monde Style
 * Rodja TV
 * MQTV
 * Al Quran Al Kareem
