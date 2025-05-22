@@ -12,21 +12,40 @@
 * Hape Simpan TV
 * Mandi TV
 * Kompas TV
-* BTV
-* BeritaSatu
+* DW TV English
+* Semarang TV
+* Madu TV
+* IDTV/BeritaSatu
 * Metro TV
 * Salin TV
-* Sakit TV
+* Kamis TV
 * iNews
-* Digdaya TV/Garuda TV
-* KONE
-* TVRI
+* Garuda TV
+* Kagome
+* Arirang TV
+* Banjar TV
+* Juice=Juice
+* TVRI4/TVRI Sport HD/TVRI Sport
+* TVRI1
+* Jawa Pos TV/JPM TV/jawaposTV
+* BeritaSatu/BTV
+* Nick Jr.
 * MNCTV
 * Trans TV
+* Ryukent TV
 * Surabaya TV
-* Trans7
 * Potong TV
 * Kana Hanazawa
+* CNA
+* Jeruklegi TV
+* Serangga TV
+* Bloomberg TV
+* Jurnal TV
+* Tempel TV
+* Batik TV
+* Trans7
+* Nickelodeon
+* Inori Minase
 * ANTV
 * Cabai TV
 * SCTV
@@ -34,22 +53,32 @@
 * Indosiar
 * Jak TV
 * JTV
-* Semut TV
-* RTV
-* FOX Life (closed)
+* PKTV
+* Kanran Channel
+* Tougan Channel
+* Girls²
+* FOX Life/RTV
 * NET./MDTV
-* Magna TV
+* RTV/Magna TV
+* CTV Banten/Cahaya TV
 * Morning Musume
 * O Channel/Moji
 * Rabu TV
 * Sekolah TV
+* Kebumen TV
 * Nusantara TV
 * BMS TV
 * TV Tempo/Berita Nasional TV/NET.
 * Elshinta TV
+* Senin TV
 * Imase
 * ANGERME
 * DAAI TV
 * MYTV (closed)
 * Spacetoon (closed)
+* JITV
+* Rodja TV
+* MQTV
+* SEA Today
 * Moeka Yahagi
+* Lucky²
