@@ -31,5 +31,26 @@
 # ???
 ? | ?
 -- | --
-RCTI | Djarum
 SCTV | Djarum
+Indosiar | Reserved
+Moji | Hello! Project
+Mentari TV | Nissin Wafers
+Kompas TV | Pertamina
+Metro TV | Reserved
+Trans TV | JKT48
+Trans7 | Greenfields
+CNN Indonesia | BRI
+CNBC Indonesia | Reserved
+ANTV | Teh Gelas
+TVOne | Pertamina
+VTV | Reserved
+RCTI | Djarum
+MNCTV | Aqua
+GTV | Aquviva
+iNews | BRI
+Nusantara TV | Kagome
+Garuda TV | BRI
+RTV | Reserved
+MDTV | Promo Program
+TVRI | Reserved
+BTV | AKB48
