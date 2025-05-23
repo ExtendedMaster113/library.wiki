@@ -29,39 +29,39 @@
 * Ayaka Tower 3
 * Ayaka Tower 4
 * [Ayaka Tower 5](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Ayaka-Tower-5)
-* Ayaka Tower 6
+* [Ayaka Tower 6](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Ayaka-Tower-6)
+* Kasahara TV Tower
 * Tokyo Skytree
 * [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 # ???
 ? | ?
 -- | --
-SCTV | Djarum
-Indosiar | Le Minerale
-Moji | Morning Musume
-Mentari TV | Nissin Wafers
-Kompas TV | Pertamina
-Metro TV | Pertamina
-Magna Channel | –
-BN Channel | –
-Trans TV | QWER
-Trans7 | Ajinomoto
-CNN Indonesia | BRI
+SCTV | –
+Indosiar | –
+Moji | –
+Mentari TV | –
+Kompas TV | –
+Metro TV | –
+Magna TV | –
+Trans TV | –
+Trans7 | –
+CNN Indonesia | –
 CNBC Indonesia | –
-ANTV | Mayora
-TVOne | Pertamina
+ANTV | –
+TVOne | –
 VTV | –
-Jagantara TV | –
-RCTI | Djarum
-MNCTV | Aqua
-GTV | Vit
-iNews | BRI
-Nusantara TV | Kagome
-Garuda TV | Pertamina
-RTV | JKT48
-MDTV | Promo Program
-TVRI | ANGERME
-BTV | Pertamina
-BeritaSatu | Pertamina
+Nusantara TV | –
+BN Channel | –
+RCTI | –
+MNCTV | –
+GTV | –
+iNews | –
+Garuda TV | –
+RTV | –
+MDTV | –
+TVRI | –
+BTV | –
+BeritaSatu | –
 Sin Po TV | –
 MNC Vision | –
