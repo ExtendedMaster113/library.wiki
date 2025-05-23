@@ -7,3 +7,6 @@
 * Salin TV
 * Pilih Semua TV
 * Inspira TV
+* Kagome
+* ANGERME
+* More TV
