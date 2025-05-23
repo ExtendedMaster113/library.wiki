@@ -10,10 +10,10 @@
 * [NTCC](https://wiki.skyscrapersim.net/index.php?title=NTCC)
 * [Twin Towers](https://wiki.skyscrapersim.net/index.php?title=Twin_Towers)
 * [The Palace Tower](https://wiki.skyscrapersim.net/index.php?title=The_Palace_Tower)
-* Dellerton Plaza
+* [Dellerton Plaza](https://wiki.skyscrapersim.net/index.php?title=Dellerton_Plaza_(V2))
 * [Eternity Plaza](https://wiki.skyscrapersim.net/index.php?title=Eternity_Plaza_(V2))
 * [Westin Tranquility City](https://wiki.skyscrapersim.net/index.php?title=Westin_Tranquility_City)
-* One Mantis Center
+* [One Mantis Center](https://wiki.skyscrapersim.net/index.php?title=One_Mantis_Center)
 * [Terrace](https://wiki.skyscrapersim.net/index.php?title=Terrace_V3)
 * [Apex Beach Hotel](https://wiki.skyscrapersim.net/index.php?title=Apex_Beach_Hotel)
 * [Triton Center III](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Triton-Center-III)
@@ -28,3 +28,8 @@
 * Tokyo Skytree
 * [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
+# ???
+? | ?
+-- | --
+RCTI | Djarum
+SCTV | Djarum
