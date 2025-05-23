@@ -1,17 +1,32 @@
 * Dens Showbiz
 * Dens Play
 * Dens Food Channel
-* Potong TV
-* Salin TV
-* Pilih Semua TV
-* TVRI Nasional
-* TVRI Sport
+* Morning Musume
+* Channel News Asia
+* Metro TV
+* Kompas TV
+* Mie Oriental TV
+* iNews
+* ANTV
 * BTV
-* Tempel TV
+* tvOne
 * GTV
-* BeritaSatu
+* Indosiar
+* SCTV
 * Kagome
 * ANGERME
-* RCTI
-* MNCTV
-* iNews
+* RTV
+* NET./MDTV
+* Magna TV
+* DW TV English
+* CTV Banten
+* Tritih Lor TV
+* Jak TV
+* Rodja TV
+* DAAI TV
+* MYTV (closed)
+* JTV
+* Nusantara TV
+* GaruGaku (closed)
+* IDTV/BeritaSatu
+* Garuda TV
