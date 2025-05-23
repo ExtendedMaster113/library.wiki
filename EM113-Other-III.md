@@ -24,7 +24,12 @@
 * [World Management Center](https://wiki.skyscrapersim.net/index.php?title=World_Management_Center)
 ### Extended
 * [Kobushi Complex](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Kobushi-Complex)
+* Ayaka Tower 1
+* Ayaka Tower 2
+* Ayaka Tower 3
+* Ayaka Tower 4
 * [Ayaka Tower 5](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Ayaka-Tower-5)
+* Ayaka Tower 6
 * Tokyo Skytree
 * [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
@@ -32,32 +37,31 @@
 ? | ?
 -- | --
 SCTV | Djarum
-Indosiar | BRImo
-Moji | Hello! Project
+Indosiar | Le Minerale
+Moji | Morning Musume
 Mentari TV | Nissin Wafers
 Kompas TV | Pertamina
-Metro TV | AKB48
-Magna Channel | Reserved
-Metro Globe Network | Reserved
-TVMU | Reserved
+Metro TV | Pertamina
+Magna Channel | –
+BN Channel | –
 Trans TV | QWER
-Trans7 | BRImo
+Trans7 | Ajinomoto
 CNN Indonesia | BRI
-CNBC Indonesia | Reserved
-ANTV | Teh Gelas
+CNBC Indonesia | –
+ANTV | Mayora
 TVOne | Pertamina
-VTV | Reserved
-Jagantara TV | Reserved
+VTV | –
+Jagantara TV | –
 RCTI | Djarum
 MNCTV | Aqua
-GTV | Aquviva
+GTV | Vit
 iNews | BRI
 Nusantara TV | Kagome
-BN Channel | Reserved
-Garuda TV | BRI
+Garuda TV | Pertamina
 RTV | JKT48
 MDTV | Promo Program
-TVRI | Reserved
-BTV | Reserved
-Sin Po TV | Reserved
-NET. | Reserved
+TVRI | ANGERME
+BTV | Pertamina
+BeritaSatu | Pertamina
+Sin Po TV | –
+MNC Vision | –
