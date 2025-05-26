@@ -50,6 +50,7 @@
 * Trans TV
 * MDTV
 * Vardhiana TV
+* Tamanegi TV
 * Garuda TV
 * BTV
 * H!P TV
@@ -62,6 +63,7 @@
 * CNBC Indonesia
 * Jawa Pos TV
 * BeritaSatu
+* IDTV
 ## TVU
 * Trans7
 * GTV
@@ -69,7 +71,9 @@
 * Moji
 * Nusantara TV
 * Disway TV
+* MosoGourment
 * Neru TV Live
 * Imase Indonesia
+* TVRI 61
 * VTV
 * Ryukent TV
