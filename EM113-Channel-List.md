@@ -1,20 +1,21 @@
 \# | Channel Name | | | | | | | |
 -- | -- | -- | -- | -- | -- | -- | -- | --
+2 | Trans TV HD
+3 | Trans 7 HD
+4 | CNN Indonesia HD
 5 | Kebumen TV HD
 6 | Satelit TV
 7 | BMS TV
-8 | BTV HD
-9 | Trans7 HD
-10 | Trans TV HD
-11 | Kentut TV
+10 | SCTV HD
+11 | BTV HD
 12 | Moji HD
-13 | ANTV HD
+13 | Kompas TV HD
 14 | Metro TV HD
 15 | Indosiar HD
 16 | TVRI HD
 17 | JTV HD
-18 | SCTV HD
-19 | Kompas TV HD
+18 | TVR PARLEMEN
+19 | ANTV HD
 20 | MDTV HD
 21 | Reformed 21 HD
 23 | SEA Today HD
@@ -39,7 +40,8 @@
 62 | Jak TV
 63 | tvOne HD
 64 | iNews HD
-65 | Imase
+65 | CNBC Indonesia HD
+410 | Imase
 470 | Cartoon Network HD
 471 | Kids TV
 472 | Cartoonito HD
