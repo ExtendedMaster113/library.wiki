@@ -36,7 +36,35 @@
 * [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 # ???
+## TVRI
 * TVRI Nasional
 * TVRI Daerah
 * TVRI World
 * TVRI Sport
+## TVK
+* RCTI
+* SCTV
+* MNCTV
+* ANTV
+* Indosiar
+* Trans TV
+* MDTV
+* Tamanegi TV
+* Garuda TV
+* BTV
+## TVB
+* Metro TV
+* tvOne
+* iNews
+* Kompas TV
+* CNN Indonesia
+* Jawa Pos TV
+* BeritaSatu
+## TVU
+* Trans7
+* GTV
+* RTV
+* Moji
+* Nusantara TV
+* Disway TV
+* VTV
