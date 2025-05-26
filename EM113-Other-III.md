@@ -36,40 +36,7 @@
 * [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 # ???
-? | ?
--- | --
-TVRI Nasional | TVRI
-TVRI Daerah | TVRI
-TVRI World | TVRI
-TVRI Sport | TVRI
-SCTV | SCM Media
-Moji | SCM Media
-Liputan 6 TV | SCM Media
-Emtek TV | SCM Media
-Indosiar | KG Media
-Kompas TV | KG Media
-Ajwa TV | KG Media
-Mentari TV | KG Media
-Metro TV | Media Group
-Magna TV | Media Group
-BN TV | Media Group
-Trans TV | Trans Media
-Trans7 | Trans Media
-CNN Indonesia | Trans Media
-CNBC Indonesia | Trans Media
-ANTV | Visi Media Asia
-tvOne | Visi Media Asia
-VTV | Visi Media Asia
-Jagantara TV | Visi Media Asia
-RCTI | MNC Media
-MNCTV | MNC Media
-GTV | MNC Media
-iNews | MNC Media
-Garuda TV | Digdaya Media Nusantara
-RTV | Rajawali Corpora
-MDTV | MD Entertainment
-ANGERME | Hello! Project
-BTV | B Universe
-Disway TV | B Universe
-BeritaSatu | B Universe
-Sin Po TV | Sin Po Media
+* TVRI Nasional
+* TVRI Daerah
+* TVRI World
+* TVRI Sport
