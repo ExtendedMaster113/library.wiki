@@ -1,22 +1,48 @@
 \# | Channel Name | | | | | | | |
 -- | -- | -- | -- | -- | -- | -- | -- | --
-2 | Trans TV
-3 | Trans7
-5 | tvOne
-7 | Metro TV
-10 | SCTV
-11 | Indosiar
-13 | ANTV
-14 | Kompas TV
-15 | BTV
-16 | Jak TV
-17 | BeritaSatu
-18 | TVRI
-22 | Bali TV
-23 | MDTV
-24 | JTV
-26 | Moji
-32 | Nusantara TV
-33 | Garuda TV
-34 | RTV
-35 | Star World
+5 | Kebumen TV HD
+6 | Satelit TV
+7 | BMS TV
+8 | BTV HD
+9 | Trans7 HD
+10 | Trans TV HD
+11 | Kentut TV
+12 | Moji HD
+13 | ANTV HD
+14 | Metro TV HD
+15 | Indosiar HD
+16 | TVRI HD
+17 | JTV HD
+18 | SCTV HD
+19 | Kompas TV HD
+20 | MDTV HD
+21 | Reformed 21 HD
+23 | SEA Today HD
+24 | BeritaSatu HD
+26 | RCTI HD
+27 | DAAI TV HD
+29 | EWTN
+30 | TVMU HD
+31 | Nusantara TV SD
+35 | RTV HD
+38 | MNCTV HD
+39 | Resident Info
+40 | Hotel Info
+41 | Bali TV
+42 | Rodja TV
+43 | Resident Info
+45 | Garuda TV HD
+51 | Segera TV
+52 | Mabar TV
+53 | GTV HD
+57 | Inspira TV
+62 | Jak TV
+63 | tvOne HD
+64 | iNews HD
+65 | Imase
+470 | Cartoon Network HD
+471 | Kids TV
+472 | Cartoonito HD
+474 | Dreamworks HD
+476 | Mentari TV HD
+477 | VTV HD
