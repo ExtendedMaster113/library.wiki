@@ -39,14 +39,16 @@
 ? | ?
 -- | --
 SCTV | –
-Indosiar | –
 Moji | –
-Mentari TV | –
+Liputan 6 TV | –
+Emtek TV | –
+Indosiar | –
 Kompas TV | –
+Ajwa TV | –
+Mentari TV | –
 Metro TV | –
 Magna TV | –
-Morning Musume | –
-ANGERME | –
+BN TV | –
 Trans TV | –
 Trans7 | –
 CNN Indonesia | –
@@ -54,21 +56,23 @@ CNBC Indonesia | –
 ANTV | –
 TVOne | –
 VTV | –
-Nusantara TV | –
-BN Channel | –
 TVMU | –
-3DS | –
 RCTI | –
 MNCTV | –
 GTV | –
 iNews | –
+Nusantara TV | –
 Garuda TV | –
 RTV | –
 MDTV | –
 TVRI | –
 BTV | –
 Disway TV | –
+Ryukent TV | –
 BeritaSatu | –
+IDTV | –
 Sin Po TV | –
 NET. | –
 MNC Vision | –
+Hello! Project | –
+Imase | –
