@@ -49,21 +49,18 @@
 * Indosiar
 * Trans TV
 * MDTV
-* Vardhiana TV
 * Tamanegi TV
 * Garuda TV
 * BTV
-* H!P TV
+* QWER TV
 ## TVB
 * Metro TV
 * tvOne
 * iNews
 * Kompas TV
 * CNN Indonesia
-* CNBC Indonesia
 * Jawa Pos TV
 * BeritaSatu
-* IDTV
 ## TVU
 * Trans7
 * GTV
@@ -71,9 +68,4 @@
 * Moji
 * Nusantara TV
 * Disway TV
-* MosoGourment
-* Neru TV Live
-* Imase Indonesia
-* TVRI 61
 * VTV
-* Ryukent TV
