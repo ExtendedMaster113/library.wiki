@@ -32,6 +32,7 @@
 * [Ayaka Tower 6](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Ayaka-Tower-6)
 * Kasahara TV Tower
 * Tokyo Skytree
+* King Power MahaNakhon
 * [Line Tower](https://wiki.skyscrapersim.net/index.php?title=Line_Tower)
 * [Westfield Tower](https://skyscrapersim.fandom.com/wiki/Westfield_Tower)
 # ???
@@ -44,6 +45,8 @@ Mentari TV | –
 Kompas TV | –
 Metro TV | –
 Magna TV | –
+Morning Musume | –
+ANGERME | –
 Trans TV | –
 Trans7 | –
 CNN Indonesia | –
@@ -53,6 +56,8 @@ TVOne | –
 VTV | –
 Nusantara TV | –
 BN Channel | –
+TVMU | –
+3DS | –
 RCTI | –
 MNCTV | –
 GTV | –
@@ -62,6 +67,8 @@ RTV | –
 MDTV | –
 TVRI | –
 BTV | –
+Disway TV | –
 BeritaSatu | –
 Sin Po TV | –
+NET. | –
 MNC Vision | –
