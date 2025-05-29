@@ -1,50 +1,12 @@
-\# | Channel Name | | | | | | | |
--- | -- | -- | -- | -- | -- | -- | -- | --
-2 | Trans TV HD
-3 | Trans 7 HD
-4 | CNN Indonesia HD
-5 | Kebumen TV HD
-6 | Satelit TV
-7 | BMS TV
-10 | SCTV HD
-11 | BTV HD
-12 | Moji HD
-13 | Kompas TV HD
-14 | Metro TV HD
-15 | Indosiar HD
-16 | TVRI HD
-17 | JTV HD
-18 | TVR PARLEMEN
-19 | ANTV HD
-20 | MDTV HD
-21 | Reformed 21 HD
-23 | SEA Today HD
-24 | BeritaSatu HD
-26 | RCTI HD
-27 | DAAI TV HD
-29 | EWTN
-30 | TVMU HD
-31 | Nusantara TV SD
-35 | RTV HD
-38 | MNCTV HD
-39 | Resident Info
-40 | Hotel Info
-41 | Bali TV
-42 | Rodja TV
-43 | Resident Info
-45 | Garuda TV HD
-51 | Segera TV
-52 | Mabar TV
-53 | GTV HD
-57 | Inspira TV
-62 | Jak TV
-63 | tvOne HD
-64 | iNews HD
-65 | CNBC Indonesia HD
-410 | Imase
-470 | Cartoon Network HD
-471 | Kids TV
-472 | Cartoonito HD
-474 | Dreamworks HD
-476 | Mentari TV HD
-477 | VTV HD
+# Indovision
+\# | Logo | Channel Name
+-- | -- | --
+330 | ![17484980648145131272926872550573](https://github.com/user-attachments/assets/e9b63e59-06bb-4fde-a433-a9199049e616) | Channel News Asia
+331 | ![17484980568786427405847682815158](https://github.com/user-attachments/assets/bc5bea1c-294a-485f-b267-89044c641fe2) | Al Jazeera English
+332 | ![17484979171387112315504789959227](https://github.com/user-attachments/assets/fdda70b1-2741-41f6-a818-6e5f3ed27b0d) | BBC World News
+333 | ![17484978839775838247465737917244](https://github.com/user-attachments/assets/efdc4998-4347-4aac-959d-45a1f4925318) | Euronews
+334 | ![Tak berjudul783](https://github.com/user-attachments/assets/12e4fe71-8a49-4d5c-9a0a-2f170750050b) | Garuda TV
+335 | ![1748497961523298469356430457986](https://github.com/user-attachments/assets/6fef3244-305a-43d1-a7cc-800baf822450) | FOX News
+336 | ![17484978993938301427040862107094](https://github.com/user-attachments/assets/35ab9410-c2c7-4769-b9c0-4ec9e36746b1) | SEA Today
+337 | ![17484979874498093109721989056837](https://github.com/user-attachments/assets/1950b463-2984-493c-b220-cba7845c4147) | CNBC
+338 | ![17484979806107004388750282845655](https://github.com/user-attachments/assets/4c09df5f-08a9-4650-80b2-f9d1e4da22ed) | Bloomberg
