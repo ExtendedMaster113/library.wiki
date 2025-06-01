@@ -7,18 +7,18 @@
 * **G1** - Ground Floor 1
 * **LL** - Lobby Level
 * **G2** - Ground Floor 2
-* **P4** - First Floor
-* **P5** - First Mezzanine
-* **P6** - Second Floor
-* **P7** - Second Mezzanine
-* **P8** - Third Floor
-* **P9** - Third Mezzanine
-* **P10** - Sayumi Michishige Floor
-* **P11** - Haruka Tomatsu Floor
-* **P12** - Umbrella Floor
-* **P14** - Jade Floor
-* **15** - Lower Roof
+* **1** - First Floor
+* **1M** - First Mezzanine
+* **2** - Second Floor
+* **2M** - Second Mezzanine
+* **3** - Third Floor
+* **3M** - Third Mezzanine
+* **SM** - Sayumi Michishige Floor
+* **HT** - Haruka Tomatsu Floor
+* **SǍN** - Umbrella Floor
+* **YÙ** - Jade Floor
+* **7** - Lower Roof
 ### Watchtower
-* **15-92** - Empty
+* **7-92** - Empty
 * **93-94** - Upper Levels
 * **R** - Roof
