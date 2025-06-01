@@ -4,17 +4,21 @@
 ### Common Area
 * **B2-B1** - Basements
 * **SB** - Sub-Basement
-* **P1** - Ground Floor 1
+* **G1** - Ground Floor 1
 * **LL** - Lobby Level
-* **P2** - Ground Floor 2
-* **P3** - First Floor
-* **P4** - First Mezzanine
-* **P5** - Second Floor
-* **P6** - Second Mezzanine
-* **P7** - Third Floor
-* **P8** - Third Mezzanine
-* **P9** - Sayumi Michishige Floor
-* **P10** - Haruka Tomatsu Floor
-* **P11** - Umbrella Floor
-* **P12** - Jade Floor
-* **13** - Lower Roof
+* **G2** - Ground Floor 2
+* **P4** - First Floor
+* **P5** - First Mezzanine
+* **P6** - Second Floor
+* **P7** - Second Mezzanine
+* **P8** - Third Floor
+* **P9** - Third Mezzanine
+* **P10** - Sayumi Michishige Floor
+* **P11** - Haruka Tomatsu Floor
+* **P12** - Umbrella Floor
+* **P14** - Jade Floor
+* **15** - Lower Roof
+### Watchtower
+* **15-92** - Empty
+* **93-94** - Upper Levels
+* **R** - Roof
