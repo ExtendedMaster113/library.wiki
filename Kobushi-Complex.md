@@ -1,22 +1,17 @@
 ## Gallery
-![???](https://github.com/user-attachments/assets/5ec766f0-4a79-4e4e-b62a-8475376edc25)
+![???](https://github.com/user-attachments/assets/25c6a189-bfb3-4f9e-8d02-9274e9c2e8dc)
 ## Floors
 ### Common Area
-* **B2-B1** - Basements
-* **SB** - Sub-Basement
-* **G1** - Ground Floor 1
-* **LL** - Lobby Level
-* **G2** - Ground Floor 2
+* **B21-B1** - Basements
+* **G** - Ground Floor
 * **1** - First Floor
-* **1M** - First Mezzanine
 * **2** - Second Floor
-* **2M** - Second Mezzanine
 * **3** - Third Floor
-* **3M** - Third Mezzanine
+* **4** - Fourth Floor
 * **SM** - Sayumi Michishige Floor
 * **HT** - Haruka Tomatsu Floor
-* **SǍN** - Umbrella Floor
-* **YÙ** - Jade Floor
+* **5** - Fifth Floor (Sǎn)
+* **6** - Sixth Floor (Yù)
 * **7** - Lower Roof
 ### Watchtower
 * **7-92** - Empty
