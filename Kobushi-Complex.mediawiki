@@ -1,5 +1,0 @@
-== Floors ==
-=== Parking Garage ===
-* '''1''' - Lobby, Parking
-* '''2-<abbr title="No 13th floor">16</abbr>''' - Parking
-* '''17''' - Rooftop Parking
