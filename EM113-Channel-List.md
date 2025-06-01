@@ -16,7 +16,6 @@
 107 | ![17484991828972576096030316815703](https://github.com/user-attachments/assets/512ddb97-0cb2-49fc-aa83-4f29d629d492) | Metro TV
 110 | ![17485010301121113149481150512407](https://github.com/user-attachments/assets/1d15fd0e-6aaa-47c9-ab0d-c8453d545e49) | Trans 7
 113 | ![17484991998523356393849490002344](https://github.com/user-attachments/assets/c6c0d4ae-6669-4c63-8542-17780d9d6068) | JAKTV
-114 | ![17485011157103209170099138745536](https://github.com/user-attachments/assets/c2b2308a-77fd-467c-b5ec-561d3c7756f5) | RTV
 115 | ![17484986971933587702205077646528](https://github.com/user-attachments/assets/aaa02f50-3bd0-4130-8b60-dcbae7bd1035) | ANTV
 116 | ![17484987629993427278468513633453](https://github.com/user-attachments/assets/d98556dc-d96a-4827-937e-afb810f357d0) | MDTV
 117 | ![Tak berjudul783](https://github.com/user-attachments/assets/12e4fe71-8a49-4d5c-9a0a-2f170750050b) | Garuda TV
