@@ -3,10 +3,30 @@
 Floor | Purposes
 -- | --
 R | Roof
-94 | ???
-93 | ???
-… | …
-L | Lobby
+PH | Mechanical Penthouse
+M10-M12 | Mechanical
+93-94 | Upper Levels
+M9 | Mechanical
+89-91 | Offices
+M8 | Mechanical
+79-87 | Offices
+M7 | Mechanical
+69-77 | Offices
+M6 | Mechanical
+49-57 | Offices
+M5 | Mechanical
+39-47 | Offices
+M4 | Mechanical
+29-37 | Offices
+M3 | Mechanical
+19-27 | Offices
+M2 | Mechanical
+9-17 | Offices
+M1 | Mechanical
+1-7 | Podium
+GF | Ground Floor
+B7-B1 | Parking
+SB | Service Basement
 ## Gallery
 Sayumi | Haruka | Sǎn | Yù
 -- | -- | -- | --
