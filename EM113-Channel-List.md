@@ -1,8 +1,29 @@
 # MNC Vision
-\# | Channel Name | ???
--- | -- | --
+\# | Channel Name
+-- | --
+1 | Vision Prime (SD/HD)
+6 | UNIQUES
+7 | ORIGINALS
+8 | CINEEDGE
+9 | BUDDY STARS
+10 | Superrix
+11 | HITS MOVIES
+12 | Galaxy Premium
+13 | Galaxy
+14 | IMC
+19 | Thrill
+20 | Celestial Movies
+22 | CCM
+23 | Zee Bioskop
+25 | tvN Movies
+26 | Studio Universal
 37 | Nick Jr
+39 | Zoomoo
+40 | Moonbug
+41 | CBeebies
 46 | Kids TV
+47 | Dreamworks
+49 | Nick
 78 | Indosiar
 80 | RCTI
 81 | GTV
@@ -39,24 +60,66 @@
 117 | Garuda TV
 118 | TVRI
 119 | VTV
+148 | MTV LIVE
+149 | MTV 90's
 154 | AXN
 157 | Animax
 158 | tvN
+160 | HITS
+161 | KIX
 164 | ONE
+167 | Lifetime
+200 | BBC Earth
+201 | Global Trekker
+202 | Outdoor Channel
+204 | Love Nature
 205 | CGTN Documentary
+206 | History
+207 | Crime Investigation
+240 | Rock Entertainment
+248 | Rock Action
+304 | Fight Sports
+307 | SPOTV
+308 | SPOTV 2
+309 | beIN Sports 1
+310 | beIN Sports 2
+311 | beIN Sports 3
+312 | beIN Sports 4
+313 | beIN Sports 5
 330 | Channel News Asia
 331 | Al Jazeera English
+332 | BBC World News
+333 | EURONEWS
+335 | FOX News
+336 | SEA Today
+337 | CNBC
 338 | Bloomberg
 339 | Berita Satu
+350 | ABC Australia
+351 | Arirang
 352 | France 24 English
 353 | CGTN
+354 | NHK World Premium
 355 | NHK World
 357 | DW English
+401 | ORIGINALS HD
+402 | CINEEDGE HD
+403 | BUDDY STARS HD
+404 | Superrix HD
+405 | UNIQUES HD
+406 | Studio Universal HD
+409 | HITS MOVIES HD
+415 | tvN Movies HD
+417 | beIN Sports 1 HD
+418 | beIN Sports 2 HD
+419 | beIN Sports 3 HD
 420 | Soccer Channel HD
 421 | Sportstars HD
 422 | Sportstars 2 HD
 423 | Sportstars 3 HD
 424 | Sportstars 4 HD
+427 | SPOTV HD
+428 | SPOTV 2 HD
 430 | RCTI HD
 431 | GTV HD
 432 | MNCTV HD
@@ -70,5 +133,11 @@
 445 | ONE HD
 446 | tvN HD
 447 | AXN HD
+459 | Food Travel HD
+460 | Outdoor Channel HD
+461 | BBC Earth HD
+462 | Global Trekker HD
+463 | Love Nature HD
 471 | Kids TV HD
 472 | Nick Jr HD
+473 | Dreamworks HD
