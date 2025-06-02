@@ -1,6 +1,5 @@
-# History
-**GEM** telah dibungkus dan digantikan dengan **Garuda TV**.<br/>
-**Disney XD**, **Disney Junior**, **Disney Channel**, dan **GaruGaku Channel** telah dibungkus dan digantikan dengan **Nick Jr.** dan **Cartoonito**.
+# History (in Indonesian)
+Pada 1 Mei 2025 (Transvision), **ANTV** dan **tvOne** telah dihentikan siarannya dan digantikan oleh **Garuda TV** dan **BeritaSatu**.
 # ???
 \# | Channel Name
 -- | --
