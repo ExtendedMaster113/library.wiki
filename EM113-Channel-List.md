@@ -1,3 +1,10 @@
+# History
+**GEM** telah dibungkus dan digantikan dengan **Garuda TV**.<br/>
+**Disney XD**, **Disney Junior**, **Disney Channel**, dan **GaruGaku Channel** telah dibungkus dan digantikan dengan **Nick Jr.** dan **Cartoonito**.
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
 # MNC Vision
 \# | Channel Name
 -- | --
