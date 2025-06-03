@@ -1,7 +1,19 @@
 # EM113 Vision
 \# | Channel Name
 -- | --
-1 | Channel Info
+2 | JAKTV
+3 | RTV
+5 | MDTV
+6 | SCTV
+7 | Indosiar
+8 | Trans 7
+9 | Trans TV
+10 | ANTV
+11 | Morning Musume
+12 | tvOne
+14 | Metro TV
+15 | Kompas TV
+16 | TVRI1
 # Indonesia
 \# | Channel Name
 -- | --
@@ -10,6 +22,7 @@
 3 | TVRI World
 4 | TVRI Sport
 11 | Kompas TV
+15 | JTV
 16 | MDTV
 17 | Garuda TV
 18 | CNBC Indonesia
@@ -35,17 +48,6 @@
 38 | Magna TV
 39 | BN Channel
 45 | jawaposTV
-# Hello! Project
-\# | Channel Name
--- | --
-101 | Morning Musume
-102 | ANGERME
-103 | Juice=Juice
-104 | Tsubaki Factory
-105 | BEYOOOOONDS
-106 | OCHA NORMA
-107 | Hello! Project Kenshuusei
-111 | Rosy Chronicle
 # MNC Vision
 \# | Channel Name
 -- | --
@@ -188,6 +190,17 @@
 471 | Kids TV HD
 472 | Nick Jr HD
 473 | Dreamworks HD
+# Hello! Project
+\# | Channel Name
+-- | --
+101 | Morning Musume
+102 | ANGERME
+103 | Juice=Juice
+104 | Tsubaki Factory
+105 | BEYOOOOONDS
+106 | OCHA NORMA
+107 | Hello! Project Kenshuusei
+111 | Rosy Chronicle
 # ???
 \# | Channel Name
 -- | --
