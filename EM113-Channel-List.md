@@ -1,34 +1,7 @@
-# Jateng-7
+# EM113 Vision
 \# | Channel Name
 -- | --
-1 | TVRI1
-2 | TVRI2
-3 | TVRI World
-4 | TVRI Sport
-5 | Kebumen TV
-16 | MDTV
-17 | Garuda TV
-18 | CNBC Indonesia
-19 | CNN Indonesia
-20 | Trans TV
-21 | Trans 7
-22 | Metro TV
-23 | SCTV
-24 | Indosiar
-25 | RTV
-26 | ANTV
-27 | tvOne
-28 | RCTI
-29 | MNCTV
-30 | GTV
-31 | iNews
-35 | Moji TV
-36 | Mentari TV
-37 | VTV
-38 | Nusantara TV
-39 | BN Channel
-N/A | Satelit TV
-N/A | BMS TV
+1 | Channel Info
 # Indonesia
 \# | Channel Name
 -- | --
@@ -132,7 +105,6 @@ N/A | BMS TV
 113 | JAKTV
 115 | ANTV
 116 | MDTV
-117 | Garuda TV
 118 | TVRI1
 119 | VTV
 148 | MTV LIVE
