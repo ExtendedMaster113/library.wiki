@@ -1,9 +1,45 @@
-# History (in Indonesian)
-Pada 1 Mei 2025 (Transvision), **ANTV** dan **tvOne** telah dihentikan siarannya dan digantikan oleh **Garuda TV** dan **BeritaSatu**.
-# ???
+# Jateng-7
 \# | Channel Name
 -- | --
-1 | Channel Info
+1 | TVRI1
+2 | TVRI2
+3 | TVRI World
+4 | TVRI Sport
+5 | Kebumen TV
+16 | MDTV
+17 | Garuda TV
+18 | CNBC Indonesia
+19 | CNN Indonesia
+20 | Trans TV
+21 | Trans 7
+22 | Metro TV
+23 | SCTV
+24 | Indosiar
+25 | RTV
+26 | ANTV
+27 | tvOne
+28 | RCTI
+29 | MNCTV
+30 | GTV
+31 | iNews
+35 | Moji TV
+36 | Mentari TV
+37 | VTV
+38 | Nusantara TV
+39 | BN Channel
+N/A | Satelit TV
+N/A | BMS TV
+# Hello! Project
+\# | Channel Name
+-- | --
+101 | Morning Musume
+102 | ANGERME
+103 | Juice=Juice
+104 | Tsubaki Factory
+105 | BEYOOOOONDS
+106 | OCHA NORMA
+107 | Hello! Project Kenshuusei
+111 | Rosy Chronicle
 # MNC Vision
 \# | Channel Name
 -- | --
@@ -64,7 +100,7 @@ Pada 1 Mei 2025 (Transvision), **ANTV** dan **tvOne** telah dihentikan siarannya
 115 | ANTV
 116 | MDTV
 117 | Garuda TV
-118 | TVRI
+118 | TVRI1
 119 | VTV
 148 | MTV LIVE
 149 | MTV 90's
@@ -147,3 +183,63 @@ Pada 1 Mei 2025 (Transvision), **ANTV** dan **tvOne** telah dihentikan siarannya
 471 | Kids TV HD
 472 | Nick Jr HD
 473 | Dreamworks HD
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
+# ???
+\# | Channel Name
+-- | --
+1 | Channel Info
