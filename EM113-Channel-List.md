@@ -4,52 +4,96 @@
 ## EM113 Vision
 \# | Channel Name
 -- | --
-1 | TVRI1
-2 | JAKTV
-3 | RCTI
-4 | Festival
-5 | MDTV
-6 | MNCTV
-7 | Magna Channel
-8 | SCTV
-9 | Indosiar
-10 | ANTV
-11 | GTV
-12 | tvOne
-13 | Metro TV
-14 | Kompas TV
-15 | Bloomberg TV
-16 | JTV
-17 | Garuda TV
+1 | Info Channel
+2 | Trans TV HD
+3 | Trans 7 HD
+4 | Festival Channel
+5 | RCTI HD
+6 | GTV HD
+7 | MNCTV HD
+8 | BTV HD
+9 | MDTV HD
+10 | SCTV
+11 | Indosiar
+12 | TVRI1 HD
+13 | ANTV HD
+14 | Moji
+15 | Metro TV HD
+16 | Kompas TV HD
+17 | JTV
 18 | Nick Jr
 19 | Animation & Anime TV
 20 | Nickelodeon
-21 | Cartoon Network
-22 | SPOTV
-23 | SPOTV 2
-24 | Dreamworks
-25 | Festival
+21 | Cartoon Network HD
+22 | SPOTV HD
+23 | SPOTV 2 HD
+24 | Dreamworks HD
+25 | Festival Knowledge
 26 | EM113 Adventure 4K
 27 | Love Nature 4K
-28 | Rock Entertainment
-29 | DAAI TV
+28 | Rock Entertainment HD
+29 | Lifestyle TV HD
 30 | Zee Bioskop
-31 | AXN
-32 | Festival
-33 | Rock Action
-34 | RTV
+31 | AXN HD
+32 | Festival Lifestyle
+33 | Rock Action HD
+34 | RTV SD
 35 | EM113 Sport 1
 36 | EM113 Sport 2
-37 | Animax
-38 | Nusantara TV
-39 | Al Jazeera English
+37 | Animax HD
+38 | Nusantara TV SD
+39 | Bloomberg TV HD
 40 | EURONEWS
-41 | Daystar TV
+41 | Daystar TV HD
 42 | Rodja TV
 44 | Sekolah Jeruklegi TV
-45 | iNews
+45 | Garuda TV HD
 46 | Nogizaka46
-49 | Festival
+47 | Al Quran Al Kareem
+48 | Sunnah TV
+49 | Festival Music
+50 | Outdoor Channel HD
+51 | Fashion TV HD
+52 | Kesugihan TV
+53 | tvN Movies HD
+54 | Celestial Movies HD
+55 | Thrill
+56 | KIX HD
+57 | _FOX HD_
+58 | Al Jazeera English HD
+59 | _FOX Life HD_
+60 | _FOX Crime HD_
+61 | Warner TV HD
+62 | JAKTV
+63 | tvOne
+64 | iNews
+65 | ONE HD
+66 | tvN HD
+67 | QWER HD
+70 | _Disney Channel HD_
+71 | Rocket Chicken
+72 | TLC HD
+73 | BBC Lifestyle HD
+74 | _Disney Junior_
+76 | AFN HD
+77 | _Nat Geo People HD_
+78 | Indosiar HD
+79 | Kyassaba TV
+80 | Festival Movies
+81 | Discovery HD
+82 | _Nat Geo Channel HD_
+83 | _Nat Geo Wild HD_
+84 | Discovery Asia HD
+86 | BBC Earth HD
+87 | Animal Planet HD
+88 | Love Nature HD
+89 | SCTV HD
+90 | IMC HD
+91 | Galaxy HD
+92 | Galaxy Premium HD
+97 | VTV HD
+98 | _FOX Family Movies HD_
+99 | Magna TV
 ## Virtual
 \# | Channel Name
 -- | --
@@ -78,7 +122,7 @@
 32 | Nusantara TV
 33 | Harum TV
 34 | Gold TV
-35 | Moji TV
+35 | Moji
 36 | Mentari TV
 37 | VTV
 38 | Magna TV
