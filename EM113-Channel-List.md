@@ -4,19 +4,52 @@
 ## EM113 Vision
 \# | Channel Name
 -- | --
+1 | TVRI1
 2 | JAKTV
-3 | RTV
+3 | RCTI
+4 | Festival
 5 | MDTV
-6 | SCTV
-7 | Indosiar
-8 | Trans 7
-9 | Trans TV
+6 | MNCTV
+7 | Magna Channel
+8 | SCTV
+9 | Indosiar
 10 | ANTV
-11 | Morning Musume
+11 | GTV
 12 | tvOne
-14 | Metro TV
-15 | Kompas TV
-16 | TVRI1
+13 | Metro TV
+14 | Kompas TV
+15 | Bloomberg TV
+16 | JTV
+17 | Garuda TV
+18 | Nick Jr
+19 | Animation & Anime TV
+20 | Nickelodeon
+21 | Cartoon Network
+22 | SPOTV
+23 | SPOTV 2
+24 | Dreamworks
+25 | Festival
+26 | EM113 Adventure 4K
+27 | Love Nature 4K
+28 | Rock Entertainment
+29 | DAAI TV
+30 | Zee Bioskop
+31 | AXN
+32 | Festival
+33 | Rock Action
+34 | RTV
+35 | EM113 Sport 1
+36 | EM113 Sport 2
+37 | Animax
+38 | Nusantara TV
+39 | Al Jazeera English
+40 | EURONEWS
+41 | Daystar TV
+42 | Rodja TV
+44 | Sekolah Jeruklegi TV
+45 | iNews
+46 | Nogizaka46
+49 | Festival
 ## Virtual
 \# | Channel Name
 -- | --
@@ -146,7 +179,7 @@
 336 | SEA Today
 337 | CNBC
 338 | Bloomberg
-339 | Berita Satu
+339 | BeritaSatu
 350 | ABC Australia
 351 | Arirang
 352 | France 24 English
