@@ -4,7 +4,7 @@
 * '''C''' - Concourse
 * '''LL''' - Lower Lobby, Mall, Grand Ballroom
 * '''L''' - Main Lobby, Mall, Outdoor Parking
-* '''M''' - Rocket Chicken
+* '''M''' - Mezzanine
 * '''2''' - Atrium Lobby, Mall, Skydeck Lobby
 * '''3-8''' - Mall
 * '''9''' - Upper Lobby, Mall, Food Court
@@ -22,7 +22,6 @@
 * '''R''' - Roof
 === Metro Station ===
 * '''C''' - Concourse
-* '''1 (LL)''' - Platform A
-* '''1M (L)''' - Ground Floor
-* '''2 (M)''' - Platform B
-* '''2M (2)''' - Roof
+* '''P (LL)''' - Platform
+* '''G (L)''' - Ground Floor
+* '''M''' - Roof
