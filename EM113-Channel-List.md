@@ -106,7 +106,7 @@
 161 | KIX
 164 | ONE
 167 | Lifetime
-### Knowledge
+#### Knowledge
 \# | Channel Name
 -- | --
 200 | BBC Earth
