@@ -1,15 +1,15 @@
 # Indonesia
 ## Gallery
-![Tak berjudul793](https://github.com/user-attachments/assets/5f3d0ca0-0a88-4fb2-83be-e02915d3af24)
+* TBA
 ## Virtual
 \# | Channel Name
 -- | --
-1 | TVRI1
-2 | TVRI2
+1 | TVRI Nasional
+2 | TVRI Daerah
 3 | TVRI World
 4 | TVRI Sport
 11 | Kompas TV
-15 | JTV
+15 | JTV/jawaposTV
 16 | MDTV
 17 | Garuda TV
 18 | CNBC Indonesia
@@ -32,19 +32,24 @@
 35 | Moji
 36 | Mentari TV
 37 | VTV
-38 | Magna TV
+38 | Magna Channel
 39 | BN Channel
-45 | jawaposTV
+45 | jawaposTV/Disway TV
 ## MNC Vision
+### Local
 \# | Channel Name
 -- | --
 1 | Vision Prime (SD/HD)
-6 | UNIQUES
-7 | ORIGINALS
-8 | CINEEDGE
-9 | BUDDY STARS
+### SD
+#### Movies
+\# | Channel Name
+-- | --
+6 | Uniques
+7 | Originals
+8 | Cineedge
+9 | Buddy Stars
 10 | Superrix
-11 | HITS MOVIES
+11 | Hits Movies
 12 | Galaxy Premium
 13 | Galaxy
 14 | IMC
@@ -61,29 +66,21 @@
 46 | Kids TV
 47 | Dreamworks
 49 | Nick
+#### Terrestrial
+\# | Channel Name
+-- | --
 78 | Indosiar
 80 | RCTI
 81 | GTV
 82 | MNCTV
 83 | iNews
-84 | Sindonews TV
-86 | Ent
 87 | Trans TV
-88 | Sportstars 4
 89 | SCTV
-90 | Hanacaraka TV
 91 | LIFE
 92 | Muslim TV
 93 | Al Quran Al Kareem
 94 | Vision Prime
-95 | Food Travel
-96 | Celebrities TV
 97 | tvOne
-98 | Sportstars 2
-99 | Sportstars 3
-100 | IDX
-101 | Soccer Channel
-102 | Sportstars
 103 | BTV
 105 | Tawaf TV
 106 | Kompas TV
@@ -94,10 +91,14 @@
 113 | JAKTV
 115 | ANTV
 116 | MDTV
-118 | TVRI1
+118 | TVRI Nasional
 119 | VTV
-148 | MTV LIVE
-149 | MTV 90's
+#### Entertainment
+\# | Channel Name
+-- | --
+86 | Ent
+94 | Vision Prime
+95 | Food Travel
 154 | AXN
 157 | Animax
 158 | tvN
@@ -105,6 +106,9 @@
 161 | KIX
 164 | ONE
 167 | Lifetime
+### Knowledge
+\# | Channel Name
+-- | --
 200 | BBC Earth
 201 | Global Trekker
 202 | Outdoor Channel
@@ -112,8 +116,26 @@
 205 | CGTN Documentary
 206 | History
 207 | Crime Investigation
+#### Music
+\# | Channel Name
+-- | --
+148 | MTV LIVE
+149 | MTV 90's
+#### Lifestyle
+\# | Channel Name
+-- | --
+90 | Hanacaraka TV
+96 | Celebrities TV
 240 | Rock Entertainment
 248 | Rock Action
+#### Sports
+\# | Channel Name
+-- | --
+88 | Sportstars 4
+98 | Sportstars 2
+99 | Sportstars 3
+101 | Soccer Channel
+102 | Sportstars
 304 | Fight Sports
 307 | SPOTV
 308 | SPOTV 2
@@ -122,15 +144,20 @@
 311 | beIN Sports 3
 312 | beIN Sports 4
 313 | beIN Sports 5
+#### News
+\# | Channel Name
+-- | --
+84 | Sindonews TV
+100 | IDX
+103 | BTV
 330 | Channel News Asia
 331 | Al Jazeera English
 332 | BBC World News
-333 | EURONEWS
+333 | Euronews
 335 | FOX News
 336 | SEA Today
 337 | CNBC
-338 | Bloomberg
-339 | BeritaSatu
+338 | Bloomberg TV
 350 | ABC Australia
 351 | Arirang
 352 | France 24 English
@@ -138,14 +165,21 @@
 354 | NHK World Premium
 355 | NHK World
 357 | DW English
-401 | ORIGINALS HD
-402 | CINEEDGE HD
-403 | BUDDY STARS HD
+### HD
+#### Movies
+\# | Channel Name
+-- | --
+401 | Originals HD
+402 | Cineedge HD
+403 | Buddy Stars HD
 404 | Superrix HD
-405 | UNIQUES HD
+405 | Uniques HD
 406 | Studio Universal HD
-409 | HITS MOVIES HD
+409 | Hits Movies HD
 415 | tvN Movies HD
+#### Sports
+\# | Channel Name
+-- | --
 417 | beIN Sports 1 HD
 418 | beIN Sports 2 HD
 419 | beIN Sports 3 HD
@@ -156,24 +190,46 @@
 424 | Sportstars 4 HD
 427 | SPOTV HD
 428 | SPOTV 2 HD
+#### Terrestrial
+\# | Channel Name
+-- | --
 430 | RCTI HD
 431 | GTV HD
 432 | MNCTV HD
 433 | iNews HD
-434 | Sindonews TV HD
 435 | Vision Prime HD
-436 | IDX HD
 437 | SCTV HD
 438 | Indosiar HD
+#### Music
+\# | Channel Name
+-- | --
 444 | Music TV HD
+#### Entertainment
+\# | Channel Name
+-- | --
+435 | Vision Prime HD
 445 | ONE HD
 446 | tvN HD
 447 | AXN HD
+#### News
+\# | Channel Name
+-- | --
+434 | Sindonews TV HD
+436 | IDX HD
+#### Lifestyle
+\# | Channel Name
+-- | --
 459 | Food Travel HD
+#### Knowledge
+\# | Channel Name
+-- | --
 460 | Outdoor Channel HD
 461 | BBC Earth HD
 462 | Global Trekker HD
 463 | Love Nature HD
+#### Kids
+\# | Channel Name
+-- | --
 471 | Kids TV HD
 472 | Nick Jr HD
 473 | Dreamworks HD
@@ -187,7 +243,7 @@
 105 | BEYOOOOONDS
 106 | OCHA NORMA
 107 | Hello! Project Kenshuusei
-111 | Rosy Chronicle
+999 | Rosy Chronicle
 ## ???
 \# | Channel Name
 -- | --
