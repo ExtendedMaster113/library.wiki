@@ -16,7 +16,7 @@
 * [One Mantis Center](https://wiki.skyscrapersim.net/index.php?title=One_Mantis_Center)
 * [Terrace](https://wiki.skyscrapersim.net/index.php?title=Terrace_V3)
 * [Apex Beach Hotel](https://wiki.skyscrapersim.net/index.php?title=Apex_Beach_Hotel)
-* [Triton Center III](https://github.com/TG635-alt126xA/ExtendedMaster113/wiki/Triton-Center-III)
+* [Triton Center III](https://wiki.skyscrapersim.net/index.php?title=Triton_Center_III_(V2))
 * [Skydream Tower](https://wiki.skyscrapersim.net/index.php?title=Skydream_Tower)
 * [Simulation Tower](https://wiki.skyscrapersim.net/index.php?title=Simulation_Tower)
 * Interchange Hospital
