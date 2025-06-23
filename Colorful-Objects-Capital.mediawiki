@@ -1,27 +1,19 @@
 == Floors (V2) ==
-=== Tower 1 ===
-* '''B4-B1''' - Parking
-* '''C''' - Concourse
-* '''LL''' - Lower Lobby, Mall, Grand Ballroom
-* '''L''' - Main Lobby, Mall, Outdoor Parking
-* '''M''' - Mezzanine
-* '''2''' - Atrium Lobby, Mall, Skydeck Lobby
-* '''3-8''' - Mall
-* '''9''' - Upper Lobby, Mall, Food Court
-* '''10-12''' - Food Court
-* '''13''' - Cinema
-* '''13M''' - Cinema Theater
-* '''14''' - Mechanical
-* '''15-29''' - Offices
-* '''30''' - Mechanical
-* '''31-55''' - Offices
-* '''56''' - Mechanical
-* '''57''' - Observation Deck
-* '''58''' - Mechanical
-* '''PH''' - Mechanical Penthouse
-* '''R''' - Roof
+=== Hotel Tower ===
+*'''SB''' - Sub-basement
+*'''LL3-LL2''' - Lower levels
+*'''LL1''' - Ground level
+*'''C / L''' - Conference / Lobby
+*'''A''' - Atrium level
+*'''2-4''' - Ballrooms
+*'''5-49''' - Hotel levels
+*'''50-51''' - Restaurants
+*'''52-100''' - Hotel levels
+*'''101-111''' - Service/mechanical
+*'''112''' - Grand Ballroom
+*'''114''' - Observatory/Spire
 === Metro Station ===
-* '''C''' - Concourse
-* '''P (LL)''' - Platform
-* '''G (L)''' - Ground Floor
-* '''M''' - Roof
+*'''LL1''' - Ground Level
+*'''C''' - Concourse
+*'''P''' - Platform
+*'''R''' - Roof
