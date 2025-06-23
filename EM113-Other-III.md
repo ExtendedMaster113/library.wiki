@@ -49,10 +49,8 @@
 * Indosiar
 * Trans TV
 * MDTV
-* Tamanegi TV
 * Garuda TV
 * BTV
-* QWER TV
 ## TVB
 * Metro TV
 * tvOne
