@@ -1,4 +1,4 @@
-Beep Sounds:
+## Beep Sounds
 * 23 = Geometry Dash #1
 * 25 = Morning Musume #1
 * 46 = Roblox
