@@ -1,13 +1,16 @@
 # ???
 ## Beep Sounds
-* 23 = Geometry Dash
-* 25 = Morning Musume
-* 34 = Osu!
-* 36 = Roblox
-* 40 = Windows 11
-* 50 = Nippon TV
-* 51 = OTIS
-* 53 = KONE
+Number | Name
+23 | Geometry Dash
+25 | Morning Musume
+33-34, 42 | Osu!
+35 | Undertale
+36 | Roblox
+40-41 | Windows 11
+50 | Nippon TV
+51 | OTIS
+52 | Ai no Kyassaba!!!
+53 | KONE
 # TV Indonesia
 Name|LCN
 --|--
@@ -15,6 +18,8 @@ TVRI1|1
 TVRI2|2
 TVRI World|3
 TVRI Sport|4
+BTV|??
+BeritaSatu|??
 SCTV|23
 Indosiar|24
 Moji|35
@@ -41,4 +46,6 @@ RTV|25
 Metro TV|22
 Magna Channel|38
 BN Channel|39
+Disway TV|45
 Garuda TV|17
+Jawa Pos TV|15
