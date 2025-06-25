@@ -4,7 +4,7 @@ Number | Name
 -- | --
 23 | Geometry Dash
 25 | Morning Musume
-33-34, 42 | Osu!
+34 | Osu!
 35 | Undertale
 36 | Roblox
 40-41 | Windows 11
@@ -12,6 +12,7 @@ Number | Name
 51 | OTIS
 52 | Banana no Hana!?
 53 | KONE
+63 | Windows XP
 # TV Indonesia
 Name|LCN
 --|--
