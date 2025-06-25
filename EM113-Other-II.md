@@ -10,8 +10,9 @@ Number | Name
 40-41 | Windows 11
 50 | Nippon TV
 51 | OTIS
-52 | Banana no Hana!?
+52 | Krayunia Channel
 53 | KONE
+60 | Nintendo Switch
 63 | Windows XP
 # TV Indonesia
 Name|LCN
