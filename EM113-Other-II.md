@@ -1,6 +1,7 @@
 # ???
 ## Beep Sounds
 Number | Name
+-- | --
 23 | Geometry Dash
 25 | Morning Musume
 33-34, 42 | Osu!
