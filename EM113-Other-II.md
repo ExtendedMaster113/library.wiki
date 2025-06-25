@@ -10,7 +10,7 @@ Number | Name
 40-41 | Windows 11
 50 | Nippon TV
 51 | OTIS
-52 | Ai no Kyassaba!!!
+52 | Banana no Hana!?
 53 | KONE
 # TV Indonesia
 Name|LCN
