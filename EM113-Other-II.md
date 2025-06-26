@@ -1,2 +1,2 @@
 ## Client
-* League, Meiji, SCTV, CNN Indonesia, OT, JKT48, KONE, Sonic Chicken, Mixue, Indofood, Vit, Hello! Project, Teh Botol, Nintendo Switch, Trans TV, Trans7, Kapal Api, Vidio, Samsung, Chicken Crush, Djarum, Telkomsel, Coca-Cola, OTIS, Indosiar, PlayStation, Rocket Chicken, Infinix, BABYMONSTER, DeepAI, NET./MDTV, RTV, Mayora, Kagome, Microsoft, O Channel/MOJI, and Others
+* League, Meiji, CNN Indonesia, OT, Hello! Project, and Others
