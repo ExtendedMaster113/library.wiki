@@ -1,4 +1,2 @@
-### Cilent
-* Morning Musume, ANGERME, Chicken Crush, Teh Gelas, Kirin, OTIS, and Others
-### Media TV
-* Metro TV, Nusantara TV, BN Channel, Garuda TV, Magna Channel, and Others
+## Client
+* SCTV, CNN Indonesia, Teh Gelas, JKT48, Morning Musume, Nusantara TV, BN Channel, ANGERME, Metro TV, Chicken Crush, Indosiar, Chitato Lite, Vit, Kagome, Nintendo Switch, Rumah Mbah Yeyen, Trans TV, SinemArt, Trans7, CNBC Indonesia, OTIS, Solaria, DLL.
