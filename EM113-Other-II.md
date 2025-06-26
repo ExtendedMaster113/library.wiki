@@ -1,2 +1,2 @@
 ## Client
-* SCTV, CNN Indonesia, OT, JKT48, Morning Musume, Sonic Chicken, Mixue, ANGERME, Momoiro Clover Z, Djarum, Meiji, Indofood, Vit, Kagome, Teh Botol, Nintendo Switch, Rumah Mbah Yeyen, Rumah Mbah Nana, Ryurey House, Vidio, Ramune, Chicken Crush, Telkomsel, Coca-Cola, OTIS, Indosiar, PlayStation, Rocket Chicken, Infinix, Kirin, BABYMONSTER, League, Skyscrapersim, and Others
+* SCTV, CNN Indonesia, OT, JKT48, KONE, Sonic Chicken, Mixue, Indofood, Vit, Hello! Project, Teh Botol, Nintendo Switch, Rumah Mbah Yeyen, Rumah Mbah Nana, Ryurey House, Vidio, Ramune, Chicken Crush, Telkomsel, Coca-Cola, OTIS, Indosiar, PlayStation, Rocket Chicken, Infinix, Kirin, BABYMONSTER, League, Meiji, DeepAI, Skyscrapersim, Kagome, NET./MDTV, Microsoft, and Others
