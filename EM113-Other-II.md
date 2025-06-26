@@ -1,2 +1,2 @@
 ## Client
-* SCTV, Indosiar, CNN Indonesia, OT, JKT48, Morning Musume, Nusantara TV, BN Channel, ANGERME, Momoiro Clover Z, RCTI, MNCTV, Metro TV, Chicken Crush, Meiji, Indofood, Vit, Kagome, Teh Botol, Nintendo Switch, Rumah Mbah Yeyen, Rumah Mbah Nana, Ryurey House, GTV, Ramune, KFC, Rocket Chicken, Kids TV, SinemArt, Nick Jr., Dreamworks, Coca-Cola, OTIS, and Others
+* SCTV, Indosiar, CNN Indonesia, OT, JKT48, Morning Musume, Nusantara TV, BN Channel, ANGERME, Momoiro Clover Z, RCTI, MNCTV, Tamanegi TV, Metro TV, Chicken Crush, Meiji, Indofood, Vit, Kagome, Teh Botol, Nintendo Switch, Rumah Mbah Yeyen, Rumah Mbah Nana, Ryurey House, GTV, Ramune, Tritih Lor TV, Kids TV, SinemArt, Nick Jr., Dreamworks, Coca-Cola, OTIS, MOJI, and Others
