@@ -99,9 +99,9 @@ F2700|F27FF|Hacm|Reserved|As defined in the UCSUR
 F2800|F282F|Liparxe|Reserved|As defined in the UCSUR
 F2830|F289F|Shaleian|Reserved|As defined in the UCSUR
 F28A0|F28DF|Zbalermorna|Reserved|As defined in the UCSUR
+F28E0|F28FF|Hello! Project Symbols|Reserved|As defined in the UCSUR
 F2900|F295F|Visible Speech Extended|Reserved|As defined in the UCSUR
-F5DB0|F5DFF|Ihatemysalf|Reserved|FF330 – FF37F in Kreative, relocated due to clash with Divine Symbols
-F5E00|F5FFF|Kamakawi|Reserved|F000 – F1FF in Kreative, relocated due to clash with MUFI-CYFI-SIL Compatibility from Nishiki-Teki
+F3700|F37FF|Poyunese|Reserved|As defined in the UCSUR
 F7C00|F7CFF|Kana Appendix-B|Reserved|As in Nishiki-Teki and Catrinity
 FA750|FA75F|Combining Strokes|Reserved|As in Catrinity
 FC000|FC04F|Chess Symbols Appendix-B|Reserved|As in Nishiki-Teki and Catrinity
@@ -129,6 +129,7 @@ FF380|FF3BF|Tahano Veno|Reserved|As in Kreative
 FF3C0|FF3FF|Aliphbepf|Reserved|As in Kreative
 FF400|FF51F|Voynich|Reserved|As in Kreative
 FF600|FF64F|Jurgenschmidht|Reserved|As in Kreative
+FF6B0|FF6FF|Ihatemysalf|Reserved|FF330 – FF37F in Kreative, relocated due to clash with Divine Symbols
 FF700|FF7FF|Seven-Segment Display Patterns|Reserved|As in Kreative and Nishiki-Teki
 FF800|FF80F|PICO-8 Symbols|Reserved|As in Kreative
 FF810|FF81F|PICO-8 Number Forms|Reserved|As in Kreative
