@@ -20,4 +20,5 @@
 14 | Metro TV
 15 | Kompas TV
 16 | TVRI
-23 | MDTV
+17 | MDTV
+18 | RTV
