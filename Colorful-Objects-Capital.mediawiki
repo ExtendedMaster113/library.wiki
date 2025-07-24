@@ -1,19 +1,19 @@
 == Floors (V2) ==
-=== Hotel Tower ===
-*'''SB''' - Sub-basement
-*'''LL3-LL2''' - Lower levels
-*'''LL1''' - Ground level
-*'''C / L''' - Conference / Lobby
-*'''A''' - Atrium level
-*'''2-4''' - Ballrooms
-*'''5-49''' - Hotel levels
-*'''50-51''' - Restaurants
-*'''52-100''' - Hotel levels
-*'''101-111''' - Service/mechanical
-*'''112''' - Grand Ballroom
-*'''114''' - Observatory/Spire
-=== Metro Station ===
-*'''LL1''' - Ground Level
-*'''C''' - Concourse
-*'''P''' - Platform
+=== Building 3V ===
+*'''LG''' - Lower Ground Floor
+*'''GF''' - Ground Floor
+*'''2-6''' - Mall
+*'''7''' - 7th Floor
+*'''15-53''' - Apartments
+*'''54''' - 54th Floor
+*'''55-56''' - Mechanical
+*'''57-73''' - Offices
+*'''1997-2005''' - H!P Rooms
+*'''2006-2011''' - Mechanical
+*'''2012''' - Upper Service
+*'''2013''' - Restaurant Level 1
+*'''2013M''' - Restaurant Kitchen
+*'''2014''' - Restaurant Level 2
+*'''2015-2016''' - Observation Decks
+*'''2017''' - Mechanical
 *'''R''' - Roof
