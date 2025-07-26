@@ -4,21 +4,27 @@
 ## ???
 \# | Channel Name
 -- | --
-1 | Trans TV
-2 | Trans7
-3 | CNN Indonesia
-4 | Par TV
-5 | CNBC Indonesia
+1 | Morning Musume
+2 | Rocket Chicken
+3 | ANGERME
+4 | Metro TV
+5 | Kebumen TV
 6 | SCTV
 7 | Indosiar
-8 | RCTI
-9 | MNCTV
-10 | ANTV
-11 | Paha Bawah TV
-12 | tvOne
-13 | Global TV
-14 | Metro TV
-15 | Kompas TV
-16 | TVRI
-17 | MDTV
-18 | RTV
+8 | GTV
+9 | BEYOOOOONDS
+10 | RCTI
+11 | Garuda TV
+12 | Jak TV
+13 | BTV
+14 | Kompas TV
+15 | MDTV
+16 | RTV
+17 | MNCTV
+18 | TVRI
+19 | Bali TV
+20 | JTV
+21 | Bandung TV
+22 | Moji
+23 | BeritaSatu
+24 | Nusantara TV
