@@ -1,4 +1,3 @@
-# TV13 (sebelumnya TV4)
 ## Program saat ini
 * Menyapa
   * Menyapa Pagi
@@ -21,7 +20,7 @@
 ## Program mendatang
 * _tidak tersedia_
 ## Program terdahulu
-### TV4
+### TV4 (sekarang TV13)
 * TV Edukasi
 * [VOA Indonesia](https://id.wikipedia.org/wiki/Voice_of_America_Indonesia)
   * Creative Talk
