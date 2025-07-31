@@ -8,6 +8,9 @@
 * Headline News
 * Breaking News
 * Lejel Home Shopping (bersama [Magna Channel](https://id.wikipedia.org/wiki/Magna_Channel) dan [BN Channel](https://id.wikipedia.org/wiki/BN_Channel) dan sebelumnya ditayangkan di [RTV](https://id.wikipedia.org/wiki/Rajawali_Televisi), [Elshinta TV](https://id.wikipedia.org/wiki/Elshinta_TV), [antv](https://id.wikipedia.org/wiki/Antv), dan [tvOne](https://id.wikipedia.org/wiki/TvOne))
+* Serial [Love Live!](https://id.wikipedia.org/wiki/Love_Live!) (bersama Aniplus Asia dan sebelumnya ditayangkan di [RTV](https://id.wikipedia.org/wiki/Rajawali_Televisi))
+  * [Sunshine!!](https://id.wikipedia.org/wiki/Love_Live!_Sunshine!!)
+  * [Nijigasaki High School Idol Club](https://id.wikipedia.org/wiki/Love_Live!_Nijigasaki_High_School_Idol_Club)
 ## Program mendatang
 * _tidak tersedia_
 ## Program terdahulu
@@ -39,9 +42,6 @@
 * Jelajah Masjid Nusantara (dipindahkan ke [Inspira TV](https://id.m.wikipedia.org/wiki/Inspira_TV), [Jawa Pos TV](https://id.wikipedia.org/wiki/Jawa_Pos_TV), dan [Garuda TV](https://id.wikipedia.org/wiki/Garuda_TV))
 * [Just for Laughs Gags](https://id.wikipedia.org/wiki/Just_for_Laughs_Gags)
 * Asmara Gen Z (dipindahkan ke [SCTV](https://id.m.wikipedia.org/wiki/SCTV))
-* Serial [Love Live!](https://id.wikipedia.org/wiki/Love_Live!)
-  * [Sunshine!!](https://id.wikipedia.org/wiki/Love_Live!_Sunshine!!)
-  * [Nijigasaki High School Idol Club](https://id.wikipedia.org/wiki/Love_Live!_Nijigasaki_High_School_Idol_Club)
 * TV4 News
   * TV4 Morning
   * TV4 Daily
