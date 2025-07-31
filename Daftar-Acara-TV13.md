@@ -7,7 +7,7 @@
 * Crime TV13 (sebelumnya Crime TV4)
 * Headline News
 * Breaking News
-* Lejel Home Shopping (sebelumnya ditayangkan di [RTV](https://id.wikipedia.org/wiki/Rajawali_Televisi), [Elshinta TV](https://id.wikipedia.org/wiki/Elshinta_TV), [antv](https://id.wikipedia.org/wiki/Antv), dan [tvOne](https://id.wikipedia.org/wiki/TvOne))
+* Lejel Home Shopping (bersama [Magna Channel](https://id.wikipedia.org/wiki/Magna_Channel) dan [BN Channel](https://id.wikipedia.org/wiki/BN_Channel) dan sebelumnya ditayangkan di [RTV](https://id.wikipedia.org/wiki/Rajawali_Televisi), [Elshinta TV](https://id.wikipedia.org/wiki/Elshinta_TV), [antv](https://id.wikipedia.org/wiki/Antv), dan [tvOne](https://id.wikipedia.org/wiki/TvOne))
 ## Program mendatang
 * _tidak tersedia_
 ## Program terdahulu
