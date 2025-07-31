@@ -7,7 +7,7 @@
 * Crime TV13 (sebelumnya Crime TV4)
 * Headline News
 * Breaking News
-* Lejel Home Shopping
+* Lejel Home Shopping (sebelumnya ditayangkan di [RTV](https://id.wikipedia.org/wiki/Rajawali_Televisi), [Elshinta TV](https://id.wikipedia.org/wiki/Elshinta_TV), [antv](https://id.wikipedia.org/wiki/Antv), dan [tvOne](https://id.wikipedia.org/wiki/TvOne))
 ## Program mendatang
 * _tidak tersedia_
 ## Program terdahulu
@@ -17,8 +17,8 @@
   * Creative Talk
   * Reportase Weekend
 * [Spontan](https://id.wikipedia.org/wiki/Spontan_(acara_televisi)) (tayangan ulang) (mutasi dari [SCTV](https://id.wikipedia.org/wiki/SCTV), [Trans TV](https://id.wikipedia.org/wiki/Trans_TV), [antv](https://id.wikipedia.org/wiki/Antv), [MNC Comedy](https://id.wikipedia.org/wiki/MNC_Comedy), dan [Garuda TV](https://id.wikipedia.org/wiki/Garuda_TV))
-* [BoBoiBoy](https://id.wikipedia.org/wiki/BoBoiBoy) (dipindahkan ke [RTV](https://id.wikipedia.org/wiki/Rajawali_Televisi))
-* Adit Sopo Jarwo (dipindahkan ke [MDTV](https://id.wikipedia.org/wiki/MDTV))
+* [BoBoiBoy](https://id.wikipedia.org/wiki/BoBoiBoy) (sebelumnya ditayangkan di [MNCTV](https://id.wikipedia.org/wiki/MNCTV) dan [Global TV](https://id.wikipedia.org/wiki/GTV_(Indonesia)) kemudian dipindahkan ke [RTV](https://id.wikipedia.org/wiki/Rajawali_Televisi))
+* Adit Sopo Jarwo (sebelumnya ditayangkan di [MNCTV](https://id.wikipedia.org/wiki/MNCTV), [Trans TV](https://id.wikipedia.org/wiki/Trans_TV), dan [RTV](https://id.wikipedia.org/wiki/RTV_(Indonesia)) kemudian dipindahkan ke [MDTV](https://id.wikipedia.org/wiki/MDTV))
 * Sonic Underground (sebelumnya di [Indosiar](https://id.wikipedia.org/wiki/Indosiar) dan [VTV](https://id.wikipedia.org/wiki/VTV_(Indonesia)))
 * LooLoo Kids (sebelumnya di [Trans7](https://id.wikipedia.org/wiki/Trans7) kemudian dipindahkan ke [VTV](https://id.wikipedia.org/wiki/VTV_(Indonesia)))
 * [Oddbods](https://id.wikipedia.org/wiki/Oddbods) (lisensi dari [Disney Channel](https://id.m.wikipedia.org/wiki/Disney_Channel), sebelumnya ditayangkan di [RCTI](https://id.m.wikipedia.org/wiki/RCTI), [GTV](https://id.m.wikipedia.org/wiki/GTV_(Indonesia)), [antv](https://id.m.wikipedia.org/wiki/Antv) dan [RTV](https://id.m.wikipedia.org/wiki/Rajawali_Televisi), dipindahkan ke [Mentari TV](https://id.wikipedia.org/wiki/Mentari_TV) dan [VTV](https://id.wikipedia.org/wiki/VTV_(Indonesia)))
