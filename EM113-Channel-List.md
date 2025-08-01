@@ -2,33 +2,32 @@
 ## Gallery
 * TBA
 ## ???
-\# | Channel Name
--- | --
-100 | Carian
-101 | Morning Musume
-102 | ANGERME
-103 | RCTI
-104 | Trans TV
-105 | Trans 7
-106 | imase
-107 | Metro TV
-108 | tvOne
-109 | MNCTV
-110 | GTV
-111 | Garuda TV
-112 | Moji
-113 | ANTV
-114 | Kompas TV
-115 | MDTV
-116 | RTV
-117 | MNCTV
-118 | TVRI1
-119 | SCTV
-120 | Indosiar
-121 | OCHA NORMA
-122 | EM113 TV
-123 | BeritaSatu
-124 | Nusantara TV
+\# | Channel Name | Category
+-- | -- | --
+100 | ANTV | Local
+101 | imase | Music
+102 | Cartoon Network | Kids
+103 | RCTI | Local
+104 | Trans TV | Local
+105 | Trans 7 | Local
+106 | Love Live! | Kids
+107 | Metro TV | Local
+108 | tvOne | Local
+109 | MNCTV | Local
+110 | GTV | Local
+111 | Garuda TV | Local
+112 | Moji | Local
+113 | BTV | Local
+114 | Kompas TV | Local
+115 | MDTV | Local
+116 | RTV | Local
+117 | Carian | Inhouse
+118 | TVRI1 | Local
+119 | SCTV | Local
+120 | Indosiar | Local
+121 | Kebumen TV | Local
+123 | BeritaSatu | Local
+124 | Nusantara TV | Local
 ## Jakarta
 * SCTV Mux: SCTV, Indosiar, Moji, Mentari TV, Kompas TV, Republika TV/Ajwa TV
 * RTV Mux: RTV, RTV Cikarang, BTV, CTV, KTV, MYTV
