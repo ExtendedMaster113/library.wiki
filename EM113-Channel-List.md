@@ -1,9 +1,37 @@
 # Indonesia
 ## Gallery
 * TBA
+## ???
+\# | Channel Name
+-- | --
+100 | Carian
+101 | Morning Musume
+102 | ANGERME
+103 | RCTI
+104 | Trans TV
+105 | Trans 7
+106 | imase
+107 | Metro TV
+108 | tvOne
+109 | MNCTV
+110 | GTV
+111 | Garuda TV
+112 | Moji
+113 | ANTV
+114 | Kompas TV
+115 | MDTV
+116 | RTV
+117 | MNCTV
+118 | TVRI1
+119 | SCTV
+120 | Indosiar
+121 | OCHA NORMA
+122 | EM113 TV
+123 | BeritaSatu
+124 | Nusantara TV
 ## Jakarta
 * SCTV Mux: SCTV, Indosiar, Moji, Mentari TV, Kompas TV, Republika TV/Ajwa TV
-* RTV Mux: RTV, RTV Cikarang, BTV, CTV, KTV, Loka TV (code MYTV)
+* RTV Mux: RTV, RTV Cikarang, BTV, CTV, KTV, MYTV
 * RCTI Mux: RCTI, MNCTV, GTV, iNews TV
 * Metro TV Mux: Metro TV, Magna TV, BN CHANNEL, Jawa Pos TV, Garuda TV, Smile TV, UGTV
 * ANTV Mux: ANTV, tvOne, VTV, Jagantara TV, MDTV, Jak TV, Sin Po TV, NET.
@@ -48,23 +76,6 @@
 39 | BN CHANNEL
 45 | Jawa Pos TV
 77 | Jagantara TV
-## ???
-\# | Channel Name
--- | --
-99 | TVRI1
-100 | Metro TV
-103 | tvOne
-104 | Trans TV
-105 | Trans 7
-106 | LL!
-107 | SCTV
-108 | ANTV
-109 | Indosiar
-112 | MDTV
-114 | Kompas TV
-115 | BTV
-116 | Jak TV
-118 | RTV
 ## PNV (Analog)
 * Local: TVRI1, RTV, PNV Channel, CNN Indonesia, MDTV, Magna TV, SCTV, Indosiar, Trans 7, Trans TV, ANTV, BTV, tvOne, Metro TV, Kompas TV, iNews TV, JTV
 * Kids: Nick Jr, Animax, Nick
