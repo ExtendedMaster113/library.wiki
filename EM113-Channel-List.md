@@ -4,37 +4,49 @@
 ## ???
 \# | Channel Name | Category
 -- | -- | --
-100 | ANTV | Local
-101 | imase | Music
-102 | Cartoon Network | Kids
-103 | RCTI | Local
+100 | TVRI1 | Local
+101 | Metro TV | Local
+102 | IDTV | Local
+103 | tvOne | Local
 104 | Trans TV | Local
 105 | Trans 7 | Local
-106 | Love Live! | Kids
-107 | Metro TV | Local
-108 | tvOne | Local
-109 | MNCTV | Local
+106 | SCTV | Local
+107 | Indosiar | Local
+108 | ANTV | Local
+109 | RCTI | Local
 110 | GTV | Local
-111 | Garuda TV | Local
-112 | Moji | Local
-113 | BTV | Local
+111 | Moji | Local
+112 | Jak TV | Local
+113 | Love Live! | Kids
 114 | Kompas TV | Local
 115 | MDTV | Local
 116 | RTV | Local
-117 | Carian | Inhouse
-118 | TVRI1 | Local
-119 | SCTV | Local
-120 | Indosiar | Local
-121 | Kebumen TV | Local
-123 | BeritaSatu | Local
-124 | Nusantara TV | Local
+117 | MNCTV | Local
+118 | CNN Indonesia | Local
+119 | Bali TV | Local
+120 | JTV | Local
+121 | imase | Music
+123 | BTV | Local
+124 | DAAI TV | Local
+125 | MYTV | Local
+126 | Bandung TV | Local
+127 | VTV | Local
+128 | Nusantara TV | Local
+129 | iNews TV | Local
+132 | JPM TV | Local
+133 | Garuda TV | Local
+134 | Magna TV | Local
+135 | BN CHANNEL | Local
+136 | Jakarta Globe TV | Local
+200 | Dreamworks | Kids
+202 | Cartoon Network | Kids
 ## Jakarta
 * SCTV Mux: SCTV, Indosiar, Moji, Mentari TV, Kompas TV, Republika TV/Ajwa TV
-* RTV Mux: RTV, RTV Cikarang, BTV, CTV, KTV, MYTV
+* RTV Mux: RTV, RTV Cikarang, BTV, CTV, KTV, MYTV/Loka TV
 * RCTI Mux: RCTI, MNCTV, GTV, iNews TV
-* Metro TV Mux: Metro TV, Magna TV, BN CHANNEL, Jawa Pos TV, Garuda TV, Smile TV, UGTV
-* ANTV Mux: ANTV, tvOne, VTV, Jagantara TV, MDTV, Jak TV, Sin Po TV, NET.
-* Trans TV Mux: Trans TV, Trans 7, CNN Indonesia, CNBC Indonesia, Roja TV, MDTV, Nusantara TV, Astha TV
+* Metro TV Mux: Metro TV, Magna TV, BN CHANNEL, JPM TV, Garuda TV, Smile TV, UGTV
+* ANTV Mux: ANTV, tvOne, VTV, Jagantara TV, MDTV, Jak TV, Sin Po TV, Berita Nasional TV/NET.
+* Trans TV Mux: Trans TV, Trans 7, CNN Indonesia, CNBC Indonesia, Roja TV, MDTV, Nusantara TV, MMI TV/Astha TV
 * TVRI Mux: TVRI1, TVRI2, TVRI World, TVRI Sport, DAAI TV, TVMU, Inspira TV, Elshinta TV, BRTV
 ## Virtual
 \# | Channel Name
@@ -64,7 +76,7 @@
 28 | RCTI
 29 | MNCTV
 30 | GTV
-31 | iNews
+31 | iNews TV
 32 | Nusantara TV
 33 | Harum TV
 34 | Gold TV
@@ -73,7 +85,7 @@
 37 | VTV
 38 | Magna TV
 39 | BN CHANNEL
-45 | Jawa Pos TV
+45 | JPM TV
 77 | Jagantara TV
 ## PNV (Analog)
 * Local: TVRI1, RTV, PNV Channel, CNN Indonesia, MDTV, Magna TV, SCTV, Indosiar, Trans 7, Trans TV, ANTV, BTV, tvOne, Metro TV, Kompas TV, iNews TV, JTV
