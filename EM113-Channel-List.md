@@ -1,5 +1,5 @@
 ## Channel List
-\# | Channel Name | Category
+\# | Channel Name | Genre
 -- | -- | --
 1 | imase | Inhouse
 2 | ANTV | Local
