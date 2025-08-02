@@ -3,19 +3,19 @@ Channel Lama | Channel Pengganti
 -- | --
 Nat Geo Channel | Outdoor Channel
 Nat Geo Wild | Love Nature
-RCTI | Rock Entertainment
+RCTI | Mentari TV
 Fox | Warner TV
 Fox Crime | Crime+Investigation
 GTV | Hello! Project
-Fox Family Movies | BTV
+Fox Family Movies | Nusantara TV
 Fox Movies | Studio Universal
-Fox Action Movies | Rock Action
-Fox Sports 2 | SPOTV 2
-Fox Sports | SPOTV
-Fox Life | Lifetime
-Nat Geo People | OMAKE CHANNEL
-FOX Sports 3 | Nusantara TV
-Channel \[V\] | MTV Live
+Fox Action Movies | Rock Entertainment
+Fox Sports 2 | Rock Action
+Fox Sports | BBC News
+Fox Life | BBC Lifestyle
+Nat Geo People | BBC Earth
+FOX Sports 3 | TVRI
+Channel \[V\] | RTV
 Bein Sports 1 | SPOTV
 Bein Sports 2 | Garuda TV
 Bein Sports 3 | SPOTV 2
