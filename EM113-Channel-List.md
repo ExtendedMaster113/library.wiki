@@ -2,48 +2,50 @@
 \# | Channel Name
 -- | --
 11 | AXN
+37 | BeritaSatu World (IDTV/BeritaSatu)
 38 | IDX Channel
-40 | Morning Musume
-41 | MDTV
+41 | CNN Indonesia
 42 | Metro TV
 44 | Kompas TV
-45 | CNN Indonesia
-46 | TVRI
+45 | RCTI
+46 | MNCTV
 47 | SCTV
-48 | Trans TV
+48 | Indosiar
 49 | Trans 7
-50 | Indosiar
+50 | Trans TV
 51 | ANTV
-52 | GTV
-53 | VTV
-54 | Nippon TV
-55 | tvOne
-56 | Jak TV
-57 | BMS TV
+52 | CNBC Indonesia
+53 | tvOne
+54 | GTV
+55 | BEYOOOOONDS
+56 | TVRI Nasional
+57 | NET. (MDTV)
 58 | RTV
-59 | Potong TV
-60 | Salin TV
-61 | Tempel TV
-62 | Moji
+59 | Jak TV
+60 | Antara TV
+61 | Kebumen TV
+62 | O Channel (MOJI TV)
 63 | DAAI TV
 64 | iNews TV
-65 | BTV
+65 | BeritaSatu (BTV)
 66 | Bandung TV
-67 | IDTV
-68 | Bali TV
-69 | JTV
-70 | Nusantara TV
-71 | Ubi Payung TV
-72 | JITV
-73 | KTV
-74 | Kanarazia Pos TV
+67 | BMS TV
+68 | Kroya TV
+69 | Bali TV
+70 | JTV
+71 | Nusantara TV
+72 | Rodja TV
+73 | JITV
+74 | KTV
 75 | JPM
 76 | MYTV (Loka TV)
 77 | Garuda TV
 78 | Magna Channel
 79 | BN CHANNEL
-80 | Jakarta Globe TV
-81 | Astha TV
+80 | TV Tempo (NET.)
+81 | Satelit TV
+82 | Jakarta Globe
+85 | Astha TV
 119 | Treehouse
 120 | Cartoon Network
 121 | Da Vinci
