@@ -2,13 +2,16 @@
 \# | Channel Name
 -- | --
 11 | AXN
+38 | IDX Channel
 40 | Morning Musume
-41 | IDX Channel
+41 | MDTV
 42 | Metro TV
 44 | Kompas TV
-45 | MDTV
+45 | CNN Indonesia
 46 | TVRI
 47 | SCTV
+48 | Trans TV
+49 | Trans 7
 50 | Indosiar
 51 | ANTV
 52 | GTV
@@ -33,13 +36,14 @@
 71 | Ubi Payung TV
 72 | JITV
 73 | KTV
-74 | Krayuia Pos TV
+74 | Kanarazia Pos TV
 75 | JPM
 76 | MYTV (Loka TV)
 77 | Garuda TV
 78 | Magna Channel
 79 | BN CHANNEL
 80 | Jakarta Globe TV
+81 | Astha TV
 119 | Treehouse
 120 | Cartoon Network
 121 | Da Vinci
