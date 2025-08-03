@@ -70,7 +70,7 @@
 80 | BEYOOOOONDS
 81 | Fashion TV
 100 | Nusantara TV
-101 | BN Channel
+101 | TVMU
 102 | SCTV
 103 | Indosiar
 104 | Garuda TV
