@@ -1,18 +1,32 @@
 ## ???
+Channel Lama | Channel Pengganti
+-- | --
+Fox | SCTV
+Fox Crime | Indosiar
+Fox Life | Lifetime
+FX | Rock Action (bukan Rock Extreme)
+Fox Family Movies | H!P
+GEM (menggantikan WakuWaku Japan) | Nippon TV
+Disney Channel | Kids TV
+Disney Junior | Nick Jr.
+Disney XD | Dreamworks
+## ???
 \# | Channel Name
 -- | --
-131 | Asmara Gen Z
+127 | SCTV
+128 | Indosiar
+129 | Lifetime
+130 | Rock Action
+131 | H!P
+132 | AXN
+133 | Rock Entertainment
 134 | Warner TV
-135 | Rock Entertainment
-138 | TVN
-144 | H!P
-147 | Rock Action
-307 | Nick Jr.
-309 | Zoomoo
-310 | Dreamworks
-313 | Cartoon Network
-314 | Nickelodeon
-317 | CBeebies
-318 | Moonbug Kids
-319 | Kids TV
-330 | Da Vinci
+135 | ONE
+136 | TVN
+137 | Animax
+138 | Nippon TV
+170 | Dreamworks
+171 | Kids TV
+172 | Nick Jr.
+173 | Cartoon Network
+174 | Nickelodeon
