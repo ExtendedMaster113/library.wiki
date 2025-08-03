@@ -2,57 +2,53 @@
 \# | Channel Name
 -- | --
 11 | AXN
-37 | BeritaSatu World (IDTV/BeritaSatu)
-38 | IDX Channel
-41 | CNN Indonesia
-42 | Metro TV
-44 | Kompas TV
-45 | RCTI
-46 | MNCTV
-47 | SCTV
-48 | Indosiar
-49 | Trans 7
-50 | Trans TV
-51 | ANTV
-52 | CNBC Indonesia
-53 | tvOne
-54 | GTV
-55 | BEYOOOOONDS
-56 | TVRI Nasional
-57 | NET. (MDTV)
-58 | RTV
-59 | Jak TV
-60 | Antara TV
-61 | Kebumen TV
-62 | O Channel (MOJI TV)
-63 | DAAI TV
-64 | iNews TV
-65 | BeritaSatu (BTV)
-66 | Bandung TV
-67 | BMS TV
-68 | Kroya TV
-69 | Bali TV
-70 | JTV
-71 | Nusantara TV
-72 | Rodja TV
-73 | JITV
-74 | KTV
-75 | JPM
-76 | MYTV (Loka TV)
-77 | Garuda TV
-78 | Magna Channel
-79 | BN CHANNEL
-80 | TV Tempo (NET.)
-81 | Satelit TV
-82 | Jakarta Globe
-85 | Astha TV
-119 | Treehouse
-120 | Cartoon Network
-121 | Da Vinci
-122 | Cartoonito
-123 | YTV
-124 | Dreamworks
-127 | Animax
-128 | Moonbug
-129 | Kids TV
-130 | Nickelodeon
+60 | Trans TV
+61 | Trans 7
+62 | Metro TV
+63 | CNN Indonesia
+64 | QWER
+65 | ME:I
+66 | RCTI
+67 | SCTV
+68 | Indosiar
+69 | Potong TV
+70 | Global TV
+71 | ANTV
+72 | NET. (MDTV)
+73 | tvOne
+74 | Kompas TV
+75 | O Channel (MOJI TV)
+76 | BeritaSatu (BTV)
+77 | MNC TV
+78 | TVRI
+79 | Salin TV
+80 | Tempel TV
+81 | Jak TV
+82 | Bali TV
+83 | jtv
+84 | Antara TV
+87 | DAAI TV
+88 | iNews TV
+89 | IDX Channel
+90 | JITV
+91 | KTV
+92 | Nusantara TV
+93 | Cahaya TV
+94 | RTV
+99 | MYTV (Loka TV)
+100 | Magna Channel
+101 | BN CHANNEL
+102 | JPM
+104 | Garuda TV
+106 | IDTV (BeritaSatu)
+107 | Jakarta Globe
+169 | Nick Jr.
+170 | Disney Channel (Dreamworks)
+173 | Cartoon Network
+174 | Nickelodeon
+175 | Horee!
+176 | Mentari TV
+177 | CBeebies
+178 | Disney Junior (Moonbug Kids)
+179 | Kids TV
+180 | Da Vinci
