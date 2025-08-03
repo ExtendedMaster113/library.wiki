@@ -2,14 +2,12 @@
 \# | Channel Name
 -- | --
 1 | Cinemax
-2 | IS:SUE
+2 | ANTV
 3 | Jak TV
 4 | CNN Indonesia
 5 | Kebumen TV
 7 | Inspira TV
 10 | Elshinta TV
-11 | H!P Station
-12 | M-line Music
 13 | HBO
 14 | Galaxy Premium
 15 | Galaxy
@@ -25,7 +23,7 @@
 25 | Discovery
 26 | Animal Planet
 27 | BN Channel
-28 | Euronews
+28 | AFN
 29 | HBO Hits
 30 | BBC Lifestyle
 31 | AXN
@@ -35,9 +33,6 @@
 35 | Thrill
 36 | Mentari TV
 37 | Al Jazeera International
-38 | Rosy Chronicle
-39 | NP1C
-40 | OMAKE CHANNEL
 41 | Rock Action
 42 | Animax
 43 | Love Nature 4K
@@ -45,30 +40,25 @@
 45 | HBO Signature
 46 | TVN
 47 | Cartoon Network
-48 | AKB48
 49 | CDI
 50 | Zihuzhe.com
 51 | BTV
 52 | Nick Jr.
-53 | imase
-55 | Juice=Juice
-57 | Al Quran Al Kareem
+53 | Al Quran Al Kareem
+57 | VTV
+59 | Nippon TV
+60 | Euronews
+61 | Fashion TV
 63 | Warner TV
-64 | Tsubaki Factory
-65 | Morning Musume
 67 | ONE
 68 | Magna Channel
 69 | Daystar TV
 70 | Rodja TV
 71 | BBC News
-72 | Asmara Gen Z
 73 | Dreamworks
 74 | Nickelodeon
-75 | AFN
-76 | QWER
-77 | ME:I
-80 | BEYOOOOONDS
-81 | Fashion TV
+75 | HITS
+76 | HITS Movies
 100 | Nusantara TV
 101 | TVMU
 102 | SCTV
