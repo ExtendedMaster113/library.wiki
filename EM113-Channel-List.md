@@ -1,10 +1,9 @@
 ## ???
 \# | Channel Name
 -- | --
-130 | Rock Entertainment
+131 | Asmara Gen Z
 134 | Warner TV
-135 | Lifetime
-136 | KIX
+135 | Rock Entertainment
 138 | TVN
 144 | H!P
 147 | Rock Action
