@@ -9,12 +9,8 @@
 7 | Inspira TV
 10 | Elshinta TV
 13 | HBO
-14 | Galaxy Premium
-15 | Galaxy
-16 | IMC
-17 | EM113 Sport 1
-18 | CNBC Indonesia
-19 | EM113 Sport 2
+14 | CDI
+15 | CNBC Indonesia
 20 | Love Live!
 21 | Reformed 21
 22 | SPOTV
@@ -39,8 +35,7 @@
 44 | HBO Family
 45 | HBO Signature
 46 | TVN
-47 | Cartoon Network
-49 | CDI
+49 | Cartoon Network
 50 | Zihuzhe.com
 51 | BTV
 52 | Nick Jr.
@@ -72,7 +67,6 @@
 110 | Metro TV
 111 | Trans TV
 112 | Trans 7
-113 | ANTV
 114 | Vit
 115 | Zee Bioskop
 116 | KAGOME
