@@ -50,6 +50,7 @@
 69 | Daystar TV
 70 | Rodja TV
 71 | BBC News
+72 | Kracie
 73 | Dreamworks
 74 | Nickelodeon
 75 | HITS
@@ -67,9 +68,8 @@
 110 | Metro TV
 111 | Trans TV
 112 | Trans 7
-114 | Vit
 115 | Zee Bioskop
-116 | KAGOME
+117 | JPM
 119 | Cartoonito
 120 | JTV
 123 | IDTV
