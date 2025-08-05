@@ -2,28 +2,41 @@
 \# | Channel Name
 -- | --
 102 | Lejel Home Shopping
-103 | tvOne
+103 | IDTV
 104 | Metro TV
 105 | MDTV
 106 | Kompas TV
-107 | Garuda TV
-108 | IDTV
+107 | iNews TV
+108 | TVRI
 109 | SCTV
 110 | Indosiar
 111 | RTV
 112 | Moji TV
-113 | ANTV
-114 | Zihuzhe.com
-115 | BTV
-116 | Vit
+113 | BTV
+115 | Global TV
+116 | Jak TV
 117 | BEYOOOOONDS
-118 | TVRI
-119 | Jak TV
-120 | DAAI TV
-121 | Nusantara TV
+118 | DAAI TV
+119 | IDX Channel
+120 | OMAKE CHANNEL
+121 | MNC TV
 122 | Bali TV
 123 | JTV
 124 | Elshinta TV
 125 | MYTV (Loka TV)
-126 | IDX Channel
-127 | Kracie
+126 | Bandung TV
+127 | BMS TV
+128 | Nusantara TV
+129 | JITV
+130 | KTV
+131 | ANTV
+132 | tvOne
+133 | VTV
+134 | AKTV
+135 | JPM
+136 | RCTI
+137 | Garuda TV
+138 | Magna Channel
+139 | BN Channel
+140 | Jakarta Globe
+141 | Jagantara TV
