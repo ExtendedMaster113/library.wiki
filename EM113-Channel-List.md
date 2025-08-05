@@ -13,7 +13,8 @@
 111 | RTV
 112 | Moji TV
 113 | BTV
-115 | Global TV
+114 | Global TV
+115 | JTV
 116 | Jak TV
 117 | BEYOOOOONDS
 118 | DAAI TV
@@ -21,7 +22,7 @@
 120 | OMAKE CHANNEL
 121 | MNC TV
 122 | Bali TV
-123 | JTV
+123 | SEA Today
 124 | Elshinta TV
 125 | MYTV (Loka TV)
 126 | Bandung TV
