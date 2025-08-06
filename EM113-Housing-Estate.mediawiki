@@ -1,21 +1,5 @@
 == Floors ==
 === Section 1 ===
 ==== Office Building ====
-This is the only building that has fire alarm extensions.
-* '''G''' - Lobby, offices
-* '''1-13''' - Offices
-* '''R''' - Roof
-* '''M''' - Mechanical
-* '''T''' - Rooftop
 ==== Shopping Center ====
-* '''G''' - Ground Floor, Shops (double-height)
-* '''1-4''' - Shops (double height)
-* '''4A''' - Service Area
 ==== Residential Towers ====
-* '''G''' - Ground Floor
-* '''1-9''' - Parking
-* '''10''' - Podium Lobby / Residences (Towers 1 and 2 split here)
-* '''11-72''' - Residences
-* '''R''' - Roof
-* '''M''' - Mechanical
-* '''T''' - Rooftop
