@@ -1,22 +1,19 @@
 ## ???
 \# | Channel Name
 -- | --
-100 | Trans TV
-101 | Trans 7
-102 | Metro TV
-103 | tvOne
+103 | BeritaSatu TV
 104 | Garuda TV
 105 | MDTV
+106 | Kompas TV
+107 | Metro TV
 108 | SCTV
 109 | Indosiar
-110 | Kompas TV
-111 | ANTV
-112 | Vit
-113 | KAGOME
+110 | Kracie
+112 | Nusantara TV
 114 | TVRI
 115 | Zihuzhe.com
 116 | BTV
-117 | BEYOOOOONDS
+117 | MYTV (Loka TV)
 118 | RTV
 119 | IDX Channel
 120 | Magna TV
@@ -24,4 +21,3 @@
 122 | Moji
 123 | DAAI TV
 124 | BeritaSatu TV
-127 | VTV
