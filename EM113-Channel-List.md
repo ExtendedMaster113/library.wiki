@@ -1,21 +1,29 @@
 ## ???
 \# | Channel Name
 -- | --
-1 | TVRI
-2 | Jak TV
-3 | RTV
-4 | CNN Indonesia
-5 | MDTV
-6 | SCTV
-7 | Indosiar
-8 | Trans 7
-9 | Trans TV
-10 | Garuda TV
-11 | BTV
-12 | CNBC Indonesia
-13 | Metro TV
-14 | Kompas TV
-15 | BeritaSatu
-16 | JTV
-23 | ANTV
-24 | tvOne
+100 | ANTV
+101 | Vit
+102 | Kagome
+103 | tvOne
+104 | Global TV
+105 | BEYOOOOONDS
+106 | Trans TV
+107 | Trans 7
+108 | MNCTV
+109 | SCTV
+110 | Indosiar
+111 | Metro TV
+112 | Nusantara TV
+113 | BN CHANNEL
+114 | Garuda TV
+115 | Kompas TV
+116 | TVRI
+117 | RCTI
+120 | MDTV
+121 | BTV
+122 | RTV
+124 | IDTV
+140 | Magna TV
+141 | Jak TV
+142 | MOJI TV
+143 | DAAI TV
