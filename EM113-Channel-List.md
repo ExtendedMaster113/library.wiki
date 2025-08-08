@@ -1,29 +1,29 @@
 ## ???
 \# | Channel Name
 -- | --
-100 | ANTV
-101 | Vit
-102 | Kagome
-103 | tvOne
-104 | Global TV
-105 | BEYOOOOONDS
-106 | Trans TV
-107 | Trans 7
-108 | MNCTV
-109 | SCTV
-110 | Indosiar
+100 | Trans TV
+101 | Trans 7
+103 | ANTV
+104 | Vit
+105 | KAGOME
+106 | tvOne
+107 | SCTV
+108 | Kracie
+109 | Indosiar
 111 | Metro TV
 112 | Nusantara TV
 113 | BN CHANNEL
 114 | Garuda TV
-115 | Kompas TV
+115 | BTV
 116 | TVRI
-117 | RCTI
-120 | MDTV
-121 | BTV
-122 | RTV
-124 | IDTV
-140 | Magna TV
-141 | Jak TV
-142 | MOJI TV
-143 | DAAI TV
+117 | IDTV (BeritaSatu)
+118 | RTV
+119 | Kompas TV
+120 | Magna TV
+121 | Jak TV
+122 | MOJI TV
+123 | DAAI TV
+124 | Morning Musume
+125 | MYTV (Loka TV)
+126 | ANGERME
+127 | NET. (MDTV)
