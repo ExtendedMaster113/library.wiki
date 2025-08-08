@@ -1,24 +1,29 @@
 ## ???
-* ^ = Only in ANTV Mux
+* ^ = Unlockable Channel
 ## ???
 \# | Channel Name
 -- | --
-100 | Trans TV
-101 | Trans 7
-102 | Garuda TV
-103 | IDTV (BeritaSatu)
-104 | Metro TV
-105 | NET. (MDTV)
-106 | Kompas TV
-107 | TVRI
-108 | Jak TV
-109 | SCTV
-110 | Indosiar
-111 | ANTV^
-112 | tvOne^
-113 | VTV^
-114 | AKTV^
-115 | BTV
-116 | RTV
-117 | Jagantara TV^
-118 | DAAI TV
+100 | TVRI
+101 | ANTV
+102 | tvOne
+103 | VTV
+104 | Jogja TV
+109 | Jagantara TV
+110 | Nusantara TV
+111 | Garuda TV
+112 | Metro TV
+113 | Jak TV
+114 | Trans TV
+115 | Trans 7
+116 | SCTV
+117 | Indosiar
+118 | JTV
+119 | RCTI
+120 | GTV
+121 | MNCTV
+122 | SinemArt
+123 | MDTV
+124 | Kompas TV
+125 | RTV
+126 | BTV
+127 | DAAI TV
