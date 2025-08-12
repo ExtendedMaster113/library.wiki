@@ -99,9 +99,7 @@ F2700|F27FF|Hacm|Reserved|As defined in the UCSUR
 F2800|F282F|Liparxe|Reserved|As defined in the UCSUR
 F2830|F289F|Shaleian|Reserved|As defined in the UCSUR
 F28A0|F28DF|Zbalermorna|Reserved|As defined in the UCSUR
-F28E0|F28FF|Hello! Project Symbols|Reserved|As defined in the UCSUR
 F2900|F295F|Visible Speech Extended|Reserved|As defined in the UCSUR
-F3700|F37FF|Poyunese|Reserved|As defined in the UCSUR
 F7C00|F7CFF|Kana Appendix-B|Reserved|As in Nishiki-Teki and Catrinity
 FA750|FA75F|Combining Strokes|Reserved|As in Catrinity
 FC000|FC04F|Chess Symbols Appendix-B|Reserved|As in Nishiki-Teki and Catrinity
