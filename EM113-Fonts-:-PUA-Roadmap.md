@@ -35,8 +35,7 @@ E830|E88F|Dni|Reserved|As defined in the UCSUR
 E890|E8DF|Aurebesh|Reserved|As defined in the UCSUR
 E8E0|E8FF|Tonal and Duodenal|Reserved|As in Nishiki-Teki and Catrinity, Tonal from UCSUR
 E900|E97F|Glaitha-A|Reserved|As defined in the UCSUR
-E980|E9DF|Glaitha-B|Reserved|As defined in the UCSUR
-E9E0|E9FF|Hangul Jamo Appendix|Reserved|
+E980|E9FF|Glaitha-B|Reserved|As defined in the UCSUR, replaces Hangul Jamo Appendix (for E9E0-E9FF)
 EA00|EACF|Latin Extended Appendix-A|Reserved|As in Nishiki-Teki and Catrinity
 EAD0|EAFF|MUFI Compatibility-B|Reserved|As in Nishiki-Teki and Catrinity
 EB00|EB3F|Orokin|Reserved|As defined in the UCSUR
