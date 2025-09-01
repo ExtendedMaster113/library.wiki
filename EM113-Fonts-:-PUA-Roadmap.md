@@ -1,4 +1,4 @@
-# Based in Catrinity
+# Tritih Lor (based on Catrinity)
 ## Private Use Area Roadmap
 ### Private Use Area
 First|Last|Block|Status|Compatibility / Comments
