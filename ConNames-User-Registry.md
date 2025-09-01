@@ -1,6 +1,5 @@
 # ConNames User Registry
 * AKCS271 (AkaiKajitsuConScripts271)
-* EM111 (ElevatorMaster111)
 * EM113 (ExtendedMaster113; via TG635_alt126xA)
 * HPEoI (Hello! Project Elevators of Indonesia)
 * TG635 (TournamentGames635 (formerly Theo_Gunawan635))
@@ -18,3 +17,5 @@
 * ME2017 (MomoiroElevator2017)
 * NK634 (NotKracie634)
 * SMDUSA38 (SuperMarioDaytonaUSA38)
+# ConNames User Registry (Formerly)
+* EM111 (ElevatorMaster111; replaced with EM113 (ExtendedMaster113))
