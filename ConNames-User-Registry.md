@@ -3,7 +3,7 @@
 * EM111 (ElevatorMaster111)
 * EM113 (ExtendedMaster113; via TG635_alt126xA)
 * HPEoI (Hello! Project Elevators of Indonesia)
-* TG635 (TournamentGames635)
+* TG635 (TournamentGames635 (formerly Theo_Gunawan635))
   * TG635_alt1
   * TG635_alt2
   * TG635_alt3
