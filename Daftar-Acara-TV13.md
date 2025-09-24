@@ -11,6 +11,8 @@
 * Serial [Love Live!](https://id.wikipedia.org/wiki/Love_Live!) (bersama Aniplus Asia dan sebelumnya ditayangkan di [RTV](https://id.wikipedia.org/wiki/Rajawali_Televisi))
   * [Sunshine!!](https://id.wikipedia.org/wiki/Love_Live!_Sunshine!!)
   * [Nijigasaki High School Idol Club](https://id.wikipedia.org/wiki/Love_Live!_Nijigasaki_High_School_Idol_Club)
+* Relay siaran Lucky² (Laki)
+* Relay siaran Girls²
 ## Program mendatang
 * _tidak tersedia_
 ## Program terdahulu
