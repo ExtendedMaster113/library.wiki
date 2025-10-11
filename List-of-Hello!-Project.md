@@ -1,4 +1,4 @@
-# List
+## List
 * [Morning Musume](https://en.wikipedia.org/wiki/Morning_Musume)
 * [C-ute](https://en.wikipedia.org/wiki/C-ute)
 * [ANGERME](https://en.wikipedia.org/wiki/ANGERME)
