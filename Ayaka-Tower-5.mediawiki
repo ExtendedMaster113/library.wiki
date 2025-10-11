@@ -1,6 +1,0 @@
-== Floors ==
-=== ??? ===
-* '''LG (B1)''' - Lower Ground Floor
-* '''GF (0)''' - Ground Floor
-* '''UG (1)''' - Upper Ground Floor
-* '''RF''' - Rooftop
