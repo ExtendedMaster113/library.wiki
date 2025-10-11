@@ -1,5 +1,0 @@
-== Floors ==
-=== Section 1 ===
-==== Office Building ====
-==== Shopping Center ====
-==== Residential Towers ====
