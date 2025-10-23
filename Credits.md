@@ -1,7 +1,7 @@
 ## Icons
 * Momoiro Clover Z
 * Trans TV
-* Kanarazia
+* Font Awesome
 * MNC
 * etc.
 ## Fonts
