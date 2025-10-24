@@ -9,7 +9,6 @@
 * CubMu: Live Streaming
 * Dens.TV: 22
 * First Media: 35
-* Hello! Project: 840
 * Indihome: 118 (HD)
 * Indihome TV: Live Streaming
 * K-Vision: 107
@@ -25,7 +24,6 @@
 * Biznet Home: 24 (HD)
 * Dens.TV: 131
 * First Media: 2 (SD), 419 (HD)
-* Hello! Project: 817
 * Indihome: 117 (HD)
 * Indihome TV: Live Streaming
 * Oxygen.id: Live Streaming (Premium)
