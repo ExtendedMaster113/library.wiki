@@ -1,2 +1,0 @@
-| ![Momoclo Title Arrow](https://github.com/TG635-alt126xA/ExtendedMaster113/raw/refs/heads/main/assets/title_arrow.png) | ![Momoclo Title Arrow](https://github.com/TG635-alt126xA/ExtendedMaster113/raw/refs/heads/main/assets/title_arrow.png) | ![Momoclo Title Arrow](https://github.com/TG635-alt126xA/ExtendedMaster113/raw/refs/heads/main/assets/title_arrow.png) | ![Momoclo Title Arrow](https://github.com/TG635-alt126xA/ExtendedMaster113/raw/refs/heads/main/assets/title_arrow.png) |
-| -- | -- | -- | -- |
