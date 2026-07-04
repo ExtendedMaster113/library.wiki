@@ -6,4 +6,5 @@
 * etc.
 ## Fonts
 * Roboto
+* Noto Sans
 * etc.
