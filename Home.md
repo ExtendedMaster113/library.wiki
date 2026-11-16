@@ -1,1 +1,1 @@
-Welcome to the ExtendedMaster113 wiki!
+Welcome to the ExtendedMaster113 (Assets) wiki!
